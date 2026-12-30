@@ -1,0 +1,3210 @@
+{
+ "stage": "reviewer-2026-12-30-priority3-rethreshold-baselines",
+ "corpora": {
+  "cc": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "per_seed": {
+    "42": {
+     "n": 5000,
+     "mean_dL": -0.008992347886421575,
+     "share_dL_negative": 0.142,
+     "base_harm_no_review": 0.6331680514421779,
+     "argmax_no_review_harm": 0.715471438407572,
+     "pred_pos_rate": 0.1836,
+     "pred_pos_rate_argmax": 0.0652,
+     "threshold": {
+      "raw_threshold": 0.01942275367892492,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.5946778589078225,
+      "dev_harm_at_0.5": 0.6839221470274962,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.682022211711138,
+        "total_harm": 0.6672691620277348
+       },
+       "V_reg_ud": {
+        "gain": 0.6259351020115882,
+        "total_harm": 0.6018712963415985,
+        "diff_vs_entropy": 1.307957313722726
+       },
+       "l2d_ud": {
+        "gain": 0.6348427673811898,
+        "total_harm": 0.6014259130731184,
+        "diff_vs_entropy": 1.316864979092328
+       },
+       "plugin_ens": {
+        "gain": 0.6799052650433889,
+        "total_harm": 0.5991727881900085,
+        "diff_vs_entropy": 1.3619274767545269
+       },
+       "oracle": {
+        "gain": 2.3093283507102416
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.41075960909426423,
+        "total_harm": 0.6742440123516044
+       },
+       "V_reg_ud": {
+        "gain": 0.4565432305196788,
+        "total_harm": 0.58751372839021,
+        "diff_vs_entropy": 0.867302839613943
+       },
+       "l2d_ud": {
+        "gain": 0.500639165490533,
+        "total_harm": 0.5831041348931246,
+        "diff_vs_entropy": 0.9113987745847972
+       },
+       "plugin_ens": {
+        "gain": 0.3923294096024416,
+        "total_harm": 0.5939351104819337,
+        "diff_vs_entropy": 0.8030890186967059
+       },
+       "oracle": {
+        "gain": 1.6077058471136936
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.13518019748160218,
+        "total_harm": 0.6602040909384983
+       },
+       "V_reg_ud": {
+        "gain": 0.31548909410702075,
+        "total_harm": 0.5700702326207737,
+        "diff_vs_entropy": 0.4506692915886229
+       },
+       "l2d_ud": {
+        "gain": 0.29593284750785404,
+        "total_harm": 0.573981481940607,
+        "diff_vs_entropy": 0.43111304498945624
+       },
+       "plugin_ens": {
+        "gain": 0.19844146607971075,
+        "total_harm": 0.5934797582262358,
+        "diff_vs_entropy": 0.33362166356131295
+       },
+       "oracle": {
+        "gain": 0.8209340804239468
+       }
+      }
+     }
+    },
+    "43": {
+     "n": 5000,
+     "mean_dL": -0.027540742786981952,
+     "share_dL_negative": 0.1326,
+     "base_harm_no_review": 0.6146196565416175,
+     "argmax_no_review_harm": 0.7203780140277464,
+     "pred_pos_rate": 0.1592,
+     "pred_pos_rate_argmax": 0.0626,
+     "threshold": {
+      "raw_threshold": 0.02282874776462289,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.587296126740519,
+      "dev_harm_at_0.5": 0.6894121672072447,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.6335047594939895,
+        "total_harm": 0.646294894516317
+       },
+       "V_reg_ud": {
+        "gain": 0.44059457425792914,
+        "total_harm": 0.5925899278287211,
+        "diff_vs_entropy": 1.0740993337519187
+       },
+       "l2d_ud": {
+        "gain": 0.41908929254152577,
+        "total_harm": 0.5936651919145413,
+        "diff_vs_entropy": 1.0525940520355153
+       },
+       "plugin_ens": {
+        "gain": 0.2933256810498592,
+        "total_harm": 0.5999533724891246,
+        "diff_vs_entropy": 0.9268304405438488
+       },
+       "oracle": {
+        "gain": 2.240771371717138
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.5056493332663305,
+        "total_harm": 0.6651845898682506
+       },
+       "V_reg_ud": {
+        "gain": 0.3183163246538503,
+        "total_harm": 0.5827880240762325,
+        "diff_vs_entropy": 0.8239656579201808
+       },
+       "l2d_ud": {
+        "gain": 0.32950735973782597,
+        "total_harm": 0.5816689205678349,
+        "diff_vs_entropy": 0.8351566930041565
+       },
+       "plugin_ens": {
+        "gain": 0.18867470541155487,
+        "total_harm": 0.5957521860004621,
+        "diff_vs_entropy": 0.6943240386778854
+       },
+       "oracle": {
+        "gain": 1.3618707304119522
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.11962735194618801,
+        "total_harm": 0.6385451269308552
+       },
+       "V_reg_ud": {
+        "gain": 0.23376087076651816,
+        "total_harm": 0.5678674823883139,
+        "diff_vs_entropy": 0.3533882227127062
+       },
+       "l2d_ud": {
+        "gain": 0.22422111591139635,
+        "total_harm": 0.5697754333593382,
+        "diff_vs_entropy": 0.3438484678575844
+       },
+       "plugin_ens": {
+        "gain": 0.09825451147774662,
+        "total_harm": 0.5949687542460682,
+        "diff_vs_entropy": 0.21788186342393462
+       },
+       "oracle": {
+        "gain": 0.6946565219709534
+       }
+      }
+     }
+    },
+    "44": {
+     "n": 5000,
+     "mean_dL": 0.23237613841666951,
+     "share_dL_negative": 0.0578,
+     "base_harm_no_review": 0.874536537745269,
+     "argmax_no_review_harm": 0.8868585211750586,
+     "pred_pos_rate": 0.075,
+     "pred_pos_rate_argmax": 0.0408,
+     "threshold": {
+      "raw_threshold": 0.4008482836155438,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8605748236485757,
+      "dev_harm_at_0.5": 0.8700036884003319,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.3211390507210585,
+        "total_harm": 0.8584795852092161
+       },
+       "V_reg_ud": {
+        "gain": 2.4469283432133873,
+        "total_harm": 0.7521901205845996,
+        "diff_vs_entropy": 2.1257892924923287
+       },
+       "l2d_ud": {
+        "gain": 2.4392059721337596,
+        "total_harm": 0.752576239138581,
+        "diff_vs_entropy": 2.118066921412701
+       },
+       "plugin_ens": {
+        "gain": 2.6020628837068385,
+        "total_harm": 0.744433393559927,
+        "diff_vs_entropy": 2.28092383298578
+       },
+       "oracle": {
+        "gain": 3.708811154863331
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.4445698795922127,
+        "total_harm": 0.8300795497860477
+       },
+       "V_reg_ud": {
+        "gain": 1.70590498062305,
+        "total_harm": 0.703946039682964,
+        "diff_vs_entropy": 1.2613351010308373
+       },
+       "l2d_ud": {
+        "gain": 1.7168435242918938,
+        "total_harm": 0.7028521853160796,
+        "diff_vs_entropy": 1.272273644699681
+       },
+       "plugin_ens": {
+        "gain": 1.816851287149142,
+        "total_harm": 0.6928514090303548,
+        "diff_vs_entropy": 1.3722814075569292
+       },
+       "oracle": {
+        "gain": 2.6610412180023415
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.41229447914053585,
+        "total_harm": 0.7920776419171618
+       },
+       "V_reg_ud": {
+        "gain": 1.0782297982395892,
+        "total_harm": 0.6588905780973511,
+        "diff_vs_entropy": 0.6659353190990533
+       },
+       "l2d_ud": {
+        "gain": 1.0594826869114218,
+        "total_harm": 0.6626400003629846,
+        "diff_vs_entropy": 0.6471882077708859
+       },
+       "plugin_ens": {
+        "gain": 0.9950406782932113,
+        "total_harm": 0.6755284020866267,
+        "diff_vs_entropy": 0.5827461991526754
+       },
+       "oracle": {
+        "gain": 1.4643639105182515
+       }
+      }
+     }
+    },
+    "45": {
+     "n": 5000,
+     "mean_dL": 0.12573552098645938,
+     "share_dL_negative": 0.1132,
+     "base_harm_no_review": 0.7678959203150589,
+     "argmax_no_review_harm": 0.7785937934693414,
+     "pred_pos_rate": 0.1658,
+     "pred_pos_rate_argmax": 0.0964,
+     "threshold": {
+      "raw_threshold": 0.26107358830927563,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.7128699186154641,
+      "dev_harm_at_0.5": 0.7428766748719848,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.1935793286653182,
+        "total_harm": 0.758216953881793
+       },
+       "V_reg_ud": {
+        "gain": 1.6013600607554996,
+        "total_harm": 0.687827917277284,
+        "diff_vs_entropy": 1.4077807320901814
+       },
+       "l2d_ud": {
+        "gain": 1.6357735313076178,
+        "total_harm": 0.686107243749678,
+        "diff_vs_entropy": 1.4421942026422996
+       },
+       "plugin_ens": {
+        "gain": 1.7947851971779065,
+        "total_harm": 0.6781566604561636,
+        "diff_vs_entropy": 1.6012058685125883
+       },
+       "oracle": {
+        "gain": 2.9396452459574376
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.16968483592817546,
+        "total_harm": 0.7509274367222414
+       },
+       "V_reg_ud": {
+        "gain": 1.2000639875975019,
+        "total_harm": 0.6478895215553088,
+        "diff_vs_entropy": 1.0303791516693264
+       },
+       "l2d_ud": {
+        "gain": 1.161723950377694,
+        "total_harm": 0.6517235252772895,
+        "diff_vs_entropy": 0.9920391144495184
+       },
+       "plugin_ens": {
+        "gain": 1.2450150313026775,
+        "total_harm": 0.6433944171847912,
+        "diff_vs_entropy": 1.075330195374502
+       },
+       "oracle": {
+        "gain": 2.359372107831706
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.24454161220740503,
+        "total_harm": 0.7189875978735779
+       },
+       "V_reg_ud": {
+        "gain": 0.7499156757122557,
+        "total_harm": 0.6179127851726078,
+        "diff_vs_entropy": 0.5053740635048507
+       },
+       "l2d_ud": {
+        "gain": 0.7508681345736207,
+        "total_harm": 0.6177222934003348,
+        "diff_vs_entropy": 0.5063265223662157
+       },
+       "plugin_ens": {
+        "gain": 0.6329850938351366,
+        "total_harm": 0.6412989015480316,
+        "diff_vs_entropy": 0.38844348162773157
+       },
+       "oracle": {
+        "gain": 1.2845336198045074
+       }
+      }
+     }
+    },
+    "46": {
+     "n": 5000,
+     "mean_dL": 0.25624589779152646,
+     "share_dL_negative": 0.0322,
+     "base_harm_no_review": 0.898406297120126,
+     "argmax_no_review_harm": 0.9033145662870724,
+     "pred_pos_rate": 0.0254,
+     "pred_pos_rate_argmax": 0.021,
+     "threshold": {
+      "raw_threshold": 0.391935621485039,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8684213402071036,
+      "dev_harm_at_0.5": 0.8773779713192024,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.1987857584889009,
+        "total_harm": 0.8884670091956809
+       },
+       "V_reg_ud": {
+        "gain": 2.6094660760177675,
+        "total_harm": 0.7679329933192376,
+        "diff_vs_entropy": 2.4106803175288665
+       },
+       "l2d_ud": {
+        "gain": 2.7116075831367223,
+        "total_harm": 0.7628259179632899,
+        "diff_vs_entropy": 2.5128218246478213
+       },
+       "plugin_ens": {
+        "gain": 2.9184216903153737,
+        "total_harm": 0.7524852126043573,
+        "diff_vs_entropy": 2.7196359318264727
+       },
+       "oracle": {
+        "gain": 4.005412957595784
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.21021319179591408,
+        "total_harm": 0.8773849779405346
+       },
+       "V_reg_ud": {
+        "gain": 1.815759521507505,
+        "total_harm": 0.7168303449693755,
+        "diff_vs_entropy": 1.605546329711591
+       },
+       "l2d_ud": {
+        "gain": 1.8182687887826001,
+        "total_harm": 0.716579418241866,
+        "diff_vs_entropy": 1.608055596986686
+       },
+       "plugin_ens": {
+        "gain": 1.9845767104816119,
+        "total_harm": 0.6999486260719647,
+        "diff_vs_entropy": 1.7743635186856979
+       },
+       "oracle": {
+        "gain": 2.668603306933156
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.24887883606121491,
+        "total_harm": 0.848630529907883
+       },
+       "V_reg_ud": {
+        "gain": 1.1141265152085487,
+        "total_harm": 0.6755809940784162,
+        "diff_vs_entropy": 0.8652476791473338
+       },
+       "l2d_ud": {
+        "gain": 1.0795058356103995,
+        "total_harm": 0.682505129998046,
+        "diff_vs_entropy": 0.8306269995491846
+       },
+       "plugin_ens": {
+        "gain": 1.1411825758923912,
+        "total_harm": 0.6701697819416477,
+        "diff_vs_entropy": 0.8923037398311764
+       },
+       "oracle": {
+        "gain": 1.4363717434316503
+       }
+      }
+     }
+    }
+   },
+   "summary": {
+    "0.05": {
+     "entropy": {
+      "gain_mean": -0.12040456666596999,
+      "gain_sd": 0.4934863988402658,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7637455209661483,
+      "total_harm_sd": 0.10915916715475245
+     },
+     "V_reg_ud": {
+      "gain_mean": 1.5448568312512343,
+      "gain_sd": 1.001764786310788,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.6652613979172042,
+      "total_harm_mean": 0.6804824510702882,
+      "total_harm_sd": 0.08177461765449365
+     },
+     "l2d_ud": {
+      "gain_mean": 1.568103829300163,
+      "gain_sd": 1.032255973854615,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.688508395966133,
+      "total_harm_mean": 0.6793201011678416,
+      "total_harm_sd": 0.0802963518966092
+     },
+     "plugin_ens": {
+      "gain_mean": 1.6577001434586733,
+      "gain_sd": 1.1529996328880032,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.7781047101246432,
+      "total_harm_mean": 0.6748402854599163,
+      "total_harm_sd": 0.07452609212012175
+     },
+     "oracle": {
+      "gain_mean": 3.040793816168786,
+      "gain_sd": 0.800319611912106,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.023246998048928724,
+       "minus_V_reg_ud_sd": 0.04877632237999467,
+       "n_sn_ahead_of_V_reg": 3
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.112843312207439,
+       "minus_V_reg_ud_sd": 0.17165839661580312,
+       "n_sn_ahead_of_V_reg": 4
+      }
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain_mean": -0.018388207008858504,
+      "gain_sd": 0.41633489563709,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7595641133337356,
+      "total_harm_sd": 0.09369603670756087
+     },
+     "V_reg_ud": {
+      "gain_mean": 1.0993176089803172,
+      "gain_sd": 0.6918289156271913,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.1177058159891757,
+      "total_harm_mean": 0.6477935317348182,
+      "total_harm_sd": 0.06280638037196228
+     },
+     "l2d_ud": {
+      "gain_mean": 1.1053965577361093,
+      "gain_sd": 0.6806178327290874,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.123784764744968,
+      "total_harm_mean": 0.6471856368592389,
+      "total_harm_sd": 0.063901746750018
+     },
+     "plugin_ens": {
+      "gain_mean": 1.1254894287894857,
+      "gain_sd": 0.8132410445384323,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.143877635798344,
+      "total_harm_mean": 0.6451763497539013,
+      "total_harm_sd": 0.050853960953426015
+     },
+     "oracle": {
+      "gain_mean": 2.13171864205857,
+      "gain_sd": 0.6098173598694051,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.006078948755792157,
+       "minus_V_reg_ud_sd": 0.029499276563994602,
+       "n_sn_ahead_of_V_reg": 4
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.026171819809168377,
+       "minus_V_reg_ud_sd": 0.12281537569765329,
+       "n_sn_ahead_of_V_reg": 3
+      }
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain_mean": 0.13018147559627313,
+      "gain_sd": 0.24473266989342396,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7316889975135953,
+      "total_harm_sd": 0.08841564966060118
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.6983043908067865,
+      "gain_sd": 0.4129961599347209,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5681229152105134,
+      "total_harm_mean": 0.6180644144714925,
+      "total_harm_sd": 0.04949274956903376
+     },
+     "l2d_ud": {
+      "gain_mean": 0.6820021241029386,
+      "gain_sd": 0.407386868084282,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5518206485066653,
+      "total_harm_mean": 0.6213248678122621,
+      "total_harm_sd": 0.05089617760551187
+     },
+     "plugin_ens": {
+      "gain_mean": 0.6131808651156393,
+      "gain_sd": 0.4642609314173067,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.48299938951936616,
+      "total_harm_mean": 0.6350891196097219,
+      "total_harm_sd": 0.039514340752027796
+     },
+     "oracle": {
+      "gain_mean": 1.1401719752298618,
+      "gain_sd": 0.35849402037751066,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.016302266703848035,
+       "minus_V_reg_ud_sd": 0.013186991906773866,
+       "n_sn_ahead_of_V_reg": 1
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.0851235256911472,
+       "minus_V_reg_ud_sd": 0.06549287858111458,
+       "n_sn_ahead_of_V_reg": 1
+      }
+     }
+    },
+    "no_review": {
+     "argmax_harm_mean": 0.8009232666733581,
+     "argmax_harm_sd": 0.08966187073407676,
+     "rethreshold_harm_mean": 0.7577252926328499,
+     "rethreshold_harm_sd": 0.13184572716798618,
+     "threshold_reduction_mean": 0.04319797404050829
+    }
+   }
+  },
+  "detox": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "per_seed": {
+    "42": {
+     "n": 31866,
+     "mean_dL": -0.10655308692090255,
+     "share_dL_negative": 0.2937613757609992,
+     "base_harm_no_review": 0.6072117731355262,
+     "argmax_no_review_harm": 0.6913747168258658,
+     "pred_pos_rate": 0.21995230025732757,
+     "pred_pos_rate_argmax": 0.11859034707839076,
+     "threshold": {
+      "raw_threshold": 0.005625761140238531,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.5968525125364053,
+      "dev_harm_at_0.5": 0.6849173236666848,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.6916086260654828,
+        "total_harm": 0.6417856933427162
+       },
+       "V_reg_ud": {
+        "gain": 0.5130278894368836,
+        "total_harm": 0.5815652085251906,
+        "diff_vs_entropy": 1.2046365155023664
+       },
+       "l2d_ud": {
+        "gain": 0.5260539243873893,
+        "total_harm": 0.5809140294102669,
+        "diff_vs_entropy": 1.217662550452872
+       },
+       "plugin_ens": {
+        "gain": 0.3698061479948142,
+        "total_harm": 0.5887249472472522,
+        "diff_vs_entropy": 1.061414774060297
+       },
+       "oracle": {
+        "gain": 1.5962713279307075
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.5974269408411115,
+        "total_harm": 0.6669619664594646
+       },
+       "V_reg_ud": {
+        "gain": 0.355658465771419,
+        "total_harm": 0.57164146213278,
+        "diff_vs_entropy": 0.9530854066125305
+       },
+       "l2d_ud": {
+        "gain": 0.3460583335576861,
+        "total_harm": 0.5726015958604259,
+        "diff_vs_entropy": 0.9434852743987976
+       },
+       "plugin_ens": {
+        "gain": 0.08976692536481419,
+        "total_harm": 0.5982339537939815,
+        "diff_vs_entropy": 0.6871938662059257
+       },
+       "oracle": {
+        "gain": 0.9833911515206207
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.40716076151467384,
+        "total_harm": 0.6886413699827306
+       },
+       "V_reg_ud": {
+        "gain": 0.2177127875384368,
+        "total_harm": 0.5636705820546734,
+        "diff_vs_entropy": 0.6248735490531107
+       },
+       "l2d_ud": {
+        "gain": 0.20773554938030767,
+        "total_harm": 0.5656659670663395,
+        "diff_vs_entropy": 0.6148963108949815
+       },
+       "plugin_ens": {
+        "gain": 0.04219328853089444,
+        "total_harm": 0.5987733802463218,
+        "diff_vs_entropy": 0.4493540500455683
+       },
+       "oracle": {
+        "gain": 0.5042744372079037
+       }
+      }
+     }
+    },
+    "43": {
+     "n": 31866,
+     "mean_dL": -0.06330132623363068,
+     "share_dL_negative": 0.28189920291219484,
+     "base_harm_no_review": 0.6504635338227981,
+     "argmax_no_review_harm": 0.7183804826661262,
+     "pred_pos_rate": 0.20598757296177744,
+     "pred_pos_rate_argmax": 0.12248164187535304,
+     "threshold": {
+      "raw_threshold": 0.045774204044935284,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.6377747138825359,
+      "dev_harm_at_0.5": 0.710969459819045,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.44582859463105873,
+        "total_harm": 0.6727507663354221
+       },
+       "V_reg_ud": {
+        "gain": 1.0106012208869881,
+        "total_harm": 0.5999429870057212,
+        "diff_vs_entropy": 1.4564298155180468
+       },
+       "l2d_ud": {
+        "gain": 0.9503920626610696,
+        "total_harm": 0.6029528780825394,
+        "diff_vs_entropy": 1.3962206572921283
+       },
+       "plugin_ens": {
+        "gain": 0.671029541068775,
+        "total_harm": 0.6169183741252345,
+        "diff_vs_entropy": 1.1168581356998337
+       },
+       "oracle": {
+        "gain": 1.9790811549766816
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.31054166602796207,
+        "total_harm": 0.6815215985196886
+       },
+       "V_reg_ud": {
+        "gain": 0.6563502769505115,
+        "total_harm": 0.5848202672489802,
+        "diff_vs_entropy": 0.9668919429784736
+       },
+       "l2d_ud": {
+        "gain": 0.6424996332438443,
+        "total_harm": 0.5862055054807366,
+        "diff_vs_entropy": 0.9530412992718064
+       },
+       "plugin_ens": {
+        "gain": 0.38333705046394373,
+        "total_harm": 0.6121250169135974,
+        "diff_vs_entropy": 0.6938787164919058
+       },
+       "oracle": {
+        "gain": 1.2359401325979986
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.1133773355841555,
+        "total_harm": 0.6731382893515065
+       },
+       "V_reg_ud": {
+        "gain": 0.3792068925270088,
+        "total_harm": 0.5746245353267638,
+        "diff_vs_entropy": 0.4925842281111643
+       },
+       "l2d_ud": {
+        "gain": 0.36650869198121266,
+        "total_harm": 0.5771640957384364,
+        "diff_vs_entropy": 0.47988602756536813
+       },
+       "plugin_ens": {
+        "gain": 0.1904949610940438,
+        "total_harm": 0.6123657372040715,
+        "diff_vs_entropy": 0.30387229667819926
+       },
+       "oracle": {
+        "gain": 0.6366673005997259
+       }
+      }
+     }
+    },
+    "44": {
+     "n": 31866,
+     "mean_dL": -0.1090692103088015,
+     "share_dL_negative": 0.29256888219418814,
+     "base_harm_no_review": 0.6046956497476272,
+     "argmax_no_review_harm": 0.6946184134418089,
+     "pred_pos_rate": 0.20730559216720015,
+     "pred_pos_rate_argmax": 0.1144480010042051,
+     "threshold": {
+      "raw_threshold": 0.00540812012388479,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.59752406873585,
+      "dev_harm_at_0.5": 0.6941373564144815,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.683784070421347,
+        "total_harm": 0.6388784158362861
+       },
+       "V_reg_ud": {
+        "gain": 0.5001118306773621,
+        "total_harm": 0.5796947664780283,
+        "diff_vs_entropy": 1.1838959010987091
+       },
+       "l2d_ud": {
+        "gain": 0.4862516651996192,
+        "total_harm": 0.5803876442664563,
+        "diff_vs_entropy": 1.1700357356209663
+       },
+       "plugin_ens": {
+        "gain": 0.28325449611102743,
+        "total_harm": 0.5905355916196894,
+        "diff_vs_entropy": 0.9670385665323744
+       },
+       "oracle": {
+        "gain": 1.5369966589098474
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.5834654010073986,
+        "total_harm": 0.663049513835074
+       },
+       "V_reg_ud": {
+        "gain": 0.3586858918132217,
+        "total_harm": 0.5688225581387419,
+        "diff_vs_entropy": 0.9421512928206204
+       },
+       "l2d_ud": {
+        "gain": 0.34873512461597567,
+        "total_harm": 0.5698177597661073,
+        "diff_vs_entropy": 0.9322005256233743
+       },
+       "plugin_ens": {
+        "gain": 0.06460054400102029,
+        "total_harm": 0.5982347844450712,
+        "diff_vs_entropy": 0.648065945008419
+       },
+       "oracle": {
+        "gain": 0.9196364863188122
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.33666764775051605,
+        "total_harm": 0.6720270662766563
+       },
+       "V_reg_ud": {
+        "gain": 0.21288989843056977,
+        "total_harm": 0.562119006218536,
+        "diff_vs_entropy": 0.5495575461810858
+       },
+       "l2d_ud": {
+        "gain": 0.20889686948629055,
+        "total_harm": 0.5629175869460165,
+        "diff_vs_entropy": 0.5455645172368067
+       },
+       "plugin_ens": {
+        "gain": 0.031153283350445926,
+        "total_harm": 0.5984651886043274,
+        "diff_vs_entropy": 0.367820931100962
+       },
+       "oracle": {
+        "gain": 0.47166185250749815
+       }
+      }
+     }
+    },
+    "45": {
+     "n": 31866,
+     "mean_dL": -0.11222912807048917,
+     "share_dL_negative": 0.29542459047260405,
+     "base_harm_no_review": 0.6015357319859396,
+     "argmax_no_review_harm": 0.6908018415118872,
+     "pred_pos_rate": 0.21675139647272956,
+     "pred_pos_rate_argmax": 0.11516977342622231,
+     "threshold": {
+      "raw_threshold": 0.0033145679417089695,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.5935550266426597,
+      "dev_harm_at_0.5": 0.6881931698739304,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.7880488190548814,
+        "total_harm": 0.6409307539138385
+       },
+       "V_reg_ud": {
+        "gain": 0.48444776405669554,
+        "total_harm": 0.5773179045792266,
+        "diff_vs_entropy": 1.272496583111577
+       },
+       "l2d_ud": {
+        "gain": 0.49591089661668314,
+        "total_harm": 0.5767448558700048,
+        "diff_vs_entropy": 1.2839597156715645
+       },
+       "plugin_ens": {
+        "gain": 0.33985057925792944,
+        "total_harm": 0.5845464025201177,
+        "diff_vs_entropy": 1.127899398312811
+       },
+       "oracle": {
+        "gain": 1.5482246049225048
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.6957381006675672,
+        "total_harm": 0.6711182753496355
+       },
+       "V_reg_ud": {
+        "gain": 0.33173449716771464,
+        "total_harm": 0.5683581181507075,
+        "diff_vs_entropy": 1.0274725978352819
+       },
+       "l2d_ud": {
+        "gain": 0.3342476879164273,
+        "total_harm": 0.5681067675288488,
+        "diff_vs_entropy": 1.0299857885839945
+       },
+       "plugin_ens": {
+        "gain": 0.03926858414036428,
+        "total_harm": 0.5976083806504929,
+        "diff_vs_entropy": 0.7350066848079315
+       },
+       "oracle": {
+        "gain": 0.9364188008639844
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.48916439129343714,
+        "total_harm": 0.6993655401109968
+       },
+       "V_reg_ud": {
+        "gain": 0.20441471239629108,
+        "total_harm": 0.5606540724710471,
+        "diff_vs_entropy": 0.6935791036897282
+       },
+       "l2d_ud": {
+        "gain": 0.19713446240242685,
+        "total_harm": 0.5621100767769185,
+        "diff_vs_entropy": 0.686298853695864
+       },
+       "plugin_ens": {
+        "gain": 0.017446781215131883,
+        "total_harm": 0.5980464852438309,
+        "diff_vs_entropy": 0.506611172508569
+       },
+       "oracle": {
+        "gain": 0.479529280838423
+       }
+      }
+     }
+    },
+    "46": {
+     "n": 31866,
+     "mean_dL": -0.109203769989586,
+     "share_dL_negative": 0.29325927320655243,
+     "base_harm_no_review": 0.6045610900668428,
+     "argmax_no_review_harm": 0.6888389087355483,
+     "pred_pos_rate": 0.2163748195568945,
+     "pred_pos_rate_argmax": 0.11677022531852131,
+     "threshold": {
+      "raw_threshold": 0.0021200690690062994,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.5975386882879445,
+      "dev_harm_at_0.5": 0.6844320561121942,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.7260948048357344,
+        "total_harm": 0.6408589945450742
+       },
+       "V_reg_ud": {
+        "gain": 0.5315348951671213,
+        "total_harm": 0.5779893494027737,
+        "diff_vs_entropy": 1.2576297000028558
+       },
+       "l2d_ud": {
+        "gain": 0.49255645132120657,
+        "total_harm": 0.5799379046355153,
+        "diff_vs_entropy": 1.218651256156941
+       },
+       "plugin_ens": {
+        "gain": 0.3798615672216082,
+        "total_harm": 0.5855715878831981,
+        "diff_vs_entropy": 1.1059563720573427
+       },
+       "oracle": {
+        "gain": 1.5668864675134893
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.6373758481013041,
+        "total_harm": 0.66830667557801
+       },
+       "V_reg_ud": {
+        "gain": 0.3632033205721001,
+        "total_harm": 0.5682361988767567,
+        "diff_vs_entropy": 1.0005791686734042
+       },
+       "l2d_ud": {
+        "gain": 0.3564580034939679,
+        "total_harm": 0.5689108152555933,
+        "diff_vs_entropy": 0.993833851595272
+       },
+       "plugin_ens": {
+        "gain": 0.08112406836427705,
+        "total_harm": 0.5964476649153663,
+        "diff_vs_entropy": 0.7184999164655812
+       },
+       "oracle": {
+        "gain": 0.9548663397398259
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.43931129761136767,
+        "total_harm": 0.6924205923475573
+       },
+       "V_reg_ud": {
+        "gain": 0.22092481391655455,
+        "total_harm": 0.5603775138699495,
+        "diff_vs_entropy": 0.6602361115279223
+       },
+       "l2d_ud": {
+        "gain": 0.21383831310589071,
+        "total_harm": 0.5617947695552052,
+        "diff_vs_entropy": 0.6531496107172584
+       },
+       "plugin_ens": {
+        "gain": 0.0381531761943496,
+        "total_harm": 0.5969306942880632,
+        "diff_vs_entropy": 0.47746447380571727
+       },
+       "oracle": {
+        "gain": 0.4898747193997012
+       }
+      }
+     }
+    }
+   },
+   "summary": {
+    "0.05": {
+     "entropy": {
+      "gain_mean": -0.6670729830017008,
+      "gain_sd": 0.13033520818467884,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.6470409247946675,
+      "total_harm_sd": 0.01441171755867176
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.6079447200450101,
+      "gain_sd": 0.22575393346995218,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.2750177030467111,
+      "total_harm_mean": 0.5833020431981881,
+      "total_harm_sd": 0.009447019122418854
+     },
+     "l2d_ud": {
+      "gain_mean": 0.5902330000371936,
+      "gain_sd": 0.2019176747456201,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.2573059830388942,
+      "total_harm_mean": 0.5841874624529565,
+      "total_harm_sd": 0.010615389068220665
+     },
+     "plugin_ens": {
+      "gain_mean": 0.40876046633083085,
+      "gain_sd": 0.1513588236178026,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 1.0758334493325319,
+      "total_harm_mean": 0.5932593806790983,
+      "total_harm_sd": 0.013441970007628022
+     },
+     "oracle": {
+      "gain_mean": 1.645492042850646,
+      "gain_sd": 0.1878266579841092,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.017711720007816567,
+       "minus_V_reg_ud_sd": 0.031894834505121795,
+       "n_sn_ahead_of_V_reg": 2
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.1991842537141793,
+       "minus_V_reg_ud_sd": 0.08424637400936051,
+       "n_sn_ahead_of_V_reg": 0
+      }
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain_mean": -0.5649095913290687,
+      "gain_sd": 0.14872137938138658,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.6701916059483745,
+      "total_harm_sd": 0.0069681500652896385
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.41312649045499333,
+      "gain_sd": 0.13651111898042997,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.9780360817840622,
+      "total_harm_mean": 0.5723757209095932,
+      "total_harm_sd": 0.007094145646397202
+     },
+     "l2d_ud": {
+      "gain_mean": 0.4055997565655803,
+      "gain_sd": 0.1326709732630036,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.9705093478946489,
+      "total_harm_mean": 0.5731284887783424,
+      "total_harm_sd": 0.0075042215256850035
+     },
+     "plugin_ens": {
+      "gain_mean": 0.1316194344668839,
+      "gain_sd": 0.14202410354806422,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6965290257959527,
+      "total_harm_mean": 0.600529960143702,
+      "total_harm_sd": 0.006522759753529809
+     },
+     "oracle": {
+      "gain_mean": 1.0060505822082484,
+      "gain_sd": 0.1306698729586503,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.007526733889413139,
+       "minus_V_reg_ud_sd": 0.006155839756640345,
+       "n_sn_ahead_of_V_reg": 1
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.2815070559881095,
+       "minus_V_reg_ud_sd": 0.012192485880757319,
+       "n_sn_ahead_of_V_reg": 0
+      }
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain_mean": -0.35713628675083003,
+      "gain_sd": 0.14707480437760567,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.6851185716138894,
+      "total_harm_sd": 0.012079118361672395
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.2470298209617722,
+      "gain_sd": 0.07415072467215299,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6041661077126023,
+      "total_harm_mean": 0.564289141988194,
+      "total_harm_sd": 0.005925095485369642
+     },
+     "l2d_ud": {
+      "gain_mean": 0.23882277727122564,
+      "gain_sd": 0.07163764296138135,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5959590640220558,
+      "total_harm_mean": 0.5659304992165832,
+      "total_harm_sd": 0.006462220900625648
+     },
+     "plugin_ens": {
+      "gain_mean": 0.06388829807697313,
+      "gain_sd": 0.07139785139521122,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.42102458482780314,
+      "total_harm_mean": 0.6009162971173229,
+      "total_harm_sd": 0.006438372349833163
+     },
+     "oracle": {
+      "gain_mean": 0.5164015181106503,
+      "gain_sd": 0.06832970645795998,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.008207043690546511,
+       "minus_V_reg_ud_sd": 0.003285443711857643,
+       "n_sn_ahead_of_V_reg": 0
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.18314152288479907,
+       "minus_V_reg_ud_sd": 0.0051448197442318,
+       "n_sn_ahead_of_V_reg": 0
+      }
+     }
+    },
+    "no_review": {
+     "argmax_harm_mean": 0.6968028726362473,
+     "argmax_harm_sd": 0.012239966172774445,
+     "rethreshold_harm_mean": 0.6136935557517468,
+     "rethreshold_harm_sd": 0.02065321835631725,
+     "threshold_reduction_mean": 0.08310931688450049
+    }
+   }
+  },
+  "mhs": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "per_seed": {
+    "42": {
+     "n": 5972,
+     "mean_dL": -0.021128739827393394,
+     "share_dL_negative": 0.2469859343603483,
+     "base_harm_no_review": 0.8265321040871635,
+     "argmax_no_review_harm": 0.9527879647703517,
+     "pred_pos_rate": 0.5133958472873409,
+     "pred_pos_rate_argmax": 0.3526456798392498,
+     "threshold": {
+      "raw_threshold": 0.0961332842707634,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8765918378141404,
+      "dev_harm_at_0.5": 0.9761110785175092,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.19619205717095514,
+        "total_harm": 0.8167093604344314
+       },
+       "V_reg_ud": {
+        "gain": 0.6416276477146042,
+        "total_harm": 0.7944077459715126,
+        "diff_vs_entropy": 0.4454355905436491
+       },
+       "l2d_ud": {
+        "gain": 0.6078483835005575,
+        "total_harm": 0.7960989716915394,
+        "diff_vs_entropy": 0.41165632632960236
+       },
+       "plugin_ens": {
+        "gain": 0.9977257525083612,
+        "total_harm": 0.7765789895526691,
+        "diff_vs_entropy": 0.801533695337406
+       },
+       "oracle": {
+        "gain": 2.430602006688963
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.10555488087387206,
+        "total_harm": 0.8159801509924378
+       },
+       "V_reg_ud": {
+        "gain": 0.4833835845896147,
+        "total_harm": 0.7782099339599029,
+        "diff_vs_entropy": 0.3778287037157427
+       },
+       "l2d_ud": {
+        "gain": 0.5964265773310999,
+        "total_harm": 0.7669094204524236,
+        "diff_vs_entropy": 0.4908716964572279
+       },
+       "plugin_ens": {
+        "gain": 0.7499720826353993,
+        "total_harm": 0.7515600121023455,
+        "diff_vs_entropy": 0.6444172017615272
+       },
+       "oracle": {
+        "gain": 2.2156616415410384
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.054030289574187845,
+        "total_harm": 0.8157296650798661
+       },
+       "V_reg_ud": {
+        "gain": 0.4499860413176996,
+        "total_harm": 0.7365650355450782,
+        "diff_vs_entropy": 0.3959557517435117
+       },
+       "l2d_ud": {
+        "gain": 0.46527079843662755,
+        "total_harm": 0.7335091078826536,
+        "diff_vs_entropy": 0.4112405088624397
+       },
+       "plugin_ens": {
+        "gain": 0.39334170854271355,
+        "total_harm": 0.7478901081059177,
+        "diff_vs_entropy": 0.3393114189685257
+       },
+       "oracle": {
+        "gain": 1.996541038525963
+       }
+      }
+     }
+    },
+    "43": {
+     "n": 5972,
+     "mean_dL": 0.003888004981715775,
+     "share_dL_negative": 0.24028801071667782,
+     "base_harm_no_review": 0.8515488488962726,
+     "argmax_no_review_harm": 0.9497611575792956,
+     "pred_pos_rate": 0.49815807099799064,
+     "pred_pos_rate_argmax": 0.36051574012056264,
+     "threshold": {
+      "raw_threshold": 0.09577780891041358,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8549163434516975,
+      "dev_harm_at_0.5": 0.9606875213119743,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.2863210702341137,
+        "total_harm": 0.8372136178179068
+       },
+       "V_reg_ud": {
+        "gain": 0.7636566332218505,
+        "total_harm": 0.813314868096987,
+        "diff_vs_entropy": 0.47733556298773683
+       },
+       "l2d_ud": {
+        "gain": 0.8303455964325528,
+        "total_harm": 0.8099759531606173,
+        "diff_vs_entropy": 0.5440245261984391
+       },
+       "plugin_ens": {
+        "gain": 1.066098104793757,
+        "total_harm": 0.798172537219559,
+        "diff_vs_entropy": 0.7797770345596433
+       },
+       "oracle": {
+        "gain": 2.741638795986622
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.13997446972772012,
+        "total_harm": 0.837556089615052
+       },
+       "V_reg_ud": {
+        "gain": 0.6973981016192071,
+        "total_harm": 0.7818323943305213,
+        "diff_vs_entropy": 0.557423631891487
+       },
+       "l2d_ud": {
+        "gain": 0.6911781127861529,
+        "total_harm": 0.7824541849087754,
+        "diff_vs_entropy": 0.5512036430584328
+       },
+       "plugin_ens": {
+        "gain": 0.8320770519262981,
+        "total_harm": 0.7683690096464401,
+        "diff_vs_entropy": 0.692102582198578
+       },
+       "oracle": {
+        "gain": 2.3714405360134005
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.08562095904029778,
+        "total_harm": 0.8344303919146725
+       },
+       "V_reg_ud": {
+        "gain": 0.5593662758235621,
+        "total_harm": 0.7397130596576033,
+        "diff_vs_entropy": 0.47374531678326437
+       },
+       "l2d_ud": {
+        "gain": 0.5190954773869346,
+        "total_harm": 0.7477645220375988,
+        "diff_vs_entropy": 0.43347451834663686
+       },
+       "plugin_ens": {
+        "gain": 0.43683696259073146,
+        "total_harm": 0.7642107153843279,
+        "diff_vs_entropy": 0.3512160035504337
+       },
+       "oracle": {
+        "gain": 2.0614098269123393
+       }
+      }
+     }
+    },
+    "44": {
+     "n": 5972,
+     "mean_dL": 0.017719217305895277,
+     "share_dL_negative": 0.21902210314802412,
+     "base_harm_no_review": 0.8653800612204521,
+     "argmax_no_review_harm": 0.9675106552350223,
+     "pred_pos_rate": 0.4450770261219022,
+     "pred_pos_rate_argmax": 0.3357334226389819,
+     "threshold": {
+      "raw_threshold": 0.152763753829889,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8679774301881134,
+      "dev_harm_at_0.5": 1.003245739334249,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": -0.06916387959866226,
+        "total_harm": 0.8688428877442297
+       },
+       "V_reg_ud": {
+        "gain": 0.9243032329988851,
+        "total_harm": 0.8191029904457255,
+        "diff_vs_entropy": 0.9934671125975473
+       },
+       "l2d_ud": {
+        "gain": 0.8543478260869565,
+        "total_harm": 0.8226054463510616,
+        "diff_vs_entropy": 0.9235117056856187
+       },
+       "plugin_ens": {
+        "gain": 1.228695652173913,
+        "total_harm": 0.8038629815151607,
+        "diff_vs_entropy": 1.2978595317725752
+       },
+       "oracle": {
+        "gain": 3.036789297658863
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.032459924465468054,
+        "total_harm": 0.8686249665965211
+       },
+       "V_reg_ud": {
+        "gain": 0.7132216638749301,
+        "total_harm": 0.7940817803541873,
+        "diff_vs_entropy": 0.7456815883403982
+       },
+       "l2d_ud": {
+        "gain": 0.7739475153545504,
+        "total_harm": 0.7880112288918073,
+        "diff_vs_entropy": 0.8064074398200185
+       },
+       "plugin_ens": {
+        "gain": 0.8408096035734226,
+        "total_harm": 0.7813272592557279,
+        "diff_vs_entropy": 0.8732695280388907
+       },
+       "oracle": {
+        "gain": 2.5192629815745393
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.027117329782899675,
+        "total_harm": 0.8599584115619152
+       },
+       "V_reg_ud": {
+        "gain": 0.6115633724176436,
+        "total_harm": 0.7431083487846406,
+        "diff_vs_entropy": 0.5844460426347439
+       },
+       "l2d_ud": {
+        "gain": 0.5940089335566722,
+        "total_harm": 0.7466180607739239,
+        "diff_vs_entropy": 0.5668916037737725
+       },
+       "plugin_ens": {
+        "gain": 0.4363874930206588,
+        "total_harm": 0.7781317915173933,
+        "diff_vs_entropy": 0.40927016323775917
+       },
+       "oracle": {
+        "gain": 1.9965326633165827
+       }
+      }
+     }
+    },
+    "45": {
+     "n": 5972,
+     "mean_dL": 0.00981566740636413,
+     "share_dL_negative": 0.2268921634293369,
+     "base_harm_no_review": 0.857476511320921,
+     "argmax_no_review_harm": 0.953043140164694,
+     "pred_pos_rate": 0.4660080375083724,
+     "pred_pos_rate_argmax": 0.3392498325519089,
+     "threshold": {
+      "raw_threshold": 0.10067497469653287,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8799247808462302,
+      "dev_harm_at_0.5": 0.9882323035844743,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.11240802675585279,
+        "total_harm": 0.8518485809793268
+       },
+       "V_reg_ud": {
+        "gain": 0.6643924191750278,
+        "total_harm": 0.8242123898652389,
+        "diff_vs_entropy": 0.551984392419175
+       },
+       "l2d_ud": {
+        "gain": 0.7569676700111482,
+        "total_harm": 0.819577426703819,
+        "diff_vs_entropy": 0.6445596432552954
+       },
+       "plugin_ens": {
+        "gain": 0.9822073578595316,
+        "total_harm": 0.8083003559290924,
+        "diff_vs_entropy": 0.8697993311036788
+       },
+       "oracle": {
+        "gain": 2.899665551839465
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": -0.0027315993246030033,
+        "total_harm": 0.8577495797731628
+       },
+       "V_reg_ud": {
+        "gain": 0.608796356941567,
+        "total_harm": 0.796617263984331,
+        "diff_vs_entropy": 0.61152795626617
+       },
+       "l2d_ud": {
+        "gain": 0.6468397543271914,
+        "total_harm": 0.7928141983046226,
+        "diff_vs_entropy": 0.6495713536517944
+       },
+       "plugin_ens": {
+        "gain": 0.8480122836404244,
+        "total_harm": 0.7727036825645022,
+        "diff_vs_entropy": 0.8507438829650273
+       },
+       "oracle": {
+        "gain": 2.4505862646566166
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.04518090985706792,
+        "total_harm": 0.8665096671094908
+       },
+       "V_reg_ud": {
+        "gain": 0.5744819305645857,
+        "total_harm": 0.7426186035690597,
+        "diff_vs_entropy": 0.6196628404216536
+       },
+       "l2d_ud": {
+        "gain": 0.5902596314907873,
+        "total_harm": 0.7394641201621801,
+        "diff_vs_entropy": 0.6354405413478552
+       },
+       "plugin_ens": {
+        "gain": 0.44089614740368505,
+        "total_harm": 0.7693268127274849,
+        "diff_vs_entropy": 0.48607705726075295
+       },
+       "oracle": {
+        "gain": 2.0180681183696256
+       }
+      }
+     }
+    },
+    "46": {
+     "n": 5972,
+     "mean_dL": -0.01145024016228958,
+     "share_dL_negative": 0.24062290689886134,
+     "base_harm_no_review": 0.8362106037522674,
+     "argmax_no_review_harm": 0.9570746359023008,
+     "pred_pos_rate": 0.4973208305425318,
+     "pred_pos_rate_argmax": 0.3431011386470194,
+     "threshold": {
+      "raw_threshold": 0.08584873957100833,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8578525567490313,
+      "dev_harm_at_0.5": 0.9758748314705974,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.07001591447307332,
+        "total_harm": 0.8327051184161239
+       },
+       "V_reg_ud": {
+        "gain": 0.7520178372352284,
+        "total_harm": 0.7985593423099812,
+        "diff_vs_entropy": 0.6820019227621551
+       },
+       "l2d_ud": {
+        "gain": 0.7435451505016722,
+        "total_harm": 0.798983544140747,
+        "diff_vs_entropy": 0.6735292360285989
+       },
+       "plugin_ens": {
+        "gain": 0.8962764771460424,
+        "total_harm": 0.7913367479808898,
+        "diff_vs_entropy": 0.8262605626729691
+       },
+       "oracle": {
+        "gain": 2.576923076923077
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.018037004624425864,
+        "total_harm": 0.8344075073422235
+       },
+       "V_reg_ud": {
+        "gain": 0.6044221105527637,
+        "total_harm": 0.7757886345627162,
+        "diff_vs_entropy": 0.5863851059283379
+       },
+       "l2d_ud": {
+        "gain": 0.616465661641541,
+        "total_harm": 0.7745846827877664,
+        "diff_vs_entropy": 0.5984286570171152
+       },
+       "plugin_ens": {
+        "gain": 0.7612618648799554,
+        "total_harm": 0.7601099116334908,
+        "diff_vs_entropy": 0.7432248602555296
+       },
+       "oracle": {
+        "gain": 2.2889447236180906
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.010525399467331876,
+        "total_harm": 0.8341062288420206
+       },
+       "V_reg_ud": {
+        "gain": 0.46815745393634833,
+        "total_harm": 0.7426104697937945,
+        "diff_vs_entropy": 0.45763205446901645
+       },
+       "l2d_ud": {
+        "gain": 0.47762881022572345,
+        "total_harm": 0.7407168329201318,
+        "diff_vs_entropy": 0.46710341075839157
+       },
+       "plugin_ens": {
+        "gain": 0.40045226130653266,
+        "total_harm": 0.7561469734776526,
+        "diff_vs_entropy": 0.3899268618392008
+       },
+       "oracle": {
+        "gain": 2.001178112786153
+       }
+      }
+     }
+    }
+   },
+   "summary": {
+    "0.05": {
+     "entropy": {
+      "gain_mean": 0.11915463780706652,
+      "gain_sd": 0.13398075888172997,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.8414639130784037,
+      "total_harm_sd": 0.019780160208558606
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.7491995540691192,
+      "gain_sd": 0.1114026631167994,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6300449162620527,
+      "total_harm_mean": 0.8099194673378891,
+      "total_harm_sd": 0.012940434862840518
+     },
+     "l2d_ud": {
+      "gain_mean": 0.7586109253065774,
+      "gain_sd": 0.0965277668378819,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6394562874995108,
+      "total_harm_mean": 0.8094482684095569,
+      "total_harm_sd": 0.011871223686072
+     },
+     "plugin_ens": {
+      "gain_mean": 1.034200668896321,
+      "gain_sd": 0.12440111688106585,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.9150460310892544,
+      "total_harm_mean": 0.7956503224394742,
+      "total_harm_sd": 0.012411238319239955
+     },
+     "oracle": {
+      "gain_mean": 2.737123745819398,
+      "gain_sd": 0.24282684067865304,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.009411371237458232,
+       "minus_V_reg_ud_sd": 0.06833979332384536,
+       "n_sn_ahead_of_V_reg": 2
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.2850011148272018,
+       "minus_V_reg_ud_sd": 0.08157843157312647,
+       "n_sn_ahead_of_V_reg": 5
+      }
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain_mean": 0.0456749662871894,
+      "gain_sd": 0.07363782009295552,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.8428636588638796,
+      "total_harm_sd": 0.02066177269001543
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.6214443635156165,
+      "gain_sd": 0.09179127278373934,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5757693972284272,
+      "total_harm_mean": 0.7853060014383317,
+      "total_harm_sd": 0.009459906820463545
+     },
+     "l2d_ud": {
+      "gain_mean": 0.6649715242881071,
+      "gain_sd": 0.07060903174516958,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6192965580009178,
+      "total_harm_mean": 0.7809547430690791,
+      "total_harm_sd": 0.01037470182552671
+     },
+     "plugin_ens": {
+      "gain_mean": 0.8064265773311,
+      "gain_sd": 0.04689475325643053,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.7607516110439106,
+      "total_harm_mean": 0.7668139750405013,
+      "total_harm_sd": 0.011460476184911918
+     },
+     "oracle": {
+      "gain_mean": 2.369179229480737,
+      "gain_sd": 0.12161679290270895,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.043527160772490615,
+       "minus_V_reg_ud_sd": 0.046433592607768887,
+       "n_sn_ahead_of_V_reg": 4
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.1849822138154834,
+       "minus_V_reg_ud_sd": 0.06367377852392252,
+       "n_sn_ahead_of_V_reg": 5
+      }
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain_mean": 0.026422613601529855,
+      "gain_sd": 0.04910930791302738,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.842146872901593,
+      "total_harm_sd": 0.02081382686986637
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.5327110148119678,
+      "gain_sd": 0.07014910923121474,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.506288401210438,
+      "total_harm_mean": 0.7409231034700353,
+      "total_harm_sd": 0.0027818242597213807
+     },
+     "l2d_ud": {
+      "gain_mean": 0.529252730219349,
+      "gain_sd": 0.0607805362938384,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5028301166178192,
+      "total_harm_mean": 0.7416145287552977,
+      "total_harm_sd": 0.005787609879870311
+     },
+     "plugin_ens": {
+      "gain_mean": 0.4215829145728643,
+      "gain_sd": 0.022742761001168843,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.3951603009713344,
+      "total_harm_mean": 0.7631412802425552,
+      "total_harm_sd": 0.011679453225521068
+     },
+     "oracle": {
+      "gain_mean": 2.0147459519821327,
+      "gain_sd": 0.027548970177746164,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.0034582845926188544,
+       "minus_V_reg_ud_sd": 0.02471013509418203,
+       "n_sn_ahead_of_V_reg": 3
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.11112810023910358,
+       "minus_V_reg_ud_sd": 0.04896550575999858,
+       "n_sn_ahead_of_V_reg": 0
+      }
+     }
+    },
+    "no_review": {
+     "argmax_harm_mean": 0.956035510730333,
+     "argmax_harm_sd": 0.006921471417891315,
+     "rethreshold_harm_mean": 0.8474296258554153,
+     "rethreshold_harm_sd": 0.01583271067140084,
+     "threshold_reduction_mean": 0.10860588487491758
+    }
+   }
+  },
+  "hx": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "per_seed": {
+    "42": {
+     "n": 1924,
+     "mean_dL": 0.1459055209055209,
+     "share_dL_negative": 0.3076923076923077,
+     "base_harm_no_review": 0.6918745668745668,
+     "argmax_no_review_harm": 0.8327269577269578,
+     "decision_class_share": [
+      0.2182952182952183,
+      0.3264033264033264,
+      0.4553014553014553
+     ],
+     "decision_class_share_argmax": [
+      0.4074844074844075,
+      0.23492723492723494,
+      0.3575883575883576
+     ],
+     "threshold": {
+      "temperature": 1.4200000000000002,
+      "rule": "expected-loss rule on the temperature-calibrated 3-class distribution"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.34722222222222227,
+        "total_harm": 0.6745495495495495
+       },
+       "V_reg_ud": {
+        "gain": 0.8049768518518517,
+        "total_harm": 0.6517094017094016,
+        "diff_vs_entropy": 0.4577546296296295
+       },
+       "l2d_ud": {
+        "gain": 0.779513888888889,
+        "total_harm": 0.6529799029799029,
+        "diff_vs_entropy": 0.4322916666666667
+       },
+       "plugin_ens": {
+        "gain": 0.7835648148148149,
+        "total_harm": 0.6527777777777777,
+        "diff_vs_entropy": 0.4363425925925926
+       },
+       "oracle": {
+        "gain": 2.828125
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.38425925925925924,
+        "total_harm": 0.6535285285285285
+       },
+       "V_reg_ud": {
+        "gain": 0.736111111111111,
+        "total_harm": 0.6184164934164934,
+        "diff_vs_entropy": 0.3518518518518518
+       },
+       "l2d_ud": {
+        "gain": 0.687789351851852,
+        "total_harm": 0.6232386232386232,
+        "diff_vs_entropy": 0.3035300925925927
+       },
+       "plugin_ens": {
+        "gain": 0.6698495370370372,
+        "total_harm": 0.6250288750288749,
+        "diff_vs_entropy": 0.28559027777777796
+       },
+       "oracle": {
+        "gain": 2.0130208333333335
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.36363636363636365,
+        "total_harm": 0.6191094941094941
+       },
+       "V_reg_ud": {
+        "gain": 0.5966810966810966,
+        "total_harm": 0.5724763224763224,
+        "diff_vs_entropy": 0.23304473304473294
+       },
+       "l2d_ud": {
+        "gain": 0.5868686868686869,
+        "total_harm": 0.5744398244398244,
+        "diff_vs_entropy": 0.22323232323232323
+       },
+       "plugin_ens": {
+        "gain": 0.5222222222222224,
+        "total_harm": 0.5873758373758373,
+        "diff_vs_entropy": 0.15858585858585872
+       },
+       "oracle": {
+        "gain": 1.5051948051948052
+       }
+      }
+     }
+    },
+    "43": {
+     "n": 1924,
+     "mean_dL": 0.1219103719103719,
+     "share_dL_negative": 0.30405405405405406,
+     "base_harm_no_review": 0.6678794178794178,
+     "argmax_no_review_harm": 0.7952182952182952,
+     "decision_class_share": [
+      0.20218295218295218,
+      0.3404365904365904,
+      0.4573804573804574
+     ],
+     "decision_class_share_argmax": [
+      0.3908523908523909,
+      0.2577962577962578,
+      0.35135135135135137
+     ],
+     "threshold": {
+      "temperature": 1.55,
+      "rule": "expected-loss rule on the temperature-calibrated 3-class distribution"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.5196759259259259,
+        "total_harm": 0.6419496419496419
+       },
+       "V_reg_ud": {
+        "gain": 0.6556712962962963,
+        "total_harm": 0.6351640101640101,
+        "diff_vs_entropy": 0.13599537037037035
+       },
+       "l2d_ud": {
+        "gain": 0.6834490740740741,
+        "total_harm": 0.6337780087780087,
+        "diff_vs_entropy": 0.16377314814814814
+       },
+       "plugin_ens": {
+        "gain": 0.703125,
+        "total_harm": 0.6327962577962578,
+        "diff_vs_entropy": 0.18344907407407407
+       },
+       "oracle": {
+        "gain": 2.269675925925926
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.390625,
+        "total_harm": 0.6288981288981289
+       },
+       "V_reg_ud": {
+        "gain": 0.5972222222222222,
+        "total_harm": 0.6082813582813582,
+        "diff_vs_entropy": 0.2065972222222222
+       },
+       "l2d_ud": {
+        "gain": 0.5630787037037037,
+        "total_harm": 0.6116886116886117,
+        "diff_vs_entropy": 0.17245370370370372
+       },
+       "plugin_ens": {
+        "gain": 0.5639467592592592,
+        "total_harm": 0.6116019866019866,
+        "diff_vs_entropy": 0.1733217592592592
+       },
+       "oracle": {
+        "gain": 1.7097800925925928
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.33968253968253964,
+        "total_harm": 0.5999075999075999
+       },
+       "V_reg_ud": {
+        "gain": 0.5031746031746032,
+        "total_harm": 0.5671921921921922,
+        "diff_vs_entropy": 0.16349206349206352
+       },
+       "l2d_ud": {
+        "gain": 0.4874458874458875,
+        "total_harm": 0.5703395703395703,
+        "diff_vs_entropy": 0.14776334776334787
+       },
+       "plugin_ens": {
+        "gain": 0.3916305916305916,
+        "total_harm": 0.5895125895125894,
+        "diff_vs_entropy": 0.051948051948051965
+       },
+       "oracle": {
+        "gain": 1.353968253968254
+       }
+      }
+     }
+    },
+    "44": {
+     "n": 1924,
+     "mean_dL": 0.6196581196581197,
+     "share_dL_negative": 0.2687110187110187,
+     "base_harm_no_review": 1.1656271656271657,
+     "argmax_no_review_harm": 3.437889812889813,
+     "decision_class_share": [
+      0.0,
+      0.0841995841995842,
+      0.9158004158004158
+     ],
+     "decision_class_share_argmax": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "threshold": {
+      "temperature": 1.03,
+      "rule": "expected-loss rule on the temperature-calibrated 3-class distribution"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.1770833333333333,
+        "total_harm": 1.156791406791407
+       },
+       "V_reg_ud": {
+        "gain": 1.8148148148148149,
+        "total_harm": 1.0750750750750753,
+        "diff_vs_entropy": 1.6377314814814816
+       },
+       "l2d_ud": {
+        "gain": 1.7361111111111114,
+        "total_harm": 1.0790020790020791,
+        "diff_vs_entropy": 1.5590277777777781
+       },
+       "plugin_ens": {
+        "gain": 1.9907407407407411,
+        "total_harm": 1.0662970662970663,
+        "diff_vs_entropy": 1.8136574074074079
+       },
+       "oracle": {
+        "gain": 2.5416666666666665
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.19675925925925922,
+        "total_harm": 1.145992145992146
+       },
+       "V_reg_ud": {
+        "gain": 1.7065972222222223,
+        "total_harm": 0.9953222453222454,
+        "diff_vs_entropy": 1.509837962962963
+       },
+       "l2d_ud": {
+        "gain": 1.6956018518518519,
+        "total_harm": 0.9964194964194966,
+        "diff_vs_entropy": 1.4988425925925926
+       },
+       "plugin_ens": {
+        "gain": 1.7650462962962965,
+        "total_harm": 0.9894894894894896,
+        "diff_vs_entropy": 1.5682870370370372
+       },
+       "oracle": {
+        "gain": 2.2708333333333335
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.1746031746031746,
+        "total_harm": 1.1306883806883807
+       },
+       "V_reg_ud": {
+        "gain": 1.5766233766233766,
+        "total_harm": 0.8501386001386002,
+        "diff_vs_entropy": 1.402020202020202
+       },
+       "l2d_ud": {
+        "gain": 1.615873015873016,
+        "total_harm": 0.8422845922845924,
+        "diff_vs_entropy": 1.4412698412698413
+       },
+       "plugin_ens": {
+        "gain": 1.6233766233766234,
+        "total_harm": 0.8407830907830909,
+        "diff_vs_entropy": 1.4487734487734487
+       },
+       "oracle": {
+        "gain": 2.135064935064935
+       }
+      }
+     }
+    },
+    "45": {
+     "n": 1924,
+     "mean_dL": 0.14642527142527142,
+     "share_dL_negative": 0.29885654885654883,
+     "base_harm_no_review": 0.6923943173943173,
+     "argmax_no_review_harm": 0.8145356895356896,
+     "decision_class_share": [
+      0.22193347193347193,
+      0.3404365904365904,
+      0.4376299376299376
+     ],
+     "decision_class_share_argmax": [
+      0.4095634095634096,
+      0.23284823284823286,
+      0.3575883575883576
+     ],
+     "threshold": {
+      "temperature": 1.48,
+      "rule": "expected-loss rule on the temperature-calibrated 3-class distribution"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.42013888888888884,
+        "total_harm": 0.6714310464310463
+       },
+       "V_reg_ud": {
+        "gain": 0.6371527777777778,
+        "total_harm": 0.6606029106029105,
+        "diff_vs_entropy": 0.21701388888888895
+       },
+       "l2d_ud": {
+        "gain": 0.7528935185185185,
+        "total_harm": 0.6548279048279048,
+        "diff_vs_entropy": 0.33275462962962965
+       },
+       "plugin_ens": {
+        "gain": 0.7812499999999999,
+        "total_harm": 0.6534130284130284,
+        "diff_vs_entropy": 0.36111111111111105
+       },
+       "oracle": {
+        "gain": 2.6452546296296298
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.44502314814814814,
+        "total_harm": 0.6479845229845229
+       },
+       "V_reg_ud": {
+        "gain": 0.6252893518518517,
+        "total_harm": 0.6299953799953799,
+        "diff_vs_entropy": 0.1802662037037036
+       },
+       "l2d_ud": {
+        "gain": 0.5842013888888888,
+        "total_harm": 0.6340956340956341,
+        "diff_vs_entropy": 0.1391782407407407
+       },
+       "plugin_ens": {
+        "gain": 0.7138310185185185,
+        "total_harm": 0.6211596211596211,
+        "diff_vs_entropy": 0.26880787037037035
+       },
+       "oracle": {
+        "gain": 1.9427083333333333
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.389033189033189,
+        "total_harm": 0.6145472395472396
+       },
+       "V_reg_ud": {
+        "gain": 0.4593073593073593,
+        "total_harm": 0.6004851004851004,
+        "diff_vs_entropy": 0.07027417027417027
+       },
+       "l2d_ud": {
+        "gain": 0.4588744588744588,
+        "total_harm": 0.6005717255717256,
+        "diff_vs_entropy": 0.06984126984126982
+       },
+       "plugin_ens": {
+        "gain": 0.4334776334776334,
+        "total_harm": 0.6056537306537306,
+        "diff_vs_entropy": 0.0444444444444444
+       },
+       "oracle": {
+        "gain": 1.4701298701298702
+       }
+      }
+     }
+    },
+    "46": {
+     "n": 1924,
+     "mean_dL": 0.32565257565257566,
+     "share_dL_negative": 0.28482328482328484,
+     "base_harm_no_review": 0.8716216216216216,
+     "argmax_no_review_harm": 1.3095980595980594,
+     "decision_class_share": [
+      0.03170478170478171,
+      0.45582120582120583,
+      0.5124740124740125
+     ],
+     "decision_class_share_argmax": [
+      0.5467775467775468,
+      0.145010395010395,
+      0.3082120582120582
+     ],
+     "threshold": {
+      "temperature": 1.19,
+      "rule": "expected-loss rule on the temperature-calibrated 3-class distribution"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.40046296296296297,
+        "total_harm": 0.8516401016401016
+       },
+       "V_reg_ud": {
+        "gain": 0.9103009259259259,
+        "total_harm": 0.8262012012012012,
+        "diff_vs_entropy": 0.509837962962963
+       },
+       "l2d_ud": {
+        "gain": 1.0324074074074074,
+        "total_harm": 0.8201085701085701,
+        "diff_vs_entropy": 0.6319444444444444
+       },
+       "plugin_ens": {
+        "gain": 1.2586805555555556,
+        "total_harm": 0.8088184338184338,
+        "diff_vs_entropy": 0.8582175925925926
+       },
+       "oracle": {
+        "gain": 2.6458333333333335
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.40335648148148145,
+        "total_harm": 0.8313698313698313
+       },
+       "V_reg_ud": {
+        "gain": 1.0083912037037037,
+        "total_harm": 0.7709921459921459,
+        "diff_vs_entropy": 0.6050347222222223
+       },
+       "l2d_ud": {
+        "gain": 0.9904513888888888,
+        "total_harm": 0.7727823977823978,
+        "diff_vs_entropy": 0.5870949074074074
+       },
+       "plugin_ens": {
+        "gain": 1.0946180555555556,
+        "total_harm": 0.7623873873873873,
+        "diff_vs_entropy": 0.6912615740740742
+       },
+       "oracle": {
+        "gain": 2.1721643518518516
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.389033189033189,
+        "total_harm": 0.7937745437745438
+       },
+       "V_reg_ud": {
+        "gain": 0.8761904761904763,
+        "total_harm": 0.6962924462924462,
+        "diff_vs_entropy": 0.4871572871572873
+       },
+       "l2d_ud": {
+        "gain": 0.8445887445887444,
+        "total_harm": 0.7026160776160777,
+        "diff_vs_entropy": 0.45555555555555544
+       },
+       "plugin_ens": {
+        "gain": 0.9642135642135641,
+        "total_harm": 0.6786786786786787,
+        "diff_vs_entropy": 0.575180375180375
+       },
+       "oracle": {
+        "gain": 1.6007215007215005
+       }
+      }
+     }
+    }
+   },
+   "summary": {
+    "0.05": {
+     "entropy": {
+      "gain_mean": 0.3729166666666667,
+      "gain_sd": 0.12603364214499224,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7992723492723492,
+      "total_harm_sd": 0.2163399337267435
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.9645833333333332,
+      "gain_sd": 0.4883522796416611,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5916666666666666,
+      "total_harm_mean": 0.7697505197505197,
+      "total_harm_sd": 0.18733005512603948
+     },
+     "l2d_ud": {
+      "gain_mean": 0.996875,
+      "gain_sd": 0.43380329843107596,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.6239583333333334,
+      "total_harm_mean": 0.7681392931392931,
+      "total_harm_sd": 0.18940075764185357
+     },
+     "plugin_ens": {
+      "gain_mean": 1.1034722222222224,
+      "gain_sd": 0.542628062958221,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.7305555555555556,
+      "total_harm_mean": 0.7628205128205128,
+      "total_harm_sd": 0.1838474471680328
+     },
+     "oracle": {
+      "gain_mean": 2.5861111111111112,
+      "gain_sd": 0.20478156477707657,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.03229166666666674,
+       "minus_V_reg_ud_sd": 0.08761619942147161,
+       "n_sn_ahead_of_V_reg": 3
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.13888888888888898,
+       "minus_V_reg_ud_sd": 0.14083857714353026,
+       "n_sn_ahead_of_V_reg": 4
+      }
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain_mean": 0.3640046296296296,
+      "gain_sd": 0.09643971774833898,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7815546315546315,
+      "total_harm_sd": 0.21956315767041704
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.9347222222222221,
+      "gain_sd": 0.4610638402596639,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5707175925925927,
+      "total_harm_mean": 0.7246015246015245,
+      "total_harm_sd": 0.165225423980626
+     },
+     "l2d_ud": {
+      "gain_mean": 0.904224537037037,
+      "gain_sd": 0.4741710157530928,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5402199074074074,
+      "total_harm_mean": 0.7276449526449527,
+      "total_harm_sd": 0.1638407565014564
+     },
+     "plugin_ens": {
+      "gain_mean": 0.9614583333333334,
+      "gain_sd": 0.4918982502723206,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.5974537037037038,
+      "total_harm_mean": 0.721933471933472,
+      "total_harm_sd": 0.16197349193808927
+     },
+     "oracle": {
+      "gain_mean": 2.021701388888889,
+      "gain_sd": 0.2169769451578794,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.030497685185185162,
+       "minus_V_reg_ud_sd": 0.015661929096364345,
+       "n_sn_ahead_of_V_reg": 0
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.026736111111111183,
+       "minus_V_reg_ud_sd": 0.07178917993673216,
+       "n_sn_ahead_of_V_reg": 3
+      }
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain_mean": 0.3311976911976912,
+      "gain_sd": 0.0899110565651194,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7516054516054517,
+      "total_harm_sd": 0.22629321129431074
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.8023953823953824,
+      "gain_sd": 0.4621784115916187,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.47119769119769117,
+      "total_harm_mean": 0.6573169323169322,
+      "total_harm_sd": 0.11963438180684648
+     },
+     "l2d_ud": {
+      "gain_mean": 0.7987301587301586,
+      "gain_sd": 0.48143289678033996,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.4675324675324675,
+      "total_harm_mean": 0.6580503580503582,
+      "total_harm_sd": 0.11609915291183637
+     },
+     "plugin_ens": {
+      "gain_mean": 0.786984126984127,
+      "gain_sd": 0.5201761255871137,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.45578643578643574,
+      "total_harm_mean": 0.6604007854007854,
+      "total_harm_sd": 0.10750218234008088
+     },
+     "oracle": {
+      "gain_mean": 1.613015873015873,
+      "gain_sd": 0.30489089696048344,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.0036652236652236713,
+       "minus_V_reg_ud_sd": 0.02653251583651828,
+       "n_sn_ahead_of_V_reg": 1
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": -0.01541125541125542,
+       "minus_V_reg_ud_sd": 0.08276436638703169,
+       "n_sn_ahead_of_V_reg": 2
+      }
+     }
+    },
+    "no_review": {
+     "argmax_harm_mean": 1.437993762993763,
+     "argmax_harm_sd": 1.1384504648789302,
+     "rethreshold_harm_mean": 0.817879417879418,
+     "rethreshold_harm_sd": 0.21091494342934208,
+     "threshold_reduction_mean": 0.620114345114345
+    }
+   }
+  },
+  "ghc": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "per_seed": {
+    "42": {
+     "n": 5452,
+     "mean_dL": 0.12232771098167797,
+     "share_dL_negative": 0.11812179016874541,
+     "base_harm_no_review": 0.7824625301331097,
+     "argmax_no_review_harm": 0.8192930510428675,
+     "pred_pos_rate": 0.20322817314746883,
+     "pred_pos_rate_argmax": 0.14306676449009537,
+     "threshold": {
+      "raw_threshold": 0.2380836042165754,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.7994739359158297,
+      "dev_harm_at_0.5": 0.8470861515337843,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.21338217338217333,
+        "total_harm": 0.7717777661321314
+       },
+       "V_reg_ud": {
+        "gain": 0.6348894869303031,
+        "total_harm": 0.7506714754867464,
+        "diff_vs_entropy": 0.42150731354812976
+       },
+       "l2d_ud": {
+        "gain": 0.5802985223393385,
+        "total_harm": 0.7534050289227944,
+        "diff_vs_entropy": 0.3669163489571652
+       },
+       "plugin_ens": {
+        "gain": 1.1385714285714283,
+        "total_harm": 0.7254504244838067,
+        "diff_vs_entropy": 0.925189255189255
+       },
+       "oracle": {
+        "gain": 3.1405494505494502
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.0865871559633027,
+        "total_harm": 0.773806990881459
+       },
+       "V_reg_ud": {
+        "gain": 0.5337152842788491,
+        "total_harm": 0.7291105804023738,
+        "diff_vs_entropy": 0.4471281283155464
+       },
+       "l2d_ud": {
+        "gain": 0.5102779754103475,
+        "total_harm": 0.7314534515200064,
+        "diff_vs_entropy": 0.4236908194470448
+       },
+       "plugin_ens": {
+        "gain": 0.8521006053797663,
+        "total_harm": 0.6972837278711925,
+        "diff_vs_entropy": 0.7655134494164636
+       },
+       "oracle": {
+        "gain": 2.4091192660550456
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.08442507645259929,
+        "total_harm": 0.7655837089054257
+       },
+       "V_reg_ud": {
+        "gain": 0.4339616176745926,
+        "total_harm": 0.6957020453082187,
+        "diff_vs_entropy": 0.34953654122199335
+       },
+       "l2d_ud": {
+        "gain": 0.4424295075828495,
+        "total_harm": 0.6940090885950859,
+        "diff_vs_entropy": 0.3580044311302502
+       },
+       "plugin_ens": {
+        "gain": 0.48808394183361403,
+        "total_harm": 0.6848815512999037,
+        "diff_vs_entropy": 0.40365886538101475
+       },
+       "oracle": {
+        "gain": 1.5135732384696994
+       }
+      }
+     }
+    },
+    "43": {
+     "n": 5452,
+     "mean_dL": 0.16510100518563986,
+     "share_dL_negative": 0.11500366837857667,
+     "base_harm_no_review": 0.8252358243370715,
+     "argmax_no_review_harm": 0.8430641442196835,
+     "pred_pos_rate": 0.21294937637564196,
+     "pred_pos_rate_argmax": 0.1516874541452678,
+     "threshold": {
+      "raw_threshold": 0.378725029286877,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8495456719273075,
+      "dev_harm_at_0.5": 0.8707590353214457,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.231098901098901,
+        "total_harm": 0.8136639241169689
+       },
+       "V_reg_ud": {
+        "gain": 0.8644688644688643,
+        "total_harm": 0.781948957132376,
+        "diff_vs_entropy": 0.6333699633699633
+       },
+       "l2d_ud": {
+        "gain": 0.8578876678876677,
+        "total_harm": 0.7822784998078468,
+        "diff_vs_entropy": 0.6267887667887667
+       },
+       "plugin_ens": {
+        "gain": 1.1729914529914527,
+        "total_harm": 0.7665001921531636,
+        "diff_vs_entropy": 0.9418925518925517
+       },
+       "oracle": {
+        "gain": 3.295274725274725
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.30444648318042805,
+        "total_harm": 0.7948023442685952
+       },
+       "V_reg_ud": {
+        "gain": 0.7025076452599387,
+        "total_harm": 0.7550108304510359,
+        "diff_vs_entropy": 0.39806116207951064
+       },
+       "l2d_ud": {
+        "gain": 0.7190275229357797,
+        "total_harm": 0.7533594486951053,
+        "diff_vs_entropy": 0.4145810397553516
+       },
+       "plugin_ens": {
+        "gain": 0.8959660488048429,
+        "total_harm": 0.7356720868831759,
+        "diff_vs_entropy": 0.5915195656244148
+       },
+       "oracle": {
+        "gain": 2.6488256880733947
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.3547675840978592,
+        "total_harm": 0.7543083359536037
+       },
+       "V_reg_ud": {
+        "gain": 0.5454732571927852,
+        "total_harm": 0.7161811929467311,
+        "diff_vs_entropy": 0.19070567309492598
+       },
+       "l2d_ud": {
+        "gain": 0.5271987767584096,
+        "total_harm": 0.7198347482793558,
+        "diff_vs_entropy": 0.17243119266055046
+       },
+       "plugin_ens": {
+        "gain": 0.5980869999375895,
+        "total_harm": 0.7056623045403048,
+        "diff_vs_entropy": 0.24331941583973032
+       },
+       "oracle": {
+        "gain": 1.6793975535168193
+       }
+      }
+     }
+    },
+    "44": {
+     "n": 5452,
+     "mean_dL": 0.15568899386607166,
+     "share_dL_negative": 0.15590608950843726,
+     "base_harm_no_review": 0.8158238130175034,
+     "argmax_no_review_harm": 0.8079210774551933,
+     "pred_pos_rate": 0.3107116654438738,
+     "pred_pos_rate_argmax": 0.22468818782098313,
+     "threshold": {
+      "raw_threshold": 0.30200163011694675,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8176436428229829,
+      "dev_harm_at_0.5": 0.8384470861515338,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.6141571353816251,
+        "total_harm": 0.7850708970308593
+       },
+       "V_reg_ud": {
+        "gain": 0.6745844858089756,
+        "total_harm": 0.7820450961015367,
+        "diff_vs_entropy": 0.06042735042735048
+       },
+       "l2d_ud": {
+        "gain": 0.6144688644688644,
+        "total_harm": 0.7850552877056912,
+        "diff_vs_entropy": 0.0003117290872393097
+       },
+       "plugin_ens": {
+        "gain": 0.7219169719169717,
+        "total_harm": 0.7796749991265766,
+        "diff_vs_entropy": 0.1077598365353466
+       },
+       "oracle": {
+        "gain": 2.7655677655677655
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.5840762653685327,
+        "total_harm": 0.7574376126092404
+       },
+       "V_reg_ud": {
+        "gain": 0.64846158646945,
+        "total_harm": 0.7510014423964744,
+        "diff_vs_entropy": 0.06438532110091721
+       },
+       "l2d_ud": {
+        "gain": 0.675067091056606,
+        "total_harm": 0.7483418679283893,
+        "diff_vs_entropy": 0.09099082568807326
+       },
+       "plugin_ens": {
+        "gain": 0.5110030581039753,
+        "total_harm": 0.7647422527338155,
+        "diff_vs_entropy": -0.07307320726455746
+       },
+       "oracle": {
+        "gain": 2.38348623853211
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.4963592336016975,
+        "total_harm": 0.7165883829687414
+       },
+       "V_reg_ud": {
+        "gain": 0.513928040941147,
+        "total_harm": 0.7130759104815808,
+        "diff_vs_entropy": 0.017568807339449488
+       },
+       "l2d_ud": {
+        "gain": 0.5114051051613304,
+        "total_harm": 0.7135803125358727,
+        "diff_vs_entropy": 0.01504587155963294
+       },
+       "plugin_ens": {
+        "gain": 0.342946327154715,
+        "total_harm": 0.74725970872575,
+        "diff_vs_entropy": -0.15341290644698247
+       },
+       "oracle": {
+        "gain": 1.8533455657492353
+       }
+      }
+     }
+    },
+    "45": {
+     "n": 5452,
+     "mean_dL": 0.20072096116509694,
+     "share_dL_negative": 0.12087307410124724,
+     "base_harm_no_review": 0.8608557803165287,
+     "argmax_no_review_harm": 0.8931741955769835,
+     "pred_pos_rate": 0.23587674247982393,
+     "pred_pos_rate_argmax": 0.1603081438004402,
+     "threshold": {
+      "raw_threshold": 0.1475278361999808,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8660961945753912,
+      "dev_harm_at_0.5": 0.9071189451390314,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.40048840048840034,
+        "total_harm": 0.8408019774307375
+       },
+       "V_reg_ud": {
+        "gain": 0.8409645909645908,
+        "total_harm": 0.8187458512385145,
+        "diff_vs_entropy": 0.4404761904761904
+       },
+       "l2d_ud": {
+        "gain": 0.905201465201465,
+        "total_harm": 0.8155292946232051,
+        "diff_vs_entropy": 0.5047130647130647
+       },
+       "plugin_ens": {
+        "gain": 1.3960927960927958,
+        "total_harm": 0.7909487125738043,
+        "diff_vs_entropy": 0.9956043956043954
+       },
+       "oracle": {
+        "gain": 3.4605494505494505
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.04113761467889898,
+        "total_harm": 0.8567435279320826
+       },
+       "V_reg_ud": {
+        "gain": 0.8215256818323657,
+        "total_harm": 0.7787333488054062,
+        "diff_vs_entropy": 0.7803880671534668
+       },
+       "l2d_ud": {
+        "gain": 0.7837737003058103,
+        "total_harm": 0.7825071620724592,
+        "diff_vs_entropy": 0.7426360856269113
+       },
+       "plugin_ens": {
+        "gain": 1.0625226237283902,
+        "total_harm": 0.7546424952959907,
+        "diff_vs_entropy": 1.0213850090494914
+       },
+       "oracle": {
+        "gain": 2.7316146788990827
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": -0.048082568807339535,
+        "total_harm": 0.8704687663766901
+       },
+       "V_reg_ud": {
+        "gain": 0.6125365412219933,
+        "total_harm": 0.7383934123906349,
+        "diff_vs_entropy": 0.6606191100293328
+       },
+       "l2d_ud": {
+        "gain": 0.6323058103975533,
+        "total_harm": 0.7344410089787933,
+        "diff_vs_entropy": 0.6803883792048928
+       },
+       "plugin_ens": {
+        "gain": 0.7293461898520874,
+        "total_harm": 0.7150400527048677,
+        "diff_vs_entropy": 0.777428758659427
+       },
+       "oracle": {
+        "gain": 1.8480091743119262
+       }
+      }
+     }
+    },
+    "46": {
+     "n": 5452,
+     "mean_dL": 0.16961311083494285,
+     "share_dL_negative": 0.11371973587674249,
+     "base_harm_no_review": 0.8297479299863745,
+     "argmax_no_review_harm": 0.8330494707053767,
+     "pred_pos_rate": 0.20322817314746883,
+     "pred_pos_rate_argmax": 0.18855465884079237,
+     "threshold": {
+      "raw_threshold": 0.47570709167682923,
+      "grid_size": 200,
+      "dev_harm_at_t": 0.8483056637289061,
+      "dev_harm_at_0.5": 0.856483569037371,
+      "criterion": "argmin over 200 dev quantiles in [0.5, 0.999] of mean L_model(d_t; p_ann)",
+      "rule": "dev-optimal cost threshold on raw probability"
+     },
+     "budgets": {
+      "0.05": {
+       "entropy": {
+        "gain": 0.5306404026812188,
+        "total_harm": 0.8031769780546113
+       },
+       "V_reg_ud": {
+        "gain": 0.821233211233211,
+        "total_harm": 0.7886260175383432,
+        "diff_vs_entropy": 0.2905928085519922
+       },
+       "l2d_ud": {
+        "gain": 0.9048840048840048,
+        "total_harm": 0.7844373406002165,
+        "diff_vs_entropy": 0.37424360220278596
+       },
+       "plugin_ens": {
+        "gain": 1.350957862998679,
+        "total_harm": 0.7621009203387884,
+        "diff_vs_entropy": 0.8203174603174601
+       },
+       "oracle": {
+        "gain": 3.5215018315018316
+       }
+      },
+      "0.1": {
+       "entropy": {
+        "gain": 0.5244859264806838,
+        "total_harm": 0.7773185774676707
+       },
+       "V_reg_ud": {
+        "gain": 0.7283391374898581,
+        "total_harm": 0.7569407344742738,
+        "diff_vs_entropy": 0.2038532110091743
+       },
+       "l2d_ud": {
+        "gain": 0.7127522935779815,
+        "total_harm": 0.7584988470810187,
+        "diff_vs_entropy": 0.18826636709729772
+       },
+       "plugin_ens": {
+        "gain": 0.9827535417836856,
+        "total_harm": 0.7315086269283941,
+        "diff_vs_entropy": 0.45826761530300175
+       },
+       "oracle": {
+        "gain": 2.736948012232416
+       }
+      },
+      "0.2": {
+       "entropy": {
+        "gain": 0.47964894214566534,
+        "total_harm": 0.7338533322353152
+       },
+       "V_reg_ud": {
+        "gain": 0.534040379454534,
+        "total_harm": 0.722979035341209,
+        "diff_vs_entropy": 0.05439143730886864
+       },
+       "l2d_ud": {
+        "gain": 0.5773438806715345,
+        "total_harm": 0.7143215121705321,
+        "diff_vs_entropy": 0.09769493852586919
+       },
+       "plugin_ens": {
+        "gain": 0.6664807464270109,
+        "total_harm": 0.6965006787748114,
+        "diff_vs_entropy": 0.1868318042813456
+       },
+       "oracle": {
+        "gain": 1.7015701803657242
+       }
+      }
+     }
+    }
+   },
+   "summary": {
+    "0.05": {
+     "entropy": {
+      "gain_mean": 0.3979534026064637,
+      "gain_sd": 0.17766772610671,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.8028983085530618,
+      "total_harm_sd": 0.026640988212265584
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.7672281278811889,
+      "gain_sd": 0.10476847829041216,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.36927472527472527,
+      "total_harm_mean": 0.7844074794995033,
+      "total_harm_sd": 0.02422118386438339
+     },
+     "l2d_ud": {
+      "gain_mean": 0.772548104956268,
+      "gain_sd": 0.1615096697451938,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.37459470234980435,
+      "total_harm_mean": 0.7841410903319508,
+      "total_harm_sd": 0.021990438854744544
+     },
+     "plugin_ens": {
+      "gain_mean": 1.1561061025142654,
+      "gain_sd": 0.2667740629439468,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.7581526999078017,
+      "total_harm_mean": 0.764935049735228,
+      "total_harm_sd": 0.024816800528109993
+     },
+     "oracle": {
+      "gain_mean": 3.236688644688644,
+      "gain_sd": 0.30243270657087307,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.005319977075079141,
+       "minus_V_reg_ud_sd": 0.06636959771283606,
+       "n_sn_ahead_of_V_reg": 2
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.3888779746330765,
+       "minus_V_reg_ud_sd": 0.21434037489965932,
+       "n_sn_ahead_of_V_reg": 5
+      }
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain_mean": 0.30814668913436927,
+      "gain_sd": 0.24664547470053017,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7920218106318097,
+      "total_harm_sd": 0.03853785001295102
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.6869098670660925,
+      "gain_sd": 0.10609894343702633,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.37876317793172304,
+      "total_harm_mean": 0.7541593873059128,
+      "total_harm_sd": 0.01767594251108513
+     },
+     "l2d_ud": {
+      "gain_mean": 0.680179716657305,
+      "gain_sd": 0.10270659531810883,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.3720330275229357,
+      "total_harm_mean": 0.7548321554593957,
+      "total_harm_sd": 0.018508154377297647
+     },
+     "plugin_ens": {
+      "gain_mean": 0.8608691755601321,
+      "gain_sd": 0.21168070906808817,
+      "n_positive_vs_entropy": 4,
+      "diff_vs_entropy_mean": 0.5527224864257627,
+      "total_harm_mean": 0.7367698379425137,
+      "total_harm_sd": 0.025932249022304715
+     },
+     "oracle": {
+      "gain_mean": 2.58199877675841,
+      "gain_sd": 0.17331659822224904,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": -0.006730150408787328,
+       "minus_V_reg_ud_sd": 0.027256897610740485,
+       "n_sn_ahead_of_V_reg": 2
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.17395930849403973,
+       "minus_V_reg_ud_sd": 0.17971312116250418,
+       "n_sn_ahead_of_V_reg": 4
+      }
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain_mean": 0.2734236534980964,
+      "gain_sd": 0.24389172326344757,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": 0.7681605052879552,
+      "total_harm_sd": 0.060212475213275066
+     },
+     "V_reg_ud": {
+      "gain_mean": 0.5279879672970105,
+      "gain_sd": 0.0642834822502281,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.25456431379891403,
+      "total_harm_mean": 0.7172663192936749,
+      "total_harm_sd": 0.01551405914878906
+     },
+     "l2d_ud": {
+      "gain_mean": 0.5381366161143355,
+      "gain_sd": 0.07141272186570284,
+      "n_positive_vs_entropy": 5,
+      "diff_vs_entropy_mean": 0.2647129626162391,
+      "total_harm_mean": 0.7152373341119279,
+      "total_harm_sd": 0.014527045496885452
+     },
+     "plugin_ens": {
+      "gain_mean": 0.5649888410410033,
+      "gain_sd": 0.15299238100676418,
+      "n_positive_vs_entropy": 4,
+      "diff_vs_entropy_mean": 0.291565187542907,
+      "total_harm_mean": 0.7098688592091275,
+      "total_harm_sd": 0.023693806029222487
+     },
+     "oracle": {
+      "gain_mean": 1.7191791424826808,
+      "gain_sd": 0.14032484131983292,
+      "n_positive_vs_entropy": 0,
+      "diff_vs_entropy_mean": null,
+      "total_harm_mean": null,
+      "total_harm_sd": null
+     },
+     "spread_vs_V_reg_ud": {
+      "l2d_ud": {
+       "minus_V_reg_ud_mean": 0.010148648817325068,
+       "minus_V_reg_ud_sd": 0.023254402039685724,
+       "n_sn_ahead_of_V_reg": 3
+      },
+      "plugin_ens": {
+       "minus_V_reg_ud_mean": 0.03700087374399298,
+       "minus_V_reg_ud_sd": 0.1217290021678604,
+       "n_sn_ahead_of_V_reg": 4
+      }
+     }
+    },
+    "no_review": {
+     "argmax_harm_mean": 0.8393003878000209,
+     "argmax_harm_sd": 0.0329415453232348,
+     "rethreshold_harm_mean": 0.8228251755581176,
+     "rethreshold_harm_sd": 0.028187873624264052,
+     "threshold_reduction_mean": 0.016475212241903337
+    }
+   }
+  }
+ }
+}
