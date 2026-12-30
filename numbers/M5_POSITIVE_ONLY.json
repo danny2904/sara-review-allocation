@@ -3,10 +3,10 @@
  "corpora": {
   "cc": {
    "n": 5000,
-   "base_harm_no_review": 0.6836033925410826,
-   "mean_dL": 0.041442993212483036,
-   "share_dL_negative": 0.0814,
-   "share_vhat_positive": 0.8932,
+   "base_harm_no_review": 0.715471438407572,
+   "mean_dL": 0.07331103907897245,
+   "share_dL_negative": 0.068,
+   "share_vhat_positive": 0.9032,
    "c_default": 0.1,
    "c_sensitivity": [
     0.05,
@@ -17,65 +17,65 @@
      "c=0.10": {
       "fixed_budget": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6394580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6565939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": [
-        0.6005584941963645,
-        0.6702739888707053
+        0.6170132166356559,
+        0.6906633480334635
        ]
       },
       "positive_only": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6394580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6565939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": [
-        0.6005584941963645,
-        0.6702739888707053
+        0.6170132166356559,
+        0.6906633480334635
        ]
       },
       "cost_aware": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6394580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6565939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": [
-        0.6005584941963645,
-        0.6702739888707053
+        0.6170132166356559,
+        0.6906633480334635
        ]
       }
      },
      "c=0.05": {
       "fixed_budget": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6369580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6540939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
       },
       "positive_only": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6369580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6540939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
       },
       "cost_aware": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6369580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6540939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
@@ -84,27 +84,27 @@
      "c=0.20": {
       "fixed_budget": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6444580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6615939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
       },
       "positive_only": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6444580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6615939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
       },
       "cost_aware": {
        "review_rate": 0.05,
-       "total_harm": 0.6344580332607279,
-       "total_objective": 0.6444580332607279,
-       "neg_review_rate": 0.044,
+       "total_harm": 0.6515939252850047,
+       "total_objective": 0.6615939252850047,
+       "neg_review_rate": 0.036,
        "budget_unused": 0.0,
        "n_rev": 250,
        "total_harm_ci96": null
@@ -115,46 +115,46 @@
      "c=0.10": {
       "fixed_budget": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6261677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6423447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
        "total_harm_ci96": [
-        0.5836807380862029,
-        0.6495789910615567
+        0.5983658150543367,
+        0.6670407840813702
        ]
       },
       "positive_only": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6261677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6423447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
        "total_harm_ci96": [
-        0.5836807380862029,
-        0.6495789910615567
+        0.5983658150543367,
+        0.6670407840813702
        ]
       },
       "cost_aware": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6261677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6423447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
        "total_harm_ci96": [
-        0.5836807380862029,
-        0.6495789910615567
+        0.5983658150543367,
+        0.6670407840813702
        ]
       }
      },
      "c=0.05": {
       "fixed_budget": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6211677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6373447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -162,8 +162,8 @@
       },
       "positive_only": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6211677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6373447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -171,8 +171,8 @@
       },
       "cost_aware": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6211677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6373447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -182,8 +182,8 @@
      "c=0.20": {
       "fixed_budget": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6361677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6523447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -191,8 +191,8 @@
       },
       "positive_only": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6361677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6523447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -200,8 +200,8 @@
       },
       "cost_aware": {
        "review_rate": 0.1,
-       "total_harm": 0.6161677630392014,
-       "total_objective": 0.6361677630392014,
+       "total_harm": 0.6323447753171282,
+       "total_objective": 0.6523447753171282,
        "neg_review_rate": 0.048,
        "budget_unused": 0.0,
        "n_rev": 500,
@@ -213,65 +213,65 @@
      "c=0.10": {
       "fixed_budget": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.6062877272231844,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6330077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": [
-        0.557086224437048,
-        0.6167584051011911
+        0.5808170459735822,
+        0.6458366325324715
        ]
       },
       "positive_only": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.6062877272231844,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6330077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": [
-        0.557086224437048,
-        0.6167584051011911
+        0.5808170459735822,
+        0.6458366325324715
        ]
       },
       "cost_aware": {
-       "review_rate": 0.1836,
-       "total_harm": 0.5887316282266938,
-       "total_objective": 0.6070916282266938,
-       "neg_review_rate": 0.03812636165577342,
-       "budget_unused": 0.08199999999999996,
-       "n_rev": 918,
+       "review_rate": 0.1856,
+       "total_harm": 0.6139997467100597,
+       "total_objective": 0.6325597467100598,
+       "neg_review_rate": 0.04310344827586207,
+       "budget_unused": 0.07200000000000006,
+       "n_rev": 928,
        "total_harm_ci96": [
-        0.5591877267053992,
-        0.618935959760214
+        0.5829406390914961,
+        0.6467715543384217
        ]
       }
      },
      "c=0.05": {
       "fixed_budget": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.5962877272231843,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6230077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": null
       },
       "positive_only": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.5962877272231843,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6230077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": null
       },
       "cost_aware": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.5962877272231843,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6230077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": null
@@ -280,29 +280,29 @@
      "c=0.20": {
       "fixed_budget": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.6262877272231844,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6530077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": null
       },
       "positive_only": {
        "review_rate": 0.2,
-       "total_harm": 0.5862877272231843,
-       "total_objective": 0.6262877272231844,
-       "neg_review_rate": 0.039,
+       "total_harm": 0.6130077465902941,
+       "total_objective": 0.6530077465902941,
+       "neg_review_rate": 0.04,
        "budget_unused": 0.0,
        "n_rev": 1000,
        "total_harm_ci96": null
       },
       "cost_aware": {
-       "review_rate": 0.1444,
-       "total_harm": 0.6004191287317439,
-       "total_objective": 0.6292991287317439,
-       "neg_review_rate": 0.04293628808864266,
-       "budget_unused": 0.278,
-       "n_rev": 722,
+       "review_rate": 0.1428,
+       "total_harm": 0.6252077431070108,
+       "total_objective": 0.6537677431070108,
+       "neg_review_rate": 0.049019607843137254,
+       "budget_unused": 0.28600000000000003,
+       "n_rev": 714,
        "total_harm_ci96": null
       }
      }
