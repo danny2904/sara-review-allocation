@@ -1,0 +1,327 @@
+{
+ "stage": "cost-ratio-sweep-ext-2026-12-24",
+ "budget": "0.1",
+ "corpora": {
+  "cc": {
+   "n_dev": 5000,
+   "n_test": 5000,
+   "ratios": {
+    "1:1": {
+     "cost": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.5,
+     "k": 500,
+     "oracle": 0.2933487764569268,
+     "queue": {
+      "share_negative": 0.2436,
+      "share_zero": 0.7172,
+      "share_positive": 0.0392,
+      "mean_slot_value": -0.023208048956502494,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.468,
+      "share_zero": 0.306,
+      "share_positive": 0.226,
+      "mean_slot_value": 0.08568422879079908,
+      "k": 500
+     },
+     "V_reg_top_k": {
+      "share_negative": 0.386,
+      "share_zero": 0.356,
+      "share_positive": 0.258,
+      "mean_slot_value": 0.13424738806034597,
+      "k": 500
+     },
+     "entropy": {
+      "gain": 0.08568422879079908,
+      "ci_low": 0.04067800915688158,
+      "ci_high": 0.13532990977940074
+     },
+     "V_reg": {
+      "gain": 0.13424738806034597,
+      "ci_low": 0.08889324111779776,
+      "ci_high": 0.18601042679743868,
+      "diff_vs_ref": 0.04856315926954689,
+      "diff_ci_low": 0.012711677587219779,
+      "diff_ci_high": 0.08477559749279141,
+      "mde": 0.05038801999154844,
+      "p_gt_ref": 0.997,
+      "headroom_closed_vs_entropy": 0.23385387547047373
+     },
+     "V_lin": {
+      "gain": 0.13954844610608064,
+      "ci_low": 0.0857661293366154,
+      "ci_high": 0.19154750736170775,
+      "diff_vs_ref": 0.05386421731528156,
+      "diff_ci_low": 0.018690412405665605,
+      "diff_ci_high": 0.08465610369266958,
+      "mde": 0.04645034301802869,
+      "p_gt_ref": 0.9985,
+      "headroom_closed_vs_entropy": 0.2593809002097057
+     }
+    },
+    "2:1": {
+     "cost": [
+      [
+       0.0,
+       4.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.3333333333333333,
+     "k": 500,
+     "oracle": 0.5261046153752371,
+     "queue": {
+      "share_negative": 0.2316,
+      "share_zero": 0.6966,
+      "share_positive": 0.0718,
+      "mean_slot_value": 0.0009217230523662414,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.452,
+      "share_zero": 0.21,
+      "share_positive": 0.338,
+      "mean_slot_value": 0.16443945584148062,
+      "k": 500
+     },
+     "V_reg_top_k": {
+      "share_negative": 0.412,
+      "share_zero": 0.236,
+      "share_positive": 0.352,
+      "mean_slot_value": 0.20961243922363626,
+      "k": 500
+     },
+     "entropy": {
+      "gain": 0.16443945584148062,
+      "ci_low": 0.10624924113039501,
+      "ci_high": 0.22732164570762164
+     },
+     "V_reg": {
+      "gain": 0.20961243922363626,
+      "ci_low": 0.1513018216124055,
+      "ci_high": 0.2726054164548524,
+      "diff_vs_ref": 0.04517298338215564,
+      "diff_ci_low": -0.0017739020927087616,
+      "diff_ci_high": 0.09303646459010279,
+      "mde": 0.06755200598542774,
+      "p_gt_ref": 0.97075,
+      "headroom_closed_vs_entropy": 0.1249027786928405
+     },
+     "V_lin": {
+      "gain": 0.2478987272038757,
+      "ci_low": 0.18421666068860473,
+      "ci_high": 0.30925546649342084,
+      "diff_vs_ref": 0.08345927136239509,
+      "diff_ci_low": 0.04093411579907865,
+      "diff_ci_high": 0.1212288269105847,
+      "mde": 0.057241857054550864,
+      "p_gt_ref": 0.99975,
+      "headroom_closed_vs_entropy": 0.2307639239289382
+     }
+    },
+    "5:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.16666666666666666,
+     "k": 500,
+     "oracle": 1.6087075719710902,
+     "queue": {
+      "share_negative": 0.068,
+      "share_zero": 0.6966,
+      "share_positive": 0.2354,
+      "mean_slot_value": 0.07331103907897245,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.22,
+      "share_zero": 0.21,
+      "share_positive": 0.57,
+      "mean_slot_value": 0.40070513699352533,
+      "k": 500
+     },
+     "V_reg_top_k": {
+      "share_negative": 0.048,
+      "share_zero": 0.286,
+      "share_positive": 0.666,
+      "mean_slot_value": 0.8312666309044378,
+      "k": 500
+     },
+     "entropy": {
+      "gain": 0.40070513699352533,
+      "ci_low": 0.2555084121731873,
+      "ci_high": 0.5514067033077307
+     },
+     "V_reg": {
+      "gain": 0.8312666309044378,
+      "ci_low": 0.696209018548018,
+      "ci_high": 0.9783076189644719,
+      "diff_vs_ref": 0.4305614939109124,
+      "diff_ci_low": 0.30418823583488236,
+      "diff_ci_high": 0.5607456937090926,
+      "mde": 0.18484945013419415,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.3564243592927102
+     },
+     "V_lin": {
+      "gain": 0.8287149797006692,
+      "ci_low": 0.7001000742044927,
+      "ci_high": 0.9674174746732987,
+      "diff_vs_ref": 0.4280098427071439,
+      "diff_ci_low": 0.32519651715931014,
+      "diff_ci_high": 0.5393421437429123,
+      "mde": 0.15311425550432342,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.3543120695076189
+     }
+    },
+    "10:1": {
+     "cost": [
+      [
+       0.0,
+       20.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.09090909090909091,
+     "k": 500,
+     "oracle": 3.5058281376777773,
+     "queue": {
+      "share_negative": 0.0594,
+      "share_zero": 0.6966,
+      "share_positive": 0.244,
+      "mean_slot_value": 0.19395989912331613,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.214,
+      "share_zero": 0.21,
+      "share_positive": 0.576,
+      "mean_slot_value": 0.794481272246933,
+      "k": 500
+     },
+     "V_reg_top_k": {
+      "share_negative": 0.014,
+      "share_zero": 0.308,
+      "share_positive": 0.678,
+      "mean_slot_value": 1.9159822777157536,
+      "k": 500
+     },
+     "entropy": {
+      "gain": 0.794481272246933,
+      "ci_low": 0.491955351756508,
+      "ci_high": 1.1134426015551988
+     },
+     "V_reg": {
+      "gain": 1.9159822777157536,
+      "ci_low": 1.6380753408964361,
+      "ci_high": 2.203950586503626,
+      "diff_vs_ref": 1.1215010054688206,
+      "diff_ci_low": 0.8432458091338002,
+      "diff_ci_high": 1.3923332001486026,
+      "mde": 0.4019310135611259,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.41363243477540435
+     },
+     "V_lin": {
+      "gain": 1.9159775573889752,
+      "ci_low": 1.6447754110489652,
+      "ci_high": 2.2019114670678515,
+      "diff_vs_ref": 1.1214962851420422,
+      "diff_ci_low": 0.8833621970355413,
+      "diff_ci_high": 1.3806355107971398,
+      "mde": 0.35551568240634646,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.4136306938226555
+     }
+    },
+    "20:1": {
+     "cost": [
+      [
+       0.0,
+       40.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.047619047619047616,
+     "k": 500,
+     "oracle": 7.311130485649881,
+     "queue": {
+      "share_negative": 0.0592,
+      "share_zero": 0.6966,
+      "share_positive": 0.2442,
+      "mean_slot_value": 0.4352576192120034,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.214,
+      "share_zero": 0.21,
+      "share_positive": 0.576,
+      "mean_slot_value": 1.5820335427537484,
+      "k": 500
+     },
+     "V_reg_top_k": {
+      "share_negative": 0.004,
+      "share_zero": 0.308,
+      "share_positive": 0.688,
+      "mean_slot_value": 4.1425593091526185,
+      "k": 500
+     },
+     "entropy": {
+      "gain": 1.5820335427537484,
+      "ci_low": 0.9521424065715092,
+      "ci_high": 2.2405493522788067
+     },
+     "V_reg": {
+      "gain": 4.1425593091526185,
+      "ci_low": 3.570043394577824,
+      "ci_high": 4.696925565496476,
+      "diff_vs_ref": 2.56052576639887,
+      "diff_ci_low": 1.9507367178008268,
+      "diff_ci_high": 3.118403937479551,
+      "mde": 0.8494635627134725,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.44693357293837155
+     },
+     "V_lin": {
+      "gain": 4.1473428640189685,
+      "ci_low": 3.605385277853362,
+      "ci_high": 4.735059246426074,
+      "diff_vs_ref": 2.56530932126522,
+      "diff_ci_low": 2.059196380683281,
+      "diff_ci_high": 3.123286588854881,
+      "mde": 0.7641438745617439,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.44776853085827223
+     }
+    }
+   }
+  }
+ }
+}

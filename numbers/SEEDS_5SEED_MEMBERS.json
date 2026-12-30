@@ -1,0 +1,252 @@
+{
+ "source": "numbers/seeds",
+ "files": [
+  "numbers/seeds/seed42/member_deberta-v3-base.json",
+  "numbers/seeds/seed42/member_roberta-base.json",
+  "numbers/seeds/seed42/member_xlm-roberta-base.json",
+  "numbers/seeds/seed43/member_deberta-v3-base.json",
+  "numbers/seeds/seed43/member_roberta-base.json",
+  "numbers/seeds/seed43/member_xlm-roberta-base.json",
+  "numbers/seeds/seed44/member_deberta-v3-base.json",
+  "numbers/seeds/seed44/member_roberta-base.json",
+  "numbers/seeds/seed44/member_xlm-roberta-base.json",
+  "numbers/seeds/seed45/member_deberta-v3-base.json",
+  "numbers/seeds/seed45/member_roberta-base.json",
+  "numbers/seeds/seed45/member_xlm-roberta-base.json",
+  "numbers/seeds/seed46/member_deberta-v3-base.json",
+  "numbers/seeds/seed46/member_roberta-base.json",
+  "numbers/seeds/seed46/member_xlm-roberta-base.json"
+ ],
+ "members": {
+  "microsoft/deberta-v3-base": {
+   "42": {
+    "f1_toxic": 0.644898,
+    "precision_toxic": 0.663866,
+    "recall_toxic": 0.626984,
+    "fpr": 0.025963,
+    "pred_pos_rate": 0.0714,
+    "ap_toxic": 0.70041,
+    "base_rate": 0.0756,
+    "train_minutes": 88.5,
+    "n_test": 5000
+   },
+   "43": {
+    "f1_toxic": 0.642857,
+    "precision_toxic": 0.668571,
+    "recall_toxic": 0.619048,
+    "fpr": 0.025097,
+    "pred_pos_rate": 0.07,
+    "ap_toxic": 0.704334,
+    "base_rate": 0.0756,
+    "train_minutes": 88.5,
+    "n_test": 5000
+   },
+   "44": {
+    "f1_toxic": 0.643678,
+    "precision_toxic": 0.704403,
+    "recall_toxic": 0.592593,
+    "fpr": 0.020338,
+    "pred_pos_rate": 0.0636,
+    "ap_toxic": 0.712272,
+    "base_rate": 0.0756,
+    "train_minutes": 88.5,
+    "n_test": 5000
+   },
+   "45": {
+    "f1_toxic": 0.641457,
+    "precision_toxic": 0.681548,
+    "recall_toxic": 0.60582,
+    "fpr": 0.02315,
+    "pred_pos_rate": 0.0672,
+    "ap_toxic": 0.702821,
+    "base_rate": 0.0756,
+    "train_minutes": 88.8,
+    "n_test": 5000
+   },
+   "46": {
+    "f1_toxic": 0.643551,
+    "precision_toxic": 0.676385,
+    "recall_toxic": 0.613757,
+    "fpr": 0.024016,
+    "pred_pos_rate": 0.0686,
+    "ap_toxic": 0.710431,
+    "base_rate": 0.0756,
+    "train_minutes": 88.5,
+    "n_test": 5000
+   }
+  },
+  "roberta-base": {
+   "42": {
+    "f1_toxic": 0.63662,
+    "precision_toxic": 0.680723,
+    "recall_toxic": 0.597884,
+    "fpr": 0.022934,
+    "pred_pos_rate": 0.0664,
+    "ap_toxic": 0.709935,
+    "base_rate": 0.0756,
+    "train_minutes": 66.0,
+    "n_test": 5000
+   },
+   "43": {
+    "f1_toxic": 0.629898,
+    "precision_toxic": 0.697749,
+    "recall_toxic": 0.574074,
+    "fpr": 0.020338,
+    "pred_pos_rate": 0.0622,
+    "ap_toxic": 0.703996,
+    "base_rate": 0.0756,
+    "train_minutes": 65.7,
+    "n_test": 5000
+   },
+   "44": {
+    "f1_toxic": 0.625185,
+    "precision_toxic": 0.710438,
+    "recall_toxic": 0.558201,
+    "fpr": 0.018607,
+    "pred_pos_rate": 0.0594,
+    "ap_toxic": 0.710719,
+    "base_rate": 0.0756,
+    "train_minutes": 65.7,
+    "n_test": 5000
+   },
+   "45": {
+    "f1_toxic": 0.622036,
+    "precision_toxic": 0.657817,
+    "recall_toxic": 0.589947,
+    "fpr": 0.025097,
+    "pred_pos_rate": 0.0678,
+    "ap_toxic": 0.702261,
+    "base_rate": 0.0756,
+    "train_minutes": 65.8,
+    "n_test": 5000
+   },
+   "46": {
+    "f1_toxic": 0.605016,
+    "precision_toxic": 0.742308,
+    "recall_toxic": 0.510582,
+    "fpr": 0.014496,
+    "pred_pos_rate": 0.052,
+    "ap_toxic": 0.699067,
+    "base_rate": 0.0756,
+    "train_minutes": 65.9,
+    "n_test": 5000
+   }
+  },
+  "xlm-roberta-base": {
+   "42": {
+    "f1_toxic": 0.607955,
+    "precision_toxic": 0.656442,
+    "recall_toxic": 0.566138,
+    "fpr": 0.024232,
+    "pred_pos_rate": 0.0652,
+    "ap_toxic": 0.660077,
+    "base_rate": 0.0756,
+    "train_minutes": 77.8,
+    "n_test": 5000
+   },
+   "43": {
+    "f1_toxic": 0.607815,
+    "precision_toxic": 0.670927,
+    "recall_toxic": 0.555556,
+    "fpr": 0.022285,
+    "pred_pos_rate": 0.0626,
+    "ap_toxic": 0.67475,
+    "base_rate": 0.0756,
+    "train_minutes": 77.6,
+    "n_test": 5000
+   },
+   "44": {
+    "f1_toxic": 0.333333,
+    "precision_toxic": 0.47549,
+    "recall_toxic": 0.256614,
+    "fpr": 0.02315,
+    "pred_pos_rate": 0.0408,
+    "ap_toxic": 0.305764,
+    "base_rate": 0.0756,
+    "train_minutes": 77.6,
+    "n_test": 5000
+   },
+   "45": {
+    "f1_toxic": 0.413953,
+    "precision_toxic": 0.369295,
+    "recall_toxic": 0.470899,
+    "fpr": 0.065772,
+    "pred_pos_rate": 0.0964,
+    "ap_toxic": 0.442305,
+    "base_rate": 0.0756,
+    "train_minutes": 77.4,
+    "n_test": 5000
+   },
+   "46": {
+    "f1_toxic": 0.298137,
+    "precision_toxic": 0.685714,
+    "recall_toxic": 0.190476,
+    "fpr": 0.00714,
+    "pred_pos_rate": 0.021,
+    "ap_toxic": 0.253466,
+    "base_rate": 0.0756,
+    "train_minutes": 77.8,
+    "n_test": 5000
+   }
+  }
+ },
+ "ranges": {
+  "microsoft/deberta-v3-base": {
+   "f1_toxic": [
+    0.641457,
+    0.644898
+   ],
+   "ap_toxic": [
+    0.70041,
+    0.712272
+   ],
+   "fpr": [
+    0.020338,
+    0.025963
+   ],
+   "pred_pos_rate": [
+    0.0636,
+    0.0714
+   ],
+   "n_seeds": 5
+  },
+  "roberta-base": {
+   "f1_toxic": [
+    0.605016,
+    0.63662
+   ],
+   "ap_toxic": [
+    0.699067,
+    0.710719
+   ],
+   "fpr": [
+    0.014496,
+    0.025097
+   ],
+   "pred_pos_rate": [
+    0.052,
+    0.0678
+   ],
+   "n_seeds": 5
+  },
+  "xlm-roberta-base": {
+   "f1_toxic": [
+    0.298137,
+    0.607955
+   ],
+   "ap_toxic": [
+    0.253466,
+    0.67475
+   ],
+   "fpr": [
+    0.00714,
+    0.065772
+   ],
+   "pred_pos_rate": [
+    0.021,
+    0.0964
+   ],
+   "n_seeds": 5
+  }
+ }
+}

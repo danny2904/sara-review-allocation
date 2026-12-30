@@ -1,0 +1,467 @@
+{
+ "stage": "revision-20261218-M4-ablation",
+ "corpora": {
+  "cc": {
+   "n_dev": 5000,
+   "n_test": 5000,
+   "budget": 0.1,
+   "k": 500,
+   "blocks": {
+    "U_only": {
+     "n_features": 6,
+     "gain_10": 0.6897955746189737,
+     "auc": 0.7276124187746171,
+     "share_negative_top10": 0.036,
+     "share_zero_top10": 0.342
+    },
+    "D_only": {
+     "n_features": 6,
+     "gain_10": 0.4547628160154159,
+     "auc": 0.5599379376847774,
+     "share_negative_top10": 0.19,
+     "share_zero_top10": 0.248
+    },
+    "D_plus_pred": {
+     "n_features": 7,
+     "gain_10": 0.8024996937504022,
+     "auc": 0.7469283865420383,
+     "share_negative_top10": 0.042,
+     "share_zero_top10": 0.294
+    },
+    "U_plus_D": {
+     "n_features": 12,
+     "gain_10": 0.8312666309044378,
+     "auc": 0.7192315838202393,
+     "share_negative_top10": 0.048,
+     "share_zero_top10": 0.286
+    },
+    "ens_mean_prob_only": {
+     "n_features": 1,
+     "gain_10": 0.3974533142403659,
+     "auc": 0.582115559115322,
+     "share_negative_top10": 0.204,
+     "share_zero_top10": 0.264
+    },
+    "ens_prob_std_only": {
+     "n_features": 1,
+     "gain_10": 0.4180730948485359,
+     "auc": 0.6028054051062844,
+     "share_negative_top10": 0.222,
+     "share_zero_top10": 0.234
+    },
+    "disagreement_only": {
+     "n_features": 1,
+     "gain_10": 0.38420828419539116,
+     "auc": 0.6200950025012939,
+     "share_negative_top10": 0.198,
+     "share_zero_top10": 0.31
+    },
+    "dropout_var_only": {
+     "n_features": 1,
+     "gain_10": 0.380770757588342,
+     "auc": 0.6288777557292522,
+     "share_negative_top10": 0.186,
+     "share_zero_top10": 0.27
+    },
+    "pred_only": {
+     "n_features": 1,
+     "gain_10": 0.12942485132961926,
+     "auc": 0.5231908066167503,
+     "share_negative_top10": 0.008,
+     "share_zero_top10": 0.744
+    }
+   },
+   "entropy_reference_gain_10": 0.40070513699352533,
+   "oracle_gain_10": 1.6087075719710902,
+   "linear_coefficients": {
+    "entropy": 0.34276523971049877,
+    "margin": 0.08187094151129662,
+    "p_max": 0.08186619783482103,
+    "prob_normal": 0.2307752098887593,
+    "prob_toxic": -0.23077549751531587,
+    "mc_var_total": -0.049162576153994844,
+    "ens_js_mean": 0.8490700780505656,
+    "ens_js_max": -0.457137243358863,
+    "ens_vote_entropy": 0.08655213112923131,
+    "ens_agree_primary": -0.009583970507839509,
+    "ens_prob_toxic_std": -0.34318474076632616,
+    "ens_mean_pmax": -0.19356512797794123
+   },
+   "permutation_importance_dev": {
+    "entropy": 0.2050085896469564,
+    "margin": 0.01558424500199218,
+    "p_max": 0.0,
+    "prob_normal": 0.4537919969866645,
+    "prob_toxic": 0.004296344664200169,
+    "mc_var_total": 0.17347113399520628,
+    "ens_js_mean": 0.16305933013287138,
+    "ens_js_max": 0.13912408903787907,
+    "ens_vote_entropy": 0.021491159229267483,
+    "ens_agree_primary": 0.02082994142194816,
+    "ens_prob_toxic_std": 0.15362178158307188,
+    "ens_mean_pmax": 0.2636662622341275
+   },
+   "pred_is_direct_feature": {
+    "U_plus_D": false,
+    "D_plus_pred": true,
+    "note": "pred enters D_plus_pred as a feature; no post-ranking filter applied"
+   },
+   "inference_cost": {
+    "deterministic_primary_passes": 1,
+    "mc_dropout_passes": 10,
+    "further_member_passes": 2,
+    "total_forward_passes_per_item": 13,
+    "ratio_vs_single_pass": 13.0,
+    "estimator": "histogram gradient boosting on 12 features (table lookup at serving time)",
+    "note": "K = 10 dropout passes produce the mc_var_total feature; D needs two more member passes"
+   }
+  },
+  "hx": {
+   "n_dev": 1922,
+   "n_test": 1924,
+   "budget": 0.1,
+   "k": 192,
+   "blocks": {
+    "U_only": {
+     "n_features": 7,
+     "gain_10": 1.0732060185185186,
+     "auc": 0.6411061876977713,
+     "share_negative_top10": 0.17708333333333334,
+     "share_zero_top10": 0.3125
+    },
+    "D_only": {
+     "n_features": 6,
+     "gain_10": 1.0674189814814812,
+     "auc": 0.6715040135980777,
+     "share_negative_top10": 0.22916666666666666,
+     "share_zero_top10": 0.18229166666666666
+    },
+    "D_plus_pred": {
+     "n_features": 7,
+     "gain_10": 1.4890046296296298,
+     "auc": 0.6633380742444096,
+     "share_negative_top10": 0.15104166666666666,
+     "share_zero_top10": 0.265625
+    },
+    "U_plus_D": {
+     "n_features": 13,
+     "gain_10": 1.4548611111111114,
+     "auc": 0.6739709049913954,
+     "share_negative_top10": 0.171875,
+     "share_zero_top10": 0.234375
+    },
+    "ens_mean_prob_only": {
+     "n_features": 1,
+     "gain_10": 0.638599537037037,
+     "auc": 0.7172531833164726,
+     "share_negative_top10": 0.265625,
+     "share_zero_top10": 0.203125
+    },
+    "ens_prob_std_only": {
+     "n_features": 1,
+     "gain_10": 0.6102430555555555,
+     "auc": 0.5609356393323901,
+     "share_negative_top10": 0.3020833333333333,
+     "share_zero_top10": 0.20833333333333334
+    },
+    "disagreement_only": {
+     "n_features": 1,
+     "gain_10": 1.0653935185185184,
+     "auc": 0.6919247725669233,
+     "share_negative_top10": 0.203125,
+     "share_zero_top10": 0.203125
+    },
+    "dropout_var_only": {
+     "n_features": 1,
+     "gain_10": 0.47309027777777773,
+     "auc": 0.6383313237345438,
+     "share_negative_top10": 0.3020833333333333,
+     "share_zero_top10": 0.2708333333333333
+    },
+    "pred_only": {
+     "n_features": 1,
+     "gain_10": 0.8478009259259259,
+     "auc": 0.5791545499680829,
+     "share_negative_top10": 0.14583333333333334,
+     "share_zero_top10": 0.53125
+    }
+   },
+   "entropy_reference_gain_10": 1.0431134259259258,
+   "oracle_gain_10": 3.280092592592593,
+   "linear_coefficients": {
+    "entropy": -0.22248845272627077,
+    "margin": 0.549135664785468,
+    "p_max": -0.7270579741382401,
+    "mc_var_total": -0.020918493288707343,
+    "prob_normal": 0.18418419184219212,
+    "prob_offensive": 0.006297438899069103,
+    "prob_hatespeech": -0.17752151070192457,
+    "ens_js_mean": -0.16011730591970869,
+    "ens_js_max": 0.24319835127439954,
+    "ens_vote_entropy": -0.036685006939961934,
+    "ens_agree_primary": -0.143470006340142,
+    "ens_prob_hs_std": 0.20914611425308713,
+    "ens_mean_pmax": -0.17621023524453258
+   },
+   "permutation_importance_dev": {
+    "entropy": 0.23637774098756442,
+    "margin": 0.09033539450670958,
+    "p_max": 0.12119805866625791,
+    "mc_var_total": 0.338577533976276,
+    "prob_normal": 0.5943986358549606,
+    "prob_offensive": 0.14803546551291677,
+    "prob_hatespeech": 0.43281395061544475,
+    "ens_js_mean": 0.19140192150912544,
+    "ens_js_max": 0.23096394895882666,
+    "ens_vote_entropy": 0.09493619152371023,
+    "ens_agree_primary": 0.0171739838881395,
+    "ens_prob_hs_std": 0.6874690808107363,
+    "ens_mean_pmax": 0.4122195261892235
+   },
+   "pred_is_direct_feature": {
+    "U_plus_D": false,
+    "D_plus_pred": true,
+    "note": "pred enters D_plus_pred as a feature; no post-ranking filter applied"
+   },
+   "inference_cost": {
+    "deterministic_primary_passes": 1,
+    "mc_dropout_passes": 10,
+    "further_member_passes": 2,
+    "total_forward_passes_per_item": 13,
+    "ratio_vs_single_pass": 13.0,
+    "estimator": "histogram gradient boosting on 12 features (table lookup at serving time)",
+    "note": "K = 10 dropout passes produce the mc_var_total feature; D needs two more member passes"
+   }
+  },
+  "detox": {
+   "n_dev": 32128,
+   "n_test": 31866,
+   "budget": 0.1,
+   "k": 3187,
+   "blocks": {
+    "U_only": {
+     "n_features": 6,
+     "gain_10": 0.6772978779916767,
+     "auc": 0.8230935695010363,
+     "share_negative_top10": 0.20928773140884846,
+     "share_zero_top10": 0.19108879824286162
+    },
+    "D_only": {
+     "n_features": 6,
+     "gain_10": 0.45974797784871924,
+     "auc": 0.6457502369233666,
+     "share_negative_top10": 0.31440225917791026,
+     "share_zero_top10": 0.13084405396925008
+    },
+    "D_plus_pred": {
+     "n_features": 7,
+     "gain_10": 0.763790050706353,
+     "auc": 0.8392856534381935,
+     "share_negative_top10": 0.1917163476623784,
+     "share_zero_top10": 0.1581424537182303
+    },
+    "U_plus_D": {
+     "n_features": 12,
+     "gain_10": 0.7516238471623219,
+     "auc": 0.8388926748298002,
+     "share_negative_top10": 0.19516786946972073,
+     "share_zero_top10": 0.16128020081581423
+    },
+    "ens_mean_prob_only": {
+     "n_features": 1,
+     "gain_10": 0.28017951949165065,
+     "auc": 0.5235523334541801,
+     "share_negative_top10": 0.3482899278318168,
+     "share_zero_top10": 0.1923438970818952
+    },
+    "ens_prob_std_only": {
+     "n_features": 1,
+     "gain_10": 0.37614756096151225,
+     "auc": 0.521908667950784,
+     "share_negative_top10": 0.3479761531220584,
+     "share_zero_top10": 0.1302165045497333
+    },
+    "disagreement_only": {
+     "n_features": 1,
+     "gain_10": 0.3845857343777928,
+     "auc": 0.5725109984575483,
+     "share_negative_top10": 0.34452463131471606,
+     "share_zero_top10": 0.11546909319108879
+    },
+    "dropout_var_only": {
+     "n_features": 1,
+     "gain_10": 0.2558843755805901,
+     "auc": 0.47034826532364826,
+     "share_negative_top10": 0.30593034201443364,
+     "share_zero_top10": 0.2535299654847819
+    },
+    "pred_only": {
+     "n_features": 1,
+     "gain_10": 0.09749793668334569,
+     "auc": 0.5491890917060085,
+     "share_negative_top10": 0.19454032005020394,
+     "share_zero_top10": 0.6407279573266395
+    }
+   },
+   "entropy_reference_gain_10": 0.22029942859533017,
+   "oracle_gain_10": 1.1325393619530968,
+   "linear_coefficients": {
+    "entropy": 0.29623285183281606,
+    "margin": 0.07689320655895374,
+    "p_max": 0.07671980947539121,
+    "prob_normal": 0.20179337422439347,
+    "prob_toxic": -0.20183137934903983,
+    "mc_var_total": -0.10582559140276386,
+    "ens_js_mean": 1.2722732504968193,
+    "ens_js_max": -0.6897585060302148,
+    "ens_vote_entropy": -0.21376891921863897,
+    "ens_agree_primary": -0.16267795397588444,
+    "ens_prob_toxic_std": -0.4066098056502649,
+    "ens_mean_pmax": -0.11253443000875912
+   },
+   "permutation_importance_dev": {
+    "entropy": 0.009024033603265823,
+    "margin": 0.0020834688867641393,
+    "p_max": 0.0002884250057116289,
+    "prob_normal": 0.3883102695153845,
+    "prob_toxic": 0.0035056698565503752,
+    "mc_var_total": 0.02631802906293047,
+    "ens_js_mean": 0.028559215677174666,
+    "ens_js_max": 0.00867667739840523,
+    "ens_vote_entropy": 0.0,
+    "ens_agree_primary": 0.021332601640398706,
+    "ens_prob_toxic_std": 0.051151472452508576,
+    "ens_mean_pmax": 0.13685582602912777
+   },
+   "pred_is_direct_feature": {
+    "U_plus_D": false,
+    "D_plus_pred": true,
+    "note": "pred enters D_plus_pred as a feature; no post-ranking filter applied"
+   },
+   "inference_cost": {
+    "deterministic_primary_passes": 1,
+    "mc_dropout_passes": 10,
+    "further_member_passes": 2,
+    "total_forward_passes_per_item": 13,
+    "ratio_vs_single_pass": 13.0,
+    "estimator": "histogram gradient boosting on 12 features (table lookup at serving time)",
+    "note": "K = 10 dropout passes produce the mc_var_total feature; D needs two more member passes"
+   }
+  },
+  "mhs": {
+   "n_dev": 5926,
+   "n_test": 5972,
+   "budget": 0.1,
+   "k": 597,
+   "blocks": {
+    "U_only": {
+     "n_features": 6,
+     "gain_10": 0.9514852037967615,
+     "auc": 0.6491761881106144,
+     "share_negative_top10": 0.02512562814070352,
+     "share_zero_top10": 0.5628140703517588
+    },
+    "D_only": {
+     "n_features": 6,
+     "gain_10": 0.7702847571189279,
+     "auc": 0.607640096318375,
+     "share_negative_top10": 0.22278056951423786,
+     "share_zero_top10": 0.3149078726968174
+    },
+    "D_plus_pred": {
+     "n_features": 7,
+     "gain_10": 1.2845170295924062,
+     "auc": 0.6659564393939394,
+     "share_negative_top10": 0.04020100502512563,
+     "share_zero_top10": 0.4556113902847571
+    },
+    "U_plus_D": {
+     "n_features": 12,
+     "gain_10": 1.0970240089335563,
+     "auc": 0.6591716343765524,
+     "share_negative_top10": 0.06030150753768844,
+     "share_zero_top10": 0.46063651591289784
+    },
+    "ens_mean_prob_only": {
+     "n_features": 1,
+     "gain_10": 0.6025988366067884,
+     "auc": 0.6340584809847105,
+     "share_negative_top10": 0.25795644891122277,
+     "share_zero_top10": 0.32998324958123953
+    },
+    "ens_prob_std_only": {
+     "n_features": 1,
+     "gain_10": 0.6393398691287749,
+     "auc": 0.6672420068168019,
+     "share_negative_top10": 0.24623115577889448,
+     "share_zero_top10": 0.32663316582914576
+    },
+    "disagreement_only": {
+     "n_features": 1,
+     "gain_10": 0.7277534328467569,
+     "auc": 0.6744166390682784,
+     "share_negative_top10": 0.20268006700167504,
+     "share_zero_top10": 0.3685092127303183
+    },
+    "dropout_var_only": {
+     "n_features": 1,
+     "gain_10": 0.4363005445462572,
+     "auc": 0.6592088059557322,
+     "share_negative_top10": 0.21608040201005024,
+     "share_zero_top10": 0.4154103852596315
+    },
+    "pred_only": {
+     "n_features": 1,
+     "gain_10": 0.46614182021217193,
+     "auc": 0.5212345449025777,
+     "share_negative_top10": 0.0,
+     "share_zero_top10": 0.7989949748743719
+    }
+   },
+   "entropy_reference_gain_10": 0.8328580634534366,
+   "oracle_gain_10": 3.090033500837521,
+   "linear_coefficients": {
+    "entropy": 0.07716606083718362,
+    "margin": 0.040019981540008145,
+    "p_max": 0.040011947836325994,
+    "prob_normal": 0.2395903092775028,
+    "prob_toxic": -0.23959537853569182,
+    "mc_var_total": 0.03478190868417903,
+    "ens_js_mean": 1.1007905605629276,
+    "ens_js_max": -0.7033993310559269,
+    "ens_vote_entropy": -0.23695784588407517,
+    "ens_agree_primary": -0.34583824342439773,
+    "ens_prob_toxic_std": -0.33240222492626376,
+    "ens_mean_pmax": -0.38210687692081946
+   },
+   "permutation_importance_dev": {
+    "entropy": 0.4241054151833552,
+    "margin": 0.048872507500815864,
+    "p_max": 0.0,
+    "prob_normal": 1.0721968671427204,
+    "prob_toxic": 0.03427550956039436,
+    "mc_var_total": 0.5455339313327379,
+    "ens_js_mean": 0.25329511517866876,
+    "ens_js_max": 0.42819047238390506,
+    "ens_vote_entropy": 0.020989771665297762,
+    "ens_agree_primary": 0.09679446257738991,
+    "ens_prob_toxic_std": 0.5070633123489288,
+    "ens_mean_pmax": 0.8231487293816674
+   },
+   "pred_is_direct_feature": {
+    "U_plus_D": false,
+    "D_plus_pred": true,
+    "note": "pred enters D_plus_pred as a feature; no post-ranking filter applied"
+   },
+   "inference_cost": {
+    "deterministic_primary_passes": 1,
+    "mc_dropout_passes": 10,
+    "further_member_passes": 2,
+    "total_forward_passes_per_item": 13,
+    "ratio_vs_single_pass": 13.0,
+    "estimator": "histogram gradient boosting on 12 features (table lookup at serving time)",
+    "note": "K = 10 dropout passes produce the mc_var_total feature; D needs two more member passes"
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "checkpoint": "/mnt/ssd1tb/project/vera/results/cc/ckpt_seed42",
+ "device": "cuda",
+ "statistic": "AUC(error risk, model error) per language; risk = p(wrong class) at the 0.5 decision",
+ "role": "post-hoc extension of the twelve-set block; not gate input",
+ "seed": 42,
+ "languages": [
+  {
+   "language": "KO",
+   "dataset": "jeanlee/kmhas_korean_hate_speech (test, any target label vs not-hate)",
+   "n": 21939,
+   "positives": 10120,
+   "base_rate": 0.4612790008660376,
+   "auc_p1": 0.7346174779873099,
+   "auc_p0": 0.2653824091442499,
+   "auc_risk_error": 0.6839592055778034,
+   "error_rate": 0.4159259765714025,
+   "brier": 0.39667649026622664
+  },
+  {
+   "language": "ID",
+   "dataset": "Ibrohim & Budi 2019 (whole release, HS vs rest)",
+   "n": 13169,
+   "positives": 5561,
+   "base_rate": 0.4222795960209583,
+   "auc_p1": 0.674315369675888,
+   "auc_p0": 0.3256845357795417,
+   "auc_risk_error": 0.6386362850825128,
+   "error_rate": 0.3915255524337459,
+   "brier": 0.3733462354890352
+  }
+ ],
+ "sources": {
+  "KO": "K-MHaS (Lee et al. 2022), test split; hateful = any of the eight target labels",
+  "ID": "Ibrohim & Budi (2019), whole release; hateful = HS==1"
+ }
+}

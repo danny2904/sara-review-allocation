@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "model_name": "xlm-roberta-base",
+  "max_len": 128,
+  "epochs": 3,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "mc_dropout_K": 10,
+  "bootstrap_iters": 4000,
+  "sample": {
+    "train": 60000,
+    "dev": 5000,
+    "test": 5000
+  },
+  "cost_matrix_cc": {
+    "_comment": "cost[pred][gold]; missed toxicity (pred normal, gold toxic) = 10 vs false flag (pred toxic, gold normal) = 2 \u2014 the same 5:1 asymmetry used in the Step 0D robustness variant",
+    "normal": {
+      "normal": 0.0,
+      "toxic": 10.0
+    },
+    "toxic": {
+      "normal": 2.0,
+      "toxic": 0.0
+    }
+  },
+  "mc_seed": 42
+}

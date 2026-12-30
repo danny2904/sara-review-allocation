@@ -1,0 +1,38 @@
+{
+ "stage": "review3-REV24-agreement-hx",
+ "note": "HateXplain is 3-class; the analogue of the binary contested share is share_non_unanimous",
+ "splits": {
+  "train": {
+   "n": 15383,
+   "n_annotations": 46149,
+   "n_annotated": 15383,
+   "share_non_unanimous": 0.4872261587466684,
+   "pairwise_agreement": 0.6751825608355543,
+   "majority_hatespeech_share": 0.3086524085028928,
+   "hatespeech_label_share": 0.29770959284058157
+  },
+  "dev": {
+   "n": 1922,
+   "n_annotations": 5766,
+   "n_annotated": 1922,
+   "share_non_unanimous": 0.4885535900104058,
+   "pairwise_agreement": 0.6742976066597295,
+   "majority_hatespeech_share": 0.3085327783558793,
+   "hatespeech_label_share": 0.2920568851890392
+  },
+  "test": {
+   "n": 1924,
+   "n_annotations": 5772,
+   "n_annotated": 1924,
+   "share_non_unanimous": 0.49376299376299376,
+   "pairwise_agreement": 0.6708246708246709,
+   "majority_hatespeech_share": 0.3087318087318087,
+   "hatespeech_label_share": 0.2993762993762994
+  }
+ },
+ "all_splits_mean": {
+  "share_non_unanimous": 0.48984758084002267,
+  "pairwise_agreement": 0.6734349461066516,
+  "majority_hatespeech_share": 0.3086389985301936
+ }
+}

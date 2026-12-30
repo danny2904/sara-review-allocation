@@ -1,0 +1,19 @@
+{
+ "stage": "ghc-base-followup-2026-12-24",
+ "status": "post hoc ceiling diagnostic",
+ "backbone": "microsoft/deberta-v3-large",
+ "train_n": 19199,
+ "train_pos": 1629,
+ "dev_n": 2788,
+ "dev_pos": 238,
+ "test_n": 5452,
+ "test_pos": 470,
+ "test_prevalence": 0.08620689655172414,
+ "runs": {
+  "hard_ep1": {"dev_f1_at_0.5": 0.5526, "best_dev_f1": 0.5725, "best_threshold": 0.41},
+  "hard_ep2": {"dev_f1_at_0.5": 0.5577, "best_dev_f1": 0.5693, "best_threshold": 0.38},
+  "soft_ep1": {"dev_f1_at_0.5": 0.5365, "best_dev_f1": 0.5500, "best_threshold": 0.53}
+ },
+ "literature_baselines": {"ghc_paper_bert_hd_f1": 0.489, "tacl_100split_bert_f1": 48.2, "tacl_100split_roberta_f1": 47.7},
+ "registered_floor": 0.70
+}

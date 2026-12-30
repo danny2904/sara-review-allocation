@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "model_name": "xlm-roberta-base",
+  "max_len": 128,
+  "epochs": 3,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "mc_dropout_K": 10,
+  "perturbations": [
+    "token_dropout",
+    "span_deletion",
+    "typo"
+  ],
+  "perturb_draws_per_type": 3,
+  "topk_frac": 0.15,
+  "bootstrap_iters": 10000,
+  "cost_matrix": {
+    "_comment": "cost[pred][gold]; missed hate speech (pred normal, gold hatespeech) = 10 vs false flag (pred hatespeech, gold normal) = 2",
+    "normal": {
+      "normal": 0.0,
+      "offensive": 1.5,
+      "hatespeech": 10.0
+    },
+    "offensive": {
+      "normal": 1.0,
+      "offensive": 0.0,
+      "hatespeech": 4.0
+    },
+    "hatespeech": {
+      "normal": 2.0,
+      "offensive": 1.0,
+      "hatespeech": 0.0
+    }
+  },
+  "mc_seed": 42
+}

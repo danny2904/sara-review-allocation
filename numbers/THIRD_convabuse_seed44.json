@@ -1,0 +1,19 @@
+{
+ "corpus": "ConvAbuse (EMNLP 2021), one row per text, annotators 2-12",
+ "checkpoint": "/home/ubuntu/vera-run/results/cc/seed44/ckpt_stageb_xlm-roberta-base",
+ "seed_hint": 44,
+ "device": "cuda",
+ "n_items": 2275,
+ "positives": 1956,
+ "base_rate": 0.8597802197802198,
+ "mean_harm_fraction": 0.8157874982160697,
+ "mean_annotators": 3.237802197802198,
+ "items_partial": 528,
+ "auc_p1": 0.37010388419844736,
+ "auc_error_risk": 0.39807003863467194,
+ "auc_error_vs_fraction": 0.38617352608345484,
+ "error_rate": 0.8606593406593407,
+ "brier": 0.44101694364123656,
+ "brier_fraction": 0.37532339308158186,
+ "mean_abs_gap_to_fraction": 0.5686268183842521
+}

@@ -1,0 +1,1250 @@
+{
+ "stage": "revision-20261218-M2-calibration",
+ "f_star": 0.16666666666666666,
+ "corpora": {
+  "cc": {
+   "n_dev": 5000,
+   "n_test": 5000,
+   "prevalence_test": 0.0756,
+   "temperature": 1.49,
+   "calibrators": {
+    "raw": {
+     "brier": 0.045696366568730065,
+     "log_loss": 0.18484573178899472,
+     "slope_intercept": {
+      "slope": 0.5384974138953205,
+      "intercept": -0.7961643493858053
+     },
+     "ece": {
+      "ece": 0.032195111831161194,
+      "bins": [
+       {
+        "n": 334,
+        "mean_confidence": 0.0010710741253151463,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.0012530306794033747,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.001402191366041135,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.0015673677138649596,
+        "empirical_rate": 0.008982035928143712
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.0017651019187108752,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.002044044194852111,
+        "empirical_rate": 0.003003003003003003
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.002421774012078573,
+        "empirical_rate": 0.006006006006006006
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.00291794736788527,
+        "empirical_rate": 0.012012012012012012
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.003722690287054525,
+        "empirical_rate": 0.009009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.005007576587534434,
+        "empirical_rate": 0.018018018018018018
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.007229867552102239,
+        "empirical_rate": 0.06306306306306306
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.01183162201699373,
+        "empirical_rate": 0.057057057057057055
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.025981372485200206,
+        "empirical_rate": 0.09009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.1637947122278335,
+        "empirical_rate": 0.2072072072072072
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.8814612446246562,
+        "empirical_rate": 0.6516516516516516
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.0908,
+      "tpr": 0.6640211640211641,
+      "fpr": 0.04392038078753786,
+      "accuracy": 0.934,
+      "expected_harm_no_review": 0.6671561495062429
+     }
+    },
+    "temperature": {
+     "brier": 0.04356352921883478,
+     "log_loss": 0.15987108914944476,
+     "slope_intercept": {
+      "slope": 0.802110231458938,
+      "intercept": -0.7959428333979728
+     },
+     "ece": {
+      "ece": 0.023951039865021926,
+      "bins": [
+       {
+        "n": 334,
+        "mean_confidence": 0.010051971695567303,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.011162414526480322,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.012028462005053878,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.012950992950841407,
+        "empirical_rate": 0.008982035928143712
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.014012559578178912,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.015440914919467688,
+        "empirical_rate": 0.003003003003003003
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.017274702962352093,
+        "empirical_rate": 0.006006006006006006
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.01953475760347603,
+        "empirical_rate": 0.012012012012012012
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.022928304742844796,
+        "empirical_rate": 0.009009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.02785392524506417,
+        "empirical_rate": 0.018018018018018018
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.03538953035425441,
+        "empirical_rate": 0.06306306306306306
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.048636037262811696,
+        "empirical_rate": 0.057057057057057055
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.07989057012036488,
+        "empirical_rate": 0.09009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.23531963612096002,
+        "empirical_rate": 0.2072072072072072
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.8395166332981158,
+        "empirical_rate": 0.6516516516516516
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.1078,
+      "tpr": 0.7116402116402116,
+      "fpr": 0.05841627001298139,
+      "accuracy": 0.9242,
+      "expected_harm_no_review": 0.6471901723888237
+     }
+    },
+    "platt": {
+     "brier": 0.041330555531658555,
+     "log_loss": 0.1517487379275541,
+     "slope_intercept": {
+      "slope": 0.9696863165549056,
+      "intercept": -0.047960492906102936
+     },
+     "ece": {
+      "ece": 0.01860186407054192,
+      "bins": [
+       {
+        "n": 334,
+        "mean_confidence": 0.01025425430728181,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.011184415947031276,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.011897885949485277,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.012648223857192786,
+        "empirical_rate": 0.008982035928143712
+       },
+       {
+        "n": 334,
+        "mean_confidence": 0.01350054198543598,
+        "empirical_rate": 0.0029940119760479044
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.01462989049769927,
+        "empirical_rate": 0.003003003003003003
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.016055174356971,
+        "empirical_rate": 0.006006006006006006
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.01777660157818032,
+        "empirical_rate": 0.012012012012012012
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.02030023047162735,
+        "empirical_rate": 0.009009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.023858972389275403,
+        "empirical_rate": 0.018018018018018018
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.02911265696127417,
+        "empirical_rate": 0.06306306306306306
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.03794785821102019,
+        "empirical_rate": 0.057057057057057055
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.057563946147780896,
+        "empirical_rate": 0.09009009009009009
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.14979643135681064,
+        "empirical_rate": 0.2072072072072072
+       },
+       {
+        "n": 333,
+        "mean_confidence": 0.7017436353627209,
+        "empirical_rate": 0.6516516516516516
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.0902,
+      "tpr": 0.6640211640211641,
+      "fpr": 0.043271311120726956,
+      "accuracy": 0.9346,
+      "expected_harm_no_review": 0.6674647209521849
+     }
+    }
+   },
+   "recorded_pred": {
+    "pred_pos_rate": 0.0652,
+    "accuracy": 0.9448,
+    "fpr": 0.024231934227607096,
+    "fnr": 0.43386243386243384
+   }
+  },
+  "detox": {
+   "n_dev": 32128,
+   "n_test": 31866,
+   "prevalence_test": 0.11350655871461746,
+   "temperature": 1.8800000000000001,
+   "calibrators": {
+    "raw": {
+     "brier": 0.042189188069219674,
+     "log_loss": 0.18810771334852094,
+     "slope_intercept": {
+      "slope": 0.4697920957156418,
+      "intercept": -0.9079628912371492
+     },
+     "ece": {
+      "ece": 0.035969410872220546,
+      "bins": [
+       {
+        "n": 2125,
+        "mean_confidence": 0.0001861874014207655,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.000189690542208743,
+        "empirical_rate": 0.0009411764705882353
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.0001939793150762425,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.00020082600067561384,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.00021295442809487748,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.00023443070977159283,
+        "empirical_rate": 0.002823529411764706
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.0002728658547978357,
+        "empirical_rate": 0.003295668549905838
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.0003435510634534542,
+        "empirical_rate": 0.006120527306967985
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.00047634565159077746,
+        "empirical_rate": 0.005178907721280603
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.0007619529383148728,
+        "empirical_rate": 0.008945386064030132
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.0015528288877283253,
+        "empirical_rate": 0.023540489642184557
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.004689991408270624,
+        "empirical_rate": 0.047080979284369114
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.03162202268940609,
+        "empirical_rate": 0.1435969868173258
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.7900392789632195,
+        "empirical_rate": 0.4924670433145009
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.9987378811039269,
+        "empirical_rate": 0.963276836158192
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.12496077323793385,
+      "tpr": 0.8371578656345038,
+      "fpr": 0.03377110694183865,
+      "accuracy": 0.951578484905542,
+      "expected_harm_no_review": 0.676644853705869
+     }
+    },
+    "temperature": {
+     "brier": 0.037456331360271225,
+     "log_loss": 0.13398962639462744,
+     "slope_intercept": {
+      "slope": 0.8831980302530096,
+      "intercept": -0.9078921367122433
+     },
+     "ece": {
+      "ece": 0.02603515801527923,
+      "bins": [
+       {
+        "n": 2125,
+        "mean_confidence": 0.010268071221926852,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.01036937288922166,
+        "empirical_rate": 0.0009411764705882353
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.010492102005806577,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.01068530263341817,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.011019737867887519,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.011589982893010073,
+        "empirical_rate": 0.002823529411764706
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.012549851818876705,
+        "empirical_rate": 0.003295668549905838
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.014157289019406983,
+        "empirical_rate": 0.006120527306967985
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.016786230032785038,
+        "empirical_rate": 0.005178907721280603
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.02142001867749301,
+        "empirical_rate": 0.008945386064030132
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.03083638587683685,
+        "empirical_rate": 0.023540489642184557
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.053696320118039376,
+        "empirical_rate": 0.047080979284369114
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.13075142683740437,
+        "empirical_rate": 0.1435969868173258
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.7498522194492164,
+        "empirical_rate": 0.4924670433145009
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.973324173569532,
+        "empirical_rate": 0.963276836158192
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.1487165003451955,
+      "tpr": 0.8844346143212607,
+      "fpr": 0.05451520407802046,
+      "accuracy": 0.9385551998995795,
+      "expected_harm_no_review": 0.6395687642479307
+     }
+    },
+    "platt": {
+     "brier": 0.03391347043270865,
+     "log_loss": 0.12191024670107846,
+     "slope_intercept": {
+      "slope": 0.9799084400790924,
+      "intercept": -0.04622394513916629
+     },
+     "ece": {
+      "ece": 0.02001339808081032,
+      "bins": [
+       {
+        "n": 2125,
+        "mean_confidence": 0.006722691782995431,
+        "empirical_rate": 0.0
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.0067826438002924145,
+        "empirical_rate": 0.0009411764705882353
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.006855200656056911,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.006969259745721114,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.007166245061794925,
+        "empirical_rate": 0.0018823529411764706
+       },
+       {
+        "n": 2125,
+        "mean_confidence": 0.007500868695345836,
+        "empirical_rate": 0.002823529411764706
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.008060746453533102,
+        "empirical_rate": 0.003295668549905838
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.008989889044701061,
+        "empirical_rate": 0.006120527306967985
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.010489758571366425,
+        "empirical_rate": 0.005178907721280603
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.013086386461651655,
+        "empirical_rate": 0.008945386064030132
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.01823018920144059,
+        "empirical_rate": 0.023540489642184557
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.03031723293335411,
+        "empirical_rate": 0.047080979284369114
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.07022693516124268,
+        "empirical_rate": 0.1435969868173258
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.5989053072512653,
+        "empirical_rate": 0.4924670433145009
+       },
+       {
+        "n": 2124,
+        "mean_confidence": 0.914588469638593,
+        "empirical_rate": 0.963276836158192
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.12436452645452833,
+      "tpr": 0.836051976776334,
+      "fpr": 0.03324011469432546,
+      "accuracy": 0.9519236804117241,
+      "expected_harm_no_review": 0.6779001100919859
+     }
+    }
+   },
+   "recorded_pred": {
+    "pred_pos_rate": 0.11859034707839076,
+    "accuracy": 0.9538065649908994,
+    "fpr": 0.02892137774788488,
+    "fnr": 0.1810893005252972
+   }
+  },
+  "mhs": {
+   "n_dev": 5926,
+   "n_test": 5972,
+   "prevalence_test": 0.3206630944407234,
+   "temperature": 1.6500000000000001,
+   "calibrators": {
+    "raw": {
+     "brier": 0.13848034146006805,
+     "log_loss": 0.44754998830957327,
+     "slope_intercept": {
+      "slope": 0.5947306183931276,
+      "intercept": -0.4274272714835258
+     },
+     "ece": {
+      "ece": 0.09048060404724859,
+      "bins": [
+       {
+        "n": 399,
+        "mean_confidence": 0.004510015130794623,
+        "empirical_rate": 0.002506265664160401
+       },
+       {
+        "n": 399,
+        "mean_confidence": 0.0069068169284303834,
+        "empirical_rate": 0.022556390977443608
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.010416663656638346,
+        "empirical_rate": 0.02763819095477387
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.015575377478839914,
+        "empirical_rate": 0.04271356783919598
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.023590219155627878,
+        "empirical_rate": 0.07537688442211055
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.036839152031096084,
+        "empirical_rate": 0.12814070351758794
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.06188728029479334,
+        "empirical_rate": 0.12562814070351758
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.11426908434860071,
+        "empirical_rate": 0.19095477386934673
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.22100277128980386,
+        "empirical_rate": 0.27386934673366836
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.4459690061496131,
+        "empirical_rate": 0.35678391959798994
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.7139256831689097,
+        "empirical_rate": 0.49246231155778897
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.8575865539474103,
+        "empirical_rate": 0.6180904522613065
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.9187923341839757,
+        "empirical_rate": 0.6859296482412061
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.9585722997859495,
+        "empirical_rate": 0.8140703517587939
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.9864896742542785,
+        "empirical_rate": 0.9547738693467337
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.45931011386470194,
+      "tpr": 0.8663185378590078,
+      "fpr": 0.26719250677840767,
+      "accuracy": 0.7756195579370395,
+      "expected_harm_no_review": 0.844449049833982
+     }
+    },
+    "temperature": {
+     "brier": 0.12896518084953998,
+     "log_loss": 0.40297541020595423,
+     "slope_intercept": {
+      "slope": 0.9812805850682044,
+      "intercept": -0.4275063800441683
+     },
+     "ece": {
+      "ece": 0.056565408675685686,
+      "bins": [
+       {
+        "n": 399,
+        "mean_confidence": 0.03648337120763578,
+        "empirical_rate": 0.002506265664160401
+       },
+       {
+        "n": 399,
+        "mean_confidence": 0.04684435433541193,
+        "empirical_rate": 0.022556390977443608
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.059423631842695925,
+        "empirical_rate": 0.02763819095477387
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.07481860953271516,
+        "empirical_rate": 0.04271356783919598
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.09460475269751678,
+        "empirical_rate": 0.07537688442211055
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.12124806160672956,
+        "empirical_rate": 0.12814070351758794
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.16080730066183807,
+        "empirical_rate": 0.12562814070351758
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.22319261422895265,
+        "empirical_rate": 0.19095477386934673
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.3164380492507879,
+        "empirical_rate": 0.27386934673366836
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.4665734403394158,
+        "empirical_rate": 0.35678391959798994
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.636921240708433,
+        "empirical_rate": 0.49246231155778897
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.7490060063831664,
+        "empirical_rate": 0.6180904522613065
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.8138634127843691,
+        "empirical_rate": 0.6859296482412061
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.8710486107455329,
+        "empirical_rate": 0.8140703517587939
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.9344926776201542,
+        "empirical_rate": 0.9547738693467337
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.5577695914266577,
+      "tpr": 0.9227154046997389,
+      "fpr": 0.385506531920138,
+      "accuracy": 0.7133288680509042,
+      "expected_harm_no_review": 0.848333845547311
+     }
+    },
+    "platt": {
+     "brier": 0.12457867760263758,
+     "log_loss": 0.39191339863049235,
+     "slope_intercept": {
+      "slope": 1.024158937097255,
+      "intercept": 0.05662076415244804
+     },
+     "ece": {
+      "ece": 0.024371599918851974,
+      "bins": [
+       {
+        "n": 399,
+        "mean_confidence": 0.026378406383645032,
+        "empirical_rate": 0.002506265664160401
+       },
+       {
+        "n": 399,
+        "mean_confidence": 0.03361409769064446,
+        "empirical_rate": 0.022556390977443608
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.04237013712401813,
+        "empirical_rate": 0.02763819095477387
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.05307559125006837,
+        "empirical_rate": 0.04271356783919598
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.06685806659273326,
+        "empirical_rate": 0.07537688442211055
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.08551923394823295,
+        "empirical_rate": 0.12814070351758794
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.11357162514009807,
+        "empirical_rate": 0.12562814070351758
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.15891980686092158,
+        "empirical_rate": 0.19095477386934673
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.2299774471454968,
+        "empirical_rate": 0.27386934673366836
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.35518185185832446,
+        "empirical_rate": 0.35678391959798994
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.5175324406217144,
+        "empirical_rate": 0.49246231155778897
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.6402803990293283,
+        "empirical_rate": 0.6180904522613065
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.7195321611057206,
+        "empirical_rate": 0.6859296482412061
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.7955745948065489,
+        "empirical_rate": 0.8140703517587939
+       },
+       {
+        "n": 398,
+        "mean_confidence": 0.8892730636082865,
+        "empirical_rate": 0.9547738693467337
+       }
+      ]
+     },
+     "at_fstar": {
+      "pred_pos_rate": 0.488780977896852,
+      "tpr": 0.8882506527415144,
+      "fpr": 0.30022183879714076,
+      "accuracy": 0.7602143335565975,
+      "expected_harm_no_review": 0.835239404823935
+     }
+    }
+   },
+   "recorded_pred": {
+    "pred_pos_rate": 0.3526456798392498,
+    "accuracy": 0.8149698593436034,
+    "fpr": 0.15972393394133597,
+    "fnr": 0.23864229765013054
+   }
+  },
+  "hx": {
+   "n_dev": 1922,
+   "n_test": 1924,
+   "temperature": 1.4200000000000002,
+   "class_share_test": [
+    0.40644490644490644,
+    0.28482328482328484,
+    0.3087318087318087
+   ],
+   "vector_scaling_factors": [
+    0.5868629370080911,
+    0.7854478345266416,
+    0.7585228318644892
+   ],
+   "calibrators": {
+    "raw": {
+     "top_label_ece": {
+      "ece": 0.08675194818239945,
+      "bins": [
+       {
+        "n": 129,
+        "mean_confidence": 0.4629899968010511,
+        "empirical_rate": 0.4263565891472868
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5263243393842564,
+        "empirical_rate": 0.3953488372093023
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5775296110515447,
+        "empirical_rate": 0.43410852713178294
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.6257432713065036,
+        "empirical_rate": 0.5658914728682171
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6803656406700611,
+        "empirical_rate": 0.5859375
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7323265797458589,
+        "empirical_rate": 0.6640625
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7823590808548033,
+        "empirical_rate": 0.6171875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8269881969317794,
+        "empirical_rate": 0.7421875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8602281417697668,
+        "empirical_rate": 0.75
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.883616522885859,
+        "empirical_rate": 0.7578125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.9017642489634454,
+        "empirical_rate": 0.828125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.9157429942861199,
+        "empirical_rate": 0.875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.9283988466486335,
+        "empirical_rate": 0.8671875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.941100335214287,
+        "empirical_rate": 0.859375
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.9616953269578516,
+        "empirical_rate": 0.9375
+       }
+      ]
+     },
+     "top_label_accuracy": 0.6865904365904366,
+     "brier_multiclass": 0.430306117777962,
+     "log_loss": 0.7400248032863057,
+     "harm_prob_slope_intercept": {
+      "slope": 0.7127667039300815,
+      "intercept": -0.14931638757787385
+     },
+     "harm_prob_brier": 0.14769556351257337,
+     "harm_prob_log_loss": 0.46271322551808425,
+     "classwise_brier": [
+      0.14769556351257337,
+      0.16996495065787218,
+      0.11264560360751644
+     ],
+     "pred_class_share": [
+      0.4074844074844075,
+      0.23492723492723494,
+      0.3575883575883576
+     ],
+     "expected_loss_decision": {
+      "class_share": [
+       0.30405405405405406,
+       0.2635135135135135,
+       0.43243243243243246
+      ],
+      "expected_harm_no_review": 0.717082467082467,
+      "accuracy": 0.6470893970893971
+     }
+    },
+    "temperature": {
+     "top_label_ece": {
+      "ece": 0.03297234493785789,
+      "bins": [
+       {
+        "n": 129,
+        "mean_confidence": 0.4302172976953969,
+        "empirical_rate": 0.3875968992248062
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.4830646037182042,
+        "empirical_rate": 0.4573643410852713
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5216081524748963,
+        "empirical_rate": 0.4263565891472868
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5574863773081399,
+        "empirical_rate": 0.5271317829457365
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.5983813373222967,
+        "empirical_rate": 0.6015625
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6392459855205793,
+        "empirical_rate": 0.65625
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6820634288085259,
+        "empirical_rate": 0.6328125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.722333945568572,
+        "empirical_rate": 0.7421875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7557196897555698,
+        "empirical_rate": 0.75
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7812107449668098,
+        "empirical_rate": 0.7578125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8033117929037951,
+        "empirical_rate": 0.8125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.820875138443982,
+        "empirical_rate": 0.8984375
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8380041405868525,
+        "empirical_rate": 0.8671875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8573948723887965,
+        "empirical_rate": 0.84375
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.893125207791809,
+        "empirical_rate": 0.9453125
+       }
+      ]
+     },
+     "top_label_accuracy": 0.6865904365904366,
+     "brier_multiclass": 0.41833546437101105,
+     "log_loss": 0.7149011875548312,
+     "harm_prob_slope_intercept": {
+      "slope": 1.013390230106681,
+      "intercept": -0.2822134538701736
+     },
+     "harm_prob_brier": 0.1446586219714841,
+     "harm_prob_log_loss": 0.44550758122453205,
+     "classwise_brier": [
+      0.1446586219714841,
+      0.16559527647382954,
+      0.10808156592569738
+     ],
+     "pred_class_share": [
+      0.4074844074844075,
+      0.23492723492723494,
+      0.3575883575883576
+     ],
+     "expected_loss_decision": {
+      "class_share": [
+       0.2182952182952183,
+       0.3264033264033264,
+       0.4553014553014553
+      ],
+      "expected_harm_no_review": 0.6918745668745668,
+      "accuracy": 0.6018711018711018
+     }
+    },
+    "vector_scaling": {
+     "top_label_ece": {
+      "ece": 0.02477435518544492,
+      "bins": [
+       {
+        "n": 129,
+        "mean_confidence": 0.4207235771558243,
+        "empirical_rate": 0.4263565891472868
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.4802254946920563,
+        "empirical_rate": 0.43410852713178294
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5215261383451179,
+        "empirical_rate": 0.4806201550387597
+       },
+       {
+        "n": 129,
+        "mean_confidence": 0.5646783790989055,
+        "empirical_rate": 0.5348837209302325
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6088365498251535,
+        "empirical_rate": 0.5703125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6484361001985983,
+        "empirical_rate": 0.625
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.6916682824827647,
+        "empirical_rate": 0.703125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.73134949410261,
+        "empirical_rate": 0.6875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7623532464987295,
+        "empirical_rate": 0.78125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.7876785726103366,
+        "empirical_rate": 0.8203125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8075733841600213,
+        "empirical_rate": 0.8046875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8242292220234602,
+        "empirical_rate": 0.84375
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8430780632605521,
+        "empirical_rate": 0.875
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.8647881157349779,
+        "empirical_rate": 0.8828125
+       },
+       {
+        "n": 128,
+        "mean_confidence": 0.9140427657978817,
+        "empirical_rate": 0.921875
+       }
+      ]
+     },
+     "top_label_accuracy": 0.6923076923076923,
+     "brier_multiclass": 0.41563128019726625,
+     "log_loss": 0.711858701468397,
+     "harm_prob_slope_intercept": {
+      "slope": 1.0752995858249323,
+      "intercept": -0.038789218453851596
+     },
+     "harm_prob_brier": 0.14273834778482708,
+     "harm_prob_log_loss": 0.44248162591232054,
+     "classwise_brier": [
+      0.14273834778482708,
+      0.16528454984691154,
+      0.10760838256552771
+     ],
+     "pred_class_share": [
+      0.42723492723492723,
+      0.21361746361746362,
+      0.3591476091476091
+     ],
+     "expected_loss_decision": {
+      "class_share": [
+       0.25675675675675674,
+       0.29677754677754675,
+       0.44646569646569645
+      ],
+      "expected_harm_no_review": 0.7004504504504504,
+      "accuracy": 0.6268191268191268
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "stage": "review3-REV36-latency",
+ "device": "cuda",
+ "device_name": "NVIDIA GeForce RTX 4060 Ti",
+ "batch": 32,
+ "n_items": 256,
+ "max_len": 128,
+ "warmup_batches": 2,
+ "timed_batches": 6,
+ "models": {
+  "xlm-roberta-base": {
+   "ms_per_item": 2.05485409242101,
+   "items_timed": 256,
+   "ckpt": "results/cc/ckpt_seed42"
+  },
+  "roberta-base": {
+   "ms_per_item": 2.054678843705915,
+   "items_timed": 256,
+   "ckpt": "results/cc/ckpt_stageb_roberta-base"
+  },
+  "microsoft/deberta-v3-base": {
+   "ms_per_item": 3.5421211323409807,
+   "items_timed": 256,
+   "ckpt": "results/cc/ckpt_stageb_deberta-v3-base"
+  }
+ },
+ "mean_single_pass_ms_per_item": 2.5505513561559687,
+ "blocks_ms_per_item": {
+  "pred_only": 2.5505513561559687,
+  "U_only": 28.056064917715656,
+  "D_only": 7.651654068467906,
+  "D_pred": 7.651654068467906,
+  "U_D": 33.157167630027594
+ },
+ "passes": {
+  "pred_only": 1,
+  "U_only": 11,
+  "D_only": 3,
+  "D_pred": 3,
+  "U_D": 13
+ }
+}

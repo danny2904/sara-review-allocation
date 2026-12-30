@@ -1,0 +1,156 @@
+{
+ "stage": "review2-D3-multiseed-hx-paper",
+ "corpus": "hx",
+ "definition": "primary xlm-roberta-base @ s; ensemble members bert-base-uncased @ s, roberta-base @ s, xlm-roberta-base @ s+1; D over the four models incl. primary (features_c.py). s=42 is the published arm.",
+ "budgets": [
+  "0.05",
+  "0.1",
+  "0.2"
+ ],
+ "per_seed": {
+  "42": {
+   "budgets": {
+    "0.05": {
+     "entropy": {
+      "gain": 1.0920138888888888,
+      "ci_low": 0.6267361111111113,
+      "ci_high": 1.657421875
+     },
+     "V_reg": {
+      "gain": 1.632523148148148,
+      "ci_low": 1.09140625,
+      "ci_high": 2.221672453703704,
+      "diff_vs_ref": 0.5405092592592591,
+      "diff_ci_low": -0.11689814814814814,
+      "diff_ci_high": 1.188107638888889,
+      "mde": 0.9355348531461419,
+      "p_gt_ref": 0.94325,
+      "headroom_closed_vs_entropy": 0.14170839022910023
+     },
+     "ceiling_udf": {
+      "gain": 3.9866898148148144,
+      "ci_low": 3.2557870370370368,
+      "ci_high": 4.507566550925926,
+      "diff_vs_ref": 2.8946759259259256,
+      "diff_ci_low": 2.144053819444444,
+      "diff_ci_high": 3.4068431712962957,
+      "mde": 0.8973819326882222,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.7589136701562736
+     },
+     "oracle": {
+      "gain": 4.90625
+     }
+    },
+    "0.1": {
+     "entropy": {
+      "gain": 1.0431134259259258,
+      "ci_low": 0.7358072916666666,
+      "ci_high": 1.3805483217592593
+     },
+     "V_reg": {
+      "gain": 1.2809606481481481,
+      "ci_low": 0.9646990740740741,
+      "ci_high": 1.6499204282407405,
+      "diff_vs_ref": 0.23784722222222232,
+      "diff_ci_low": -0.07526765046296309,
+      "diff_ci_high": 0.6038917824074074,
+      "mde": 0.4910929237657861,
+      "p_gt_ref": 0.92425,
+      "headroom_closed_vs_entropy": 0.10632518432285606
+     },
+     "ceiling_udf": {
+      "gain": 2.8078703703703702,
+      "ci_low": 2.3807798032407406,
+      "ci_high": 3.235546875,
+      "diff_vs_ref": 1.7647569444444444,
+      "diff_ci_low": 1.4244719328703705,
+      "diff_ci_high": 2.1282118055555554,
+      "mde": 0.502657695986382,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.7889018238261544
+     },
+     "oracle": {
+      "gain": 3.280092592592593
+     }
+    },
+    "0.2": {
+     "entropy": {
+      "gain": 0.8108225108225108,
+      "ci_low": 0.6272582972582972,
+      "ci_high": 0.9979834054834054
+     },
+     "V_reg": {
+      "gain": 1.0163059163059163,
+      "ci_low": 0.813989898989899,
+      "ci_high": 1.2495057720057718,
+      "diff_vs_ref": 0.2054834054834055,
+      "diff_ci_low": 0.018026695526695568,
+      "diff_ci_high": 0.41875901875901866,
+      "mde": 0.28810185154249923,
+      "p_gt_ref": 0.9865,
+      "headroom_closed_vs_entropy": 0.15883993307306188
+     },
+     "ceiling_udf": {
+      "gain": 1.7339105339105338,
+      "ci_low": 1.4926370851370852,
+      "ci_high": 1.9912085137085138,
+      "diff_vs_ref": 0.9230880230880231,
+      "diff_ci_low": 0.7349170274170275,
+      "diff_ci_high": 1.1340584415584416,
+      "mde": 0.28132166621976257,
+      "p_gt_ref": 1.0,
+      "headroom_closed_vs_entropy": 0.7135527049637478
+     },
+     "oracle": {
+      "gain": 2.104473304473305
+     }
+    }
+   },
+   "member_metrics": {
+    "primary": {
+     "accuracy": 0.6865904365904366,
+     "f1_macro": 0.6695390131824941,
+     "f1_normal": 0.7381864623243933,
+     "f1_offensive": 0.506,
+     "f1_hatespeech": 0.7644305772230889
+    },
+    "bert": {
+     "accuracy": 0.7011434511434511,
+     "f1_macro": 0.6888589172382958,
+     "f1_normal": 0.7549584133077415,
+     "f1_offensive": 0.5348399246704331,
+     "f1_hatespeech": 0.776778413736713
+    },
+    "roberta": {
+     "accuracy": 0.7058212058212058,
+     "f1_macro": 0.6935215750884023,
+     "f1_normal": 0.7506527415143605,
+     "f1_offensive": 0.5447619047619048,
+     "f1_hatespeech": 0.7851500789889416
+    },
+    "xlmr_extra": {
+     "accuracy": 0.696985446985447,
+     "f1_macro": 0.6825116335823669,
+     "f1_normal": 0.744970798182998,
+     "f1_offensive": 0.5333333333333333,
+     "f1_hatespeech": 0.7692307692307692
+    }
+   },
+   "mean_dL": 0.2867579117579117,
+   "share_neg": 0.27702702702702703
+  }
+ },
+ "seeds": [
+  42
+ ],
+ "summary": {
+  "delta_at_10pct": [
+   0.23784722222222232
+  ],
+  "mean": 0.23784722222222232,
+  "sd": NaN,
+  "min": 0.23784722222222232,
+  "max": 0.23784722222222232
+ }
+}

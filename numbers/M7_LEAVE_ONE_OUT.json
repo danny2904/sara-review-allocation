@@ -1,0 +1,31 @@
+{
+ "stage": "reviewer-2026-12-30-D3-leave-one-annotator-out",
+ "corpora": {
+  "hx": {
+   "n": 1924,
+   "mean_predicted": 0.4232501732501732,
+   "mean_realised": 0.013773388773388767,
+   "corr": {
+    "pearson": 0.9234898547715856,
+    "spearman": 0.7176974445993826
+   },
+   "top10_realised_V_reg": 1.1128472222222223,
+   "top10_realised_entropy": 0.6545138888888888,
+   "all_realised": 0.013773388773388767,
+   "V_reg_vs_real": 1.1128472222222223,
+   "pred_vs_real_top10": 1.1128472222222223
+  },
+  "afrihate": {
+   "n": 1205,
+   "mean_predicted": 0.3667127708621485,
+   "mean_realised": 0.05515214384508996,
+   "corr": {
+    "pearson": 0.9752660575129108,
+    "spearman": 0.9186137494152297
+   },
+   "top10_realised_V_reg": 1.4145833333333333,
+   "top10_realised_entropy": 0.4354166666666668,
+   "all_realised": 0.05515214384508996
+  }
+ }
+}

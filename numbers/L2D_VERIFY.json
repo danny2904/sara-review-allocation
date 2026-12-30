@@ -1,0 +1,26 @@
+{
+ "cc": {
+  "gain_10": 0.6986386209905809,
+  "d3_reference_gain_10": 0.6986386209905809,
+  "abs_diff": 0.0,
+  "reproduced": true
+ },
+ "hx": {
+  "gain_10": 1.4296875,
+  "d3_reference_gain_10": 1.4296875,
+  "abs_diff": 0.0,
+  "reproduced": true
+ },
+ "detox": {
+  "gain_10": 0.744320740552586,
+  "d3_reference_gain_10": 0.744320740552586,
+  "abs_diff": 0.0,
+  "reproduced": true
+ },
+ "mhs": {
+  "gain_10": 1.1001563372417642,
+  "d3_reference_gain_10": 1.1001563372417642,
+  "abs_diff": 0.0,
+  "reproduced": true
+ }
+}

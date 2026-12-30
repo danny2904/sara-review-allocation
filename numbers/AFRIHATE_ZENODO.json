@@ -1,0 +1,29 @@
+{
+ "id": 25753047,
+ "doi": "10.5281/zenodo.25753047",
+ "url": "https://zenodo.org/records/25753047",
+ "title": "Pre-registrations, harmonized five-seed protocol, five-seed tables and dated change ledger (double-anonymised review copy)",
+ "files": [
+  "AFRIHATE_EXTERNAL.json",
+  "AFRIHATE_ROBUSTNESS.json",
+  "AFRIHATE_SHA256SUMS",
+  "C5_PREREG.md",
+  "LEDGER.md",
+  "P4_PILOT_PREREG.md",
+  "PROTOCOL_FROZEN_v2.md",
+  "README.md",
+  "README_AFRIHATE.md",
+  "SHA256SUMS",
+  "STAGEB_PREREG.md",
+  "STEP0B_PREREG.md",
+  "STEP0C_PREREG.md",
+  "STEP2_PREREG.md",
+  "STEP3_PREREG.md",
+  "harmonized_report.md",
+  "harmonized_seed_results.csv",
+  "harmonized_summary.json",
+  "sara_afrihate_artifacts.tgz"
+ ],
+ "status": "published 2026-12-29 as a single anonymised record carrying the pre-registrations, the harmonized five-seed protocol and tables, and the AfriHate-Amharic external-validity artifacts (replaces the deleted records 25549981, 25592630 and 25599435)",
+ "concept_doi": "10.5281/zenodo.25753046"
+}

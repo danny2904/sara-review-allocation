@@ -1,0 +1,120 @@
+{
+ "stage": "revision-20261218-M4-ablation",
+ "corpora": {
+  "cc": {
+   "n_dev": 5000,
+   "n_test": 5000,
+   "budget": 0.1,
+   "k": 500,
+   "blocks": {
+    "U_only": {
+     "n_features": 6,
+     "gain_10": 0.6897955746189737,
+     "auc": 0.7276124187746171,
+     "share_negative_top10": 0.036,
+     "share_zero_top10": 0.342
+    },
+    "D_only": {
+     "n_features": 6,
+     "gain_10": 0.4547628160154159,
+     "auc": 0.5599379376847774,
+     "share_negative_top10": 0.19,
+     "share_zero_top10": 0.248
+    },
+    "D_plus_pred": {
+     "n_features": 7,
+     "gain_10": 0.8024996937504022,
+     "auc": 0.7469283865420383,
+     "share_negative_top10": 0.042,
+     "share_zero_top10": 0.294
+    },
+    "U_plus_D": {
+     "n_features": 12,
+     "gain_10": 0.8312666309044378,
+     "auc": 0.7192315838202393,
+     "share_negative_top10": 0.048,
+     "share_zero_top10": 0.286
+    },
+    "ens_mean_prob_only": {
+     "n_features": 1,
+     "gain_10": 0.3974533142403659,
+     "auc": 0.582115559115322,
+     "share_negative_top10": 0.204,
+     "share_zero_top10": 0.264
+    },
+    "ens_prob_std_only": {
+     "n_features": 1,
+     "gain_10": 0.4180730948485359,
+     "auc": 0.6028054051062844,
+     "share_negative_top10": 0.222,
+     "share_zero_top10": 0.234
+    },
+    "disagreement_only": {
+     "n_features": 1,
+     "gain_10": 0.38420828419539116,
+     "auc": 0.6200950025012939,
+     "share_negative_top10": 0.198,
+     "share_zero_top10": 0.31
+    },
+    "dropout_var_only": {
+     "n_features": 1,
+     "gain_10": 0.380770757588342,
+     "auc": 0.6288777557292522,
+     "share_negative_top10": 0.186,
+     "share_zero_top10": 0.27
+    },
+    "pred_only": {
+     "n_features": 1,
+     "gain_10": 0.12942485132961926,
+     "auc": 0.5231908066167503,
+     "share_negative_top10": 0.008,
+     "share_zero_top10": 0.744
+    }
+   },
+   "entropy_reference_gain_10": 0.40070513699352533,
+   "oracle_gain_10": 1.6087075719710902,
+   "linear_coefficients": {
+    "entropy": 0.34276523971049877,
+    "margin": 0.08187094151129662,
+    "p_max": 0.08186619783482103,
+    "prob_normal": 0.2307752098887593,
+    "prob_toxic": -0.23077549751531587,
+    "mc_var_total": -0.049162576153994844,
+    "ens_js_mean": 0.8490700780505656,
+    "ens_js_max": -0.457137243358863,
+    "ens_vote_entropy": 0.08655213112923131,
+    "ens_agree_primary": -0.009583970507839509,
+    "ens_prob_toxic_std": -0.34318474076632616,
+    "ens_mean_pmax": -0.19356512797794123
+   },
+   "permutation_importance_dev": {
+    "entropy": 0.2050085896469564,
+    "margin": 0.01558424500199218,
+    "p_max": 0.0,
+    "prob_normal": 0.4537919969866645,
+    "prob_toxic": 0.004296344664200169,
+    "mc_var_total": 0.17347113399520628,
+    "ens_js_mean": 0.16305933013287138,
+    "ens_js_max": 0.13912408903787907,
+    "ens_vote_entropy": 0.021491159229267483,
+    "ens_agree_primary": 0.02082994142194816,
+    "ens_prob_toxic_std": 0.15362178158307188,
+    "ens_mean_pmax": 0.2636662622341275
+   },
+   "pred_is_direct_feature": {
+    "U_plus_D": false,
+    "D_plus_pred": true,
+    "note": "pred enters D_plus_pred as a feature; no post-ranking filter applied"
+   },
+   "inference_cost": {
+    "deterministic_primary_passes": 1,
+    "mc_dropout_passes": 10,
+    "further_member_passes": 2,
+    "total_forward_passes_per_item": 13,
+    "ratio_vs_single_pass": 13.0,
+    "estimator": "histogram gradient boosting on 12 features (table lookup at serving time)",
+    "note": "K = 10 dropout passes produce the mc_var_total feature; D needs two more member passes"
+   }
+  }
+ }
+}

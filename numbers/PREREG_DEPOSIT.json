@@ -1,0 +1,43 @@
+{
+ "stage": "review-triage-redeposit-20261229",
+ "doi": "10.5281/zenodo.25753047",
+ "concept_doi": "10.5281/zenodo.25753046",
+ "record_id": 25753047,
+ "url": "https://zenodo.org/records/25753047",
+ "date": "2026-12-29",
+ "creator": "Anonymised authors (double-anonymised peer review)",
+ "title": "Pre-registrations, harmonized five-seed protocol, five-seed tables and dated change ledger (double-anonymised review copy)",
+ "n_files": 19,
+ "files": {
+  "AFRIHATE_EXTERNAL.json": "e0ecf17668548fce697e3d0289f2f352c2ccff936242d4b7686a321a365afc89",
+  "AFRIHATE_ROBUSTNESS.json": "b042d0551061ff8425ef062b71e1e1ba77010363b699eda1e46f1eb93609157e",
+  "AFRIHATE_SHA256SUMS": "410d23580bea7d120df41b0db72d87bc33734c6e39cce2eab0e30281fc193678",
+  "C5_PREREG.md": "6b7ede238cfcb58804be7a2493fc605287bf1445fa35e0491e0b7d6c01d891db",
+  "LEDGER.md": "9028546b7efa29db1b5e8048c63dd1c234be2bd850806d6fd7da26f6720a9abe",
+  "P4_PILOT_PREREG.md": "b28929793b745400a1f869938c584bddfffa8c76b1755581f7b91a9a1981cc24",
+  "PROTOCOL_FROZEN_v2.md": "f0b40eea0cc91cfc9bd6ef870940f4549dc6ed6d4a46031666e3f03d64368552",
+  "README.md": "d0898eda2339b31a8619a907ca2330e2f1974bf942cf1c2ee2bc2d8f0701b60b",
+  "README_AFRIHATE.md": "6f16c20629ed0f950625590acc716b36b01dcf93e42cef98f6f0ce9cc660a08c",
+  "SHA256SUMS": "f90103aaea6f8c6e33db5ac506d9a65757e046d3fc57277a129706949c1193d7",
+  "STAGEB_PREREG.md": "c1a7e91dc82092e45f91354f509277ef71d21bc721a8ab6a1f130675c60d604f",
+  "STEP0B_PREREG.md": "0fffddb51f9461b1229c41cd766b4aae9b567f37a3df90469462120e9a06599d",
+  "STEP0C_PREREG.md": "7b33691a6fecd95afbabe1dbf4778f7c00692cd518599dbba656933c9db28bf0",
+  "STEP2_PREREG.md": "7fb4772a925b60c4d23e9807c1af3223c5271d96f8297c0f9d7605109227c3df",
+  "STEP3_PREREG.md": "aa351f8512fc0e4ce7fb25824e3510629788f796a71425533251602fadfbf180",
+  "harmonized_report.md": "ede8a5eeeaf9c5a553669cdb638b255398bdc99c314d5049a2aa2d2dc36ade03",
+  "harmonized_seed_results.csv": "7862c256abf52f35299447e1b81d9aa90f6237bedb0c24c2524974aa8f796e0c",
+  "harmonized_summary.json": "b161a8fc6bcc414d2bdc40aaaa5d6e4b1b738c9b74c2bfe28de4bd2bbc5ad17a",
+  "sara_afrihate_artifacts.tgz": "06f7904e3cbb77b4ef8f17b5d2064ea9d27d3d36f5ca3422bd185bf119d2a693"
+ },
+ "note": "re-published on 2026-12-29 via the Zenodo deposit API after record 25599435 became a tombstone (HTTP 410, removed 2026-12-28T23:50Z); the package adds the harmonized five-seed protocol (frozen 2026-12-28) and its per-seed result files for the five corpora to the earlier preregistration set; creator metadata stays anonymised; author names added on acceptance",
+ "supersedes": {
+  "record_id": 25599435,
+  "doi": "10.5281/zenodo.25599435",
+  "concept_doi": "10.5281/zenodo.25549980",
+  "status": "deleted (tombstone, HTTP 410)"
+ },
+ "previous_versions": [
+  25549981,
+  25599435
+ ]
+}

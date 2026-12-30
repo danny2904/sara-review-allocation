@@ -1,0 +1,1194 @@
+{
+ "pilot": "SECOND_DETOX — exploratory only, NOT a second confirmation",
+ "generated": "2026-12-17",
+ "corpus": "Wikipedia Talk Labels: Toxicity (Wikipedia Detox; Wulczyn, Thain & Dixon 2017; figshare 4563973)",
+ "licence": "CC0 (Research:Detox/Data_Release)",
+ "files": {
+  "toxicity_annotations.tsv": {
+   "bytes": 36177321,
+   "sha256": "ebef1ada7564f465cdb53bfbbe4789c2c185a662404860972ba3a9db097e3397"
+  },
+  "toxicity_annotated_comments.tsv": {
+   "bytes": 78187921,
+   "sha256": "a4327cef5932459852599f281a4f3908f50d98117608f0c1473aa989e2bcf362"
+  }
+ },
+ "census": {
+  "n_items": 159686,
+  "n_annotations": 1598289,
+  "annotators_per_item": {
+   "8": 626,
+   "9": 2541,
+   "10": 153852,
+   "11": 2062,
+   "12": 308,
+   "13": 59,
+   "14": 1,
+   "18": 1,
+   "19": 9,
+   "20": 223,
+   "21": 4
+  },
+  "annotators_per_item_mean": 10.008948812043636,
+  "f_histogram": [
+   {
+    "f": "0/1",
+    "f_decimal": 0.0,
+    "n": 90563
+   },
+   {
+    "f": "1/21",
+    "f_decimal": 0.047619,
+    "n": 1
+   },
+   {
+    "f": "1/20",
+    "f_decimal": 0.05,
+    "n": 37
+   },
+   {
+    "f": "1/13",
+    "f_decimal": 0.076923,
+    "n": 15
+   },
+   {
+    "f": "1/12",
+    "f_decimal": 0.083333,
+    "n": 68
+   },
+   {
+    "f": "1/11",
+    "f_decimal": 0.090909,
+    "n": 379
+   },
+   {
+    "f": "1/10",
+    "f_decimal": 0.1,
+    "n": 26651
+   },
+   {
+    "f": "2/19",
+    "f_decimal": 0.105263,
+    "n": 1
+   },
+   {
+    "f": "1/9",
+    "f_decimal": 0.111111,
+    "n": 333
+   },
+   {
+    "f": "1/8",
+    "f_decimal": 0.125,
+    "n": 79
+   },
+   {
+    "f": "3/20",
+    "f_decimal": 0.15,
+    "n": 15
+   },
+   {
+    "f": "2/13",
+    "f_decimal": 0.153846,
+    "n": 2
+   },
+   {
+    "f": "3/19",
+    "f_decimal": 0.157895,
+    "n": 3
+   },
+   {
+    "f": "1/6",
+    "f_decimal": 0.166667,
+    "n": 25
+   },
+   {
+    "f": "2/11",
+    "f_decimal": 0.181818,
+    "n": 172
+   },
+   {
+    "f": "1/5",
+    "f_decimal": 0.2,
+    "n": 11585
+   },
+   {
+    "f": "2/9",
+    "f_decimal": 0.222222,
+    "n": 158
+   },
+   {
+    "f": "3/13",
+    "f_decimal": 0.230769,
+    "n": 2
+   },
+   {
+    "f": "1/4",
+    "f_decimal": 0.25,
+    "n": 37
+   },
+   {
+    "f": "3/11",
+    "f_decimal": 0.272727,
+    "n": 100
+   },
+   {
+    "f": "2/7",
+    "f_decimal": 0.285714,
+    "n": 3
+   },
+   {
+    "f": "3/10",
+    "f_decimal": 0.3,
+    "n": 6428
+   },
+   {
+    "f": "4/13",
+    "f_decimal": 0.307692,
+    "n": 1
+   },
+   {
+    "f": "1/3",
+    "f_decimal": 0.333333,
+    "n": 94
+   },
+   {
+    "f": "7/20",
+    "f_decimal": 0.35,
+    "n": 7
+   },
+   {
+    "f": "4/11",
+    "f_decimal": 0.363636,
+    "n": 80
+   },
+   {
+    "f": "3/8",
+    "f_decimal": 0.375,
+    "n": 24
+   },
+   {
+    "f": "5/13",
+    "f_decimal": 0.384615,
+    "n": 2
+   },
+   {
+    "f": "2/5",
+    "f_decimal": 0.4,
+    "n": 4301
+   },
+   {
+    "f": "5/12",
+    "f_decimal": 0.416667,
+    "n": 9
+   },
+   {
+    "f": "4/9",
+    "f_decimal": 0.444444,
+    "n": 60
+   },
+   {
+    "f": "9/20",
+    "f_decimal": 0.45,
+    "n": 3
+   },
+   {
+    "f": "5/11",
+    "f_decimal": 0.454545,
+    "n": 50
+   },
+   {
+    "f": "6/13",
+    "f_decimal": 0.461538,
+    "n": 1
+   },
+   {
+    "f": "1/2",
+    "f_decimal": 0.5,
+    "n": 3035
+   },
+   {
+    "f": "11/21",
+    "f_decimal": 0.52381,
+    "n": 1
+   },
+   {
+    "f": "7/13",
+    "f_decimal": 0.538462,
+    "n": 2
+   },
+   {
+    "f": "6/11",
+    "f_decimal": 0.545455,
+    "n": 40
+   },
+   {
+    "f": "11/20",
+    "f_decimal": 0.55,
+    "n": 2
+   },
+   {
+    "f": "5/9",
+    "f_decimal": 0.555556,
+    "n": 53
+   },
+   {
+    "f": "7/12",
+    "f_decimal": 0.583333,
+    "n": 6
+   },
+   {
+    "f": "3/5",
+    "f_decimal": 0.6,
+    "n": 2615
+   },
+   {
+    "f": "8/13",
+    "f_decimal": 0.615385,
+    "n": 1
+   },
+   {
+    "f": "5/8",
+    "f_decimal": 0.625,
+    "n": 10
+   },
+   {
+    "f": "7/11",
+    "f_decimal": 0.636364,
+    "n": 38
+   },
+   {
+    "f": "13/20",
+    "f_decimal": 0.65,
+    "n": 4
+   },
+   {
+    "f": "2/3",
+    "f_decimal": 0.666667,
+    "n": 62
+   },
+   {
+    "f": "9/13",
+    "f_decimal": 0.692308,
+    "n": 1
+   },
+   {
+    "f": "7/10",
+    "f_decimal": 0.7,
+    "n": 2431
+   },
+   {
+    "f": "8/11",
+    "f_decimal": 0.727273,
+    "n": 30
+   },
+   {
+    "f": "3/4",
+    "f_decimal": 0.75,
+    "n": 16
+   },
+   {
+    "f": "10/13",
+    "f_decimal": 0.769231,
+    "n": 1
+   },
+   {
+    "f": "7/9",
+    "f_decimal": 0.777778,
+    "n": 42
+   },
+   {
+    "f": "4/5",
+    "f_decimal": 0.8,
+    "n": 2371
+   },
+   {
+    "f": "9/11",
+    "f_decimal": 0.818182,
+    "n": 28
+   },
+   {
+    "f": "5/6",
+    "f_decimal": 0.833333,
+    "n": 4
+   },
+   {
+    "f": "11/13",
+    "f_decimal": 0.846154,
+    "n": 2
+   },
+   {
+    "f": "17/20",
+    "f_decimal": 0.85,
+    "n": 2
+   },
+   {
+    "f": "7/8",
+    "f_decimal": 0.875,
+    "n": 19
+   },
+   {
+    "f": "8/9",
+    "f_decimal": 0.888889,
+    "n": 53
+   },
+   {
+    "f": "9/10",
+    "f_decimal": 0.9,
+    "n": 2993
+   },
+   {
+    "f": "10/11",
+    "f_decimal": 0.909091,
+    "n": 49
+   },
+   {
+    "f": "11/12",
+    "f_decimal": 0.916667,
+    "n": 9
+   },
+   {
+    "f": "12/13",
+    "f_decimal": 0.923077,
+    "n": 2
+   },
+   {
+    "f": "19/20",
+    "f_decimal": 0.95,
+    "n": 4
+   },
+   {
+    "f": "1/1",
+    "f_decimal": 1.0,
+    "n": 4471
+   }
+  ],
+  "f_zero": 90563,
+  "f_one": 4471,
+  "f_contested_0_lt_f_lt_1": 64652,
+  "f_contested_share": 0.40486955650464035,
+  "f_ties_exactly_half": 3035,
+  "f_off_grid_denominator_not_1_or_10": 2285,
+  "f_exactly_at_fstar_1_6": 25,
+  "base_rate_majority": 0.11520734441341132,
+  "base_rate_majority_strict_gt_half": 0.09620129504151897,
+  "annotation_level_toxic_rate": 0.1451896371682468,
+  "mean_f": 0.14504894359790516,
+  "splits": {
+   "train": {
+    "n": 95692,
+    "share": 0.5992510301466628,
+    "base_rate_majority": 0.11598670735275676,
+    "mean_f": 0.1454810643711795,
+    "contested_share": 0.40477782886761693,
+    "mean_annotators": 10.011024955064164
+   },
+   "dev": {
+    "n": 32128,
+    "share": 0.20119484488308306,
+    "base_rate_majority": 0.11457295816733068,
+    "mean_f": 0.1444677293112909,
+    "contested_share": 0.4051606075697211,
+    "mean_annotators": 10.007158864541832
+   },
+   "test": {
+    "n": 31866,
+    "share": 0.19955412497025413,
+    "base_rate_majority": 0.11350655871461746,
+    "mean_f": 0.14433729957493943,
+    "contested_share": 0.4048515659323417,
+    "mean_annotators": 10.004518922990021
+   }
+  },
+  "text_length_words": {
+   "mean": 66.91229036985084,
+   "median": 36.0,
+   "p90": 151.0,
+   "p95": 228.0,
+   "p99": 564.0,
+   "max": 1411.0,
+   "share_gt_64_words": 0.29539220720664305,
+   "share_gt_128_words": 0.12559648309807997,
+   "share_empty": 6.262289743621858e-06,
+   "n_with_newline_token": 145601,
+   "chars_mean": 446.94664529138436,
+   "chars_median": 245
+  }
+ },
+ "leakage": {
+  "rev_id_duplicate_rows": 0,
+  "rev_id_in_more_than_one_split": 0,
+  "items_without_annotations": 0,
+  "annotations_without_comment": 0,
+  "exact_text_raw": {
+   "n_groups": 150,
+   "n_items_in_groups": 373,
+   "n_cross_split_groups": 91,
+   "n_items_cross_split": 246,
+   "examples_cross_split": [
+    {
+     "text": "newline_token* keep.",
+     "members": [
+      {
+       "rev_id": "8310821.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "8355464.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "8444859.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "8470953.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "8482919.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token== january 15 seattle meetup ==newline_tokennewline_tokenjust wanted to let you know we are planning another seattle meetup on january 15, 2005. we're trying to get a sense o",
+     "members": [
+      {
+       "rev_id": "8757006.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "13630169.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token",
+     "members": [
+      {
+       "rev_id": "15710939.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "16438273.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "17408163.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "thanks for experimenting with wikipedia. your test worked, and has now been reverted or removed. please use wikipedia:sandbox for any other tests you want to do, since testing in articles will be reve",
+     "members": [
+      {
+       "rev_id": "17492685.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "17625342.0",
+       "split": "test"
+      }
+     ]
+    },
+    {
+     "text": "`newline_tokennewline_token newline_tokennewline_tokenp.s. feel free to leave a message on if you need help with anything or simply wish to say hello. )`",
+     "members": [
+      {
+       "rev_id": "19095168.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "19856312.0",
+       "split": "dev"
+      }
+     ]
+    },
+    {
+     "text": "hello and welcome to wikipedia! hope you like it here, and stick around.newline_tokennewline_tokenhere are some tips to help you get started:newline_tokennewline_token*to sign your posts (on talk page",
+     "members": [
+      {
+       "rev_id": "21587725.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "22426625.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "22496554.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "25257084.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "please stop adding nonsense to wikipedia. it is considered vandalism. if you would like to experiment, use the sandbox. thank you.",
+     "members": [
+      {
+       "rev_id": "21925850.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "23809536.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "thanks for experimenting with wikipedia. your test worked, and has been reverted or removed. please use the sandbox for any other tests you want to do. take a look at the welcome page if you would lik",
+     "members": [
+      {
+       "rev_id": "30551446.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "30877242.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "31854301.0",
+       "split": "dev"
+      }
+     ]
+    },
+    {
+     "text": "`newline_tokennewline_token `",
+     "members": [
+      {
+       "rev_id": "38790640.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "237873162.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "251360774.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "379860144.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "426969962.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokenwelcome!newline_tokennewline_tokenhello, , and welcome to wikipedia! thank you for your contributions. i hope you like the place and decide to stay. here are a few good links for newcomer",
+     "members": [
+      {
+       "rev_id": "38806113.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "39092545.0",
+       "split": "dev"
+      }
+     ]
+    }
+   ]
+  },
+  "exact_text_normalised": {
+   "n_groups": 325,
+   "n_items_in_groups": 929,
+   "n_cross_split_groups": 202,
+   "n_items_cross_split": 656,
+   "examples_cross_split": [
+    {
+     "text": "newline_tokenthis is the discussion page for an anonymous user who has not created an account yet or who does not use it. we therefore have to use the numerical ip address to identify him/her. such an",
+     "members": [
+      {
+       "rev_id": "3926150.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "3926678.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_token* keep.",
+     "members": [
+      {
+       "rev_id": "8310821.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "8355464.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "8444859.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "8470953.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "8482919.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token== january 15 seattle meetup ==newline_tokennewline_tokenjust wanted to let you know we are planning another seattle meetup on january 15, 2005. we're trying to get a sense o",
+     "members": [
+      {
+       "rev_id": "8757006.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "13630169.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token== very short and very clear ==newline_tokennewline_tokenslaves - to gas chambers.",
+     "members": [
+      {
+       "rev_id": "11802430.0",
+       "split": "dev"
+      },
+      {
+       "rev_id": "11821192.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "please stop. if you continue to vandalize pages, you will be blocked from editing wikipedia.",
+     "members": [
+      {
+       "rev_id": "13490212.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "15540400.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "17930952.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "62090881.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "64472352.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token== hola fucker ==newline_tokennewline_tokenhola fucker",
+     "members": [
+      {
+       "rev_id": "15660831.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "15660849.0",
+       "split": "dev"
+      }
+     ]
+    },
+    {
+     "text": "newline_tokennewline_token",
+     "members": [
+      {
+       "rev_id": "15710939.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "16438273.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "17408163.0",
+       "split": "train"
+      }
+     ]
+    },
+    {
+     "text": "thanks for experimenting with wikipedia. your test worked, and has now been reverted or removed. please use wikipedia:sandbox for any other tests you want to do, since testing in articles will be reve",
+     "members": [
+      {
+       "rev_id": "17492685.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "17625342.0",
+       "split": "test"
+      }
+     ]
+    },
+    {
+     "text": "`newline_tokennewline_token newline_tokennewline_tokenp.s. feel free to leave a message on if you need help with anything or simply wish to say hello. )`",
+     "members": [
+      {
+       "rev_id": "19095168.0",
+       "split": "train"
+      },
+      {
+       "rev_id": "19856312.0",
+       "split": "dev"
+      }
+     ]
+    },
+    {
+     "text": "thanks for experimenting with wikipedia. your test worked, and has been removed. please use wikipedia:sandbox for any other tests you want to do, since testing in articles will be removed quickly. ple",
+     "members": [
+      {
+       "rev_id": "19526920.0",
+       "split": "test"
+      },
+      {
+       "rev_id": "19944504.0",
+       "split": "train"
+      }
+     ]
+    }
+   ]
+  },
+  "verdict": "FAIL"
+ },
+ "overlap": {
+  "cc_texts_indexed": 70000,
+  "cc_scope": "/mnt/ssd1tb/project/vera/data/cc/{train,dev,test}.jsonl (the 60k/5k/5k sample the study uses; the full 1.8M Civil Comments is not on ubuntu-2)",
+  "cc_normalised_exact_matches": 2,
+  "cc_examples": [
+   {
+    "rev_id": "119097165.0",
+    "split": "train",
+    "cc": [
+     {
+      "post_id": "cc0043591",
+      "split": "test"
+     }
+    ],
+    "text": "what are you talking about?"
+   },
+   {
+    "rev_id": "198305658.0",
+    "split": "train",
+    "cc": [
+     {
+      "post_id": "cc0048886",
+      "split": "train"
+     }
+    ],
+    "text": "nothing to see here, move along."
+   }
+  ],
+  "hx_texts_indexed": 19229,
+  "hx_scope": "/home/ubuntu/datasets/raw/hatexplain/splits/{train,dev,test}.jsonl (full HateXplain: 19,229 items)",
+  "hx_normalised_exact_matches": 0,
+  "hx_examples": [],
+  "match_rule": "lowercase, collapse whitespace, strip; exact string equality on the full text"
+ },
+ "construct": {
+  "label_field": "toxicity in toxicity_annotations.tsv, one row per (rev_id, worker_id)",
+  "toxicity_values": {
+   "0": 1366234,
+   "1": 232055
+  },
+  "toxicity_score_values_by_label": {
+   "0": {
+    "0": 786695,
+    "1": 557510,
+    "2": 22029
+   },
+   "1": {
+    "-2": 41986,
+    "-1": 190069
+   }
+  },
+  "toxicity_equals_score_below_zero": true,
+  "documented_question": "Research:Detox/Data_Release: toxicity_label = 1 iff the worker gave a toxicity_score < 0 on the -2 (very toxic) .. +2 (very healthy) scale ('perceived as likely to make people want to leave the discussion' vs 'healthy to conversation'); ~10 Crowdflower workers per comment.",
+  "n_workers": 4301,
+  "by_sample": {
+   "blocked": {
+    "n": 78944,
+    "base_rate_majority": 0.213493109039319,
+    "mean_f": 0.23904598710763772
+   },
+   "random": {
+    "n": 80742,
+    "base_rate_majority": 0.019110252408907385,
+    "mean_f": 0.05314506949480726
+   }
+  },
+  "by_namespace": {
+   "article": {
+    "n": 64700,
+    "base_rate_majority": 0.06137557959814528,
+    "mean_f": 0.0966642591028827
+   },
+   "user": {
+    "n": 94986,
+    "base_rate_majority": 0.1518750131598341,
+    "mean_f": 0.17800631717746374
+   }
+  },
+  "by_logged_in": {
+   "False": {
+    "n": 34672,
+    "base_rate_majority": 0.28068758652514997,
+    "mean_f": 0.2916811517895663
+   },
+   "True": {
+    "n": 125014,
+    "base_rate_majority": 0.0693122370294527,
+    "mean_f": 0.1043812430010018
+   }
+  },
+  "by_split": {
+   "train": {
+    "n": 95692,
+    "base_rate_majority": 0.11598670735275676
+   },
+   "dev": {
+    "n": 32128,
+    "base_rate_majority": 0.11457295816733068
+   },
+   "test": {
+    "n": 31866,
+    "base_rate_majority": 0.11350655871461746
+   }
+  }
+ },
+ "detector": {
+  "model_name": "xlm-roberta-base",
+  "seed": 42,
+  "config": {
+   "epochs": 3,
+   "batch_size": 16,
+   "lr": 2e-05,
+   "max_len": 128,
+   "mc_dropout_K": 10,
+   "mc_seed": 42
+  },
+  "class_weights": [
+   0.5656023548047711,
+   4.310838814307595
+  ],
+  "train_pos_rate": 0.11598670735275676,
+  "train_n": 95692,
+  "dev_n": 32128,
+  "test_n": 31866,
+  "train_minutes": 62.0,
+  "train_loss": 0.3132564047530268,
+  "test_truncated_share_at_max_len": 0.2601832674323731,
+  "ckpt": "/mnt/ssd1tb/project/vera/results/detox/ckpt_seed42",
+  "members_fitted": 1,
+  "note": "one XLM-R base member; the D block (ensemble disagreement) needs the RoBERTa and DeBERTa-v3 members of §4.2 and was not trained for this pilot"
+ },
+ "power": {
+  "convention": "MDE = 2.8 x sd of the paired-bootstrap difference in gain per slot (vera.metrics.bootstrap_gain: resample items with re-ranking inside every resample, 4000 resamples, seed 42); cost matrix 10:2, f* = 1/6; reviewer = pluralistic annotator draw (review_cc.review_value_cc)",
+  "estimator_blocks": {
+   "U": [
+    "entropy",
+    "margin",
+    "p_max",
+    "prob_normal",
+    "prob_toxic",
+    "mc_var_total"
+   ],
+   "CEILING_diagnostic_only": [
+    "ambiguity",
+    "flip_prob",
+    "p_model_correct"
+   ],
+   "D": "not available (single member)"
+  },
+  "estimator_selection_dev_cv": {
+   "gains_at_10pct": {
+    "reg": 0.6801922775368012,
+    "clf": 0.6815403211585624,
+    "linear": 0.6586496845899149
+   },
+   "selected": "clf",
+   "selected_signal": "V_clf_U"
+  },
+  "bootstrap": {
+   "0.05": {
+    "entropy": {
+     "gain": 0.5530317513432562,
+     "ci_low": 0.45790415145337604,
+     "ci_high": 0.6490809844963743
+    },
+    "margin_low": {
+     "gain": 0.5530317513432562,
+     "ci_low": 0.45790415145337604,
+     "ci_high": 0.6490809844963743,
+     "diff_vs_ref": 0.0,
+     "diff_ci_low": 0.0,
+     "diff_ci_high": 0.0,
+     "mde": 0.0,
+     "p_gt_ref": 0.5
+    },
+    "mc_dropout": {
+     "gain": -0.11806187961526668,
+     "ci_low": -0.22856255541058018,
+     "ci_high": -0.021537759139935622,
+     "diff_vs_ref": -0.6710936309585229,
+     "diff_ci_low": -0.7723399080976978,
+     "diff_ci_high": -0.577620702029233,
+     "mde": 0.1394818471703986,
+     "p_gt_ref": 0.0
+    },
+    "V_reg_U": {
+     "gain": 0.9379499113334645,
+     "ci_low": 0.85674587780831,
+     "ci_high": 1.0216462616905033,
+     "diff_vs_ref": 0.3849181599902083,
+     "diff_ci_low": 0.32158879926161504,
+     "diff_ci_high": 0.45385528783622714,
+     "mde": 0.0950016543789541,
+     "p_gt_ref": 1.0
+    },
+    "V_clf_U": {
+     "gain": 0.9693570965221081,
+     "ci_low": 0.8903933787310992,
+     "ci_high": 1.0513281616071306,
+     "diff_vs_ref": 0.4163253451788519,
+     "diff_ci_low": 0.35849949268215264,
+     "diff_ci_high": 0.47778216233508214,
+     "mde": 0.08641209702742944,
+     "p_gt_ref": 1.0
+    },
+    "V_linear_U": {
+     "gain": 0.895816690944523,
+     "ci_low": 0.8187027808785606,
+     "ci_high": 0.9726903169446756,
+     "diff_vs_ref": 0.34278493960126677,
+     "diff_ci_low": 0.2852231836570349,
+     "diff_ci_high": 0.3993486063098216,
+     "mde": 0.08258363432255687,
+     "p_gt_ref": 1.0
+    },
+    "V_CEIL": {
+     "gain": 0.6455632477065736,
+     "ci_low": 0.531415521526686,
+     "ci_high": 0.7617198825362953,
+     "diff_vs_ref": 0.09253149636331737,
+     "diff_ci_low": -0.005343406277867525,
+     "diff_ci_high": 0.1919617709749821,
+     "mde": 0.13869989970093308,
+     "p_gt_ref": 0.97025
+    },
+    "oracle": {
+     "gain": 1.9400829773050459,
+     "ci_low": 1.8353307628819093,
+     "ci_high": 2.046819811705198,
+     "diff_vs_ref": 1.3870512259617898,
+     "diff_ci_low": 1.3056253960719582,
+     "diff_ci_high": 1.473406507276011,
+     "mde": 0.12254314263271515,
+     "p_gt_ref": 1.0
+    }
+   },
+   "0.1": {
+    "entropy": {
+     "gain": 0.22029942859533017,
+     "ci_low": 0.16158873410276656,
+     "ci_high": 0.2794656816678876
+    },
+    "margin_low": {
+     "gain": 0.22029942859533017,
+     "ci_low": 0.16158873410276656,
+     "ci_high": 0.2794656816678876,
+     "diff_vs_ref": 0.0,
+     "diff_ci_low": 0.0,
+     "diff_ci_high": 0.0,
+     "mde": 0.0,
+     "p_gt_ref": 0.5
+    },
+    "mc_dropout": {
+     "gain": 0.14567418408012073,
+     "ci_low": 0.0899918412817459,
+     "ci_high": 0.2072292047057899,
+     "diff_vs_ref": -0.07462524451520944,
+     "diff_ci_low": -0.10225144463504314,
+     "diff_ci_high": -0.041741378314719545,
+     "mde": 0.04304960734939634,
+     "p_gt_ref": 0.0
+    },
+    "V_reg_U": {
+     "gain": 0.6772978779916767,
+     "ci_low": 0.6272447668258686,
+     "ci_high": 0.7277395097068469,
+     "diff_vs_ref": 0.4569984493963466,
+     "diff_ci_low": 0.4236054553783791,
+     "diff_ci_high": 0.4936631802689974,
+     "mde": 0.050242278133276905,
+     "p_gt_ref": 1.0
+    },
+    "V_clf_U": {
+     "gain": 0.6827270071664914,
+     "ci_low": 0.6347681177042217,
+     "ci_high": 0.7316374662238381,
+     "diff_vs_ref": 0.46242757857116124,
+     "diff_ci_low": 0.4276851749943964,
+     "diff_ci_high": 0.5015781076404507,
+     "mde": 0.05326859304022463,
+     "p_gt_ref": 1.0
+    },
+    "V_linear_U": {
+     "gain": 0.6414992534044364,
+     "ci_low": 0.5940912729884155,
+     "ci_high": 0.6902553202617401,
+     "diff_vs_ref": 0.4211998248091062,
+     "diff_ci_low": 0.3859069506470975,
+     "diff_ci_high": 0.45866088561735285,
+     "mde": 0.052206941097502124,
+     "p_gt_ref": 1.0
+    },
+    "V_CEIL": {
+     "gain": 0.32268034314294686,
+     "ci_low": 0.265624388387829,
+     "ci_high": 0.38074043705061766,
+     "diff_vs_ref": 0.10238091454761669,
+     "diff_ci_low": 0.05543102190524466,
+     "diff_ci_high": 0.1509091465613611,
+     "mde": 0.06839580907389611,
+     "p_gt_ref": 1.0
+    },
+    "oracle": {
+     "gain": 1.1325393619530968,
+     "ci_low": 1.0724355019119238,
+     "ci_high": 1.193835227634276,
+     "diff_vs_ref": 0.9122399333577667,
+     "diff_ci_low": 0.8693506230277797,
+     "diff_ci_high": 0.9589248503953494,
+     "mde": 0.06376213729364764,
+     "p_gt_ref": 1.0
+    }
+   },
+   "0.2": {
+    "entropy": {
+     "gain": 0.01366716311052058,
+     "ci_low": -0.02054664100636282,
+     "ci_high": 0.04770500283273634
+    },
+    "margin_low": {
+     "gain": 0.01366716311052058,
+     "ci_low": -0.02054664100636282,
+     "ci_high": 0.04770500283273634,
+     "diff_vs_ref": 0.0,
+     "diff_ci_low": 0.0,
+     "diff_ci_high": 0.0,
+     "mde": 0.0,
+     "p_gt_ref": 0.5
+    },
+    "mc_dropout": {
+     "gain": 0.025215441032167808,
+     "ci_low": -0.009334050887721483,
+     "ci_high": 0.06076399894715668,
+     "diff_vs_ref": 0.011548277921647228,
+     "diff_ci_low": 0.0017682705775207519,
+     "diff_ci_high": 0.023346038597604996,
+     "mde": 0.01572286821781585,
+     "p_gt_ref": 0.989
+    },
+    "V_reg_U": {
+     "gain": 0.43364146226017053,
+     "ci_low": 0.40620029882618935,
+     "ci_high": 0.46270797413363524,
+     "diff_vs_ref": 0.41997429914964995,
+     "diff_ci_low": 0.39963893085292235,
+     "diff_ci_high": 0.44358948311671986,
+     "mde": 0.031072992494826628,
+     "p_gt_ref": 1.0
+    },
+    "V_clf_U": {
+     "gain": 0.4343571316125974,
+     "ci_low": 0.40688918355799847,
+     "ci_high": 0.46294545124215386,
+     "diff_vs_ref": 0.42068996850207685,
+     "diff_ci_low": 0.39971001932583494,
+     "diff_ci_high": 0.4435296986633721,
+     "mde": 0.031086498639204572,
+     "p_gt_ref": 1.0
+    },
+    "V_linear_U": {
+     "gain": 0.41303115429629,
+     "ci_low": 0.38527433984667975,
+     "ci_high": 0.44146115670790953,
+     "diff_vs_ref": 0.39936399118576943,
+     "diff_ci_low": 0.3790300580117436,
+     "diff_ci_high": 0.42195789836605085,
+     "mde": 0.03079243703553517,
+     "p_gt_ref": 1.0
+    },
+    "V_CEIL": {
+     "gain": 0.16136548777601942,
+     "ci_low": 0.132833034017262,
+     "ci_high": 0.19040008989178067,
+     "diff_vs_ref": 0.14769832466549884,
+     "diff_ci_low": 0.1235658740019257,
+     "diff_ci_high": 0.17368830244025385,
+     "mde": 0.0361049161091591,
+     "p_gt_ref": 1.0
+    },
+    "oracle": {
+     "gain": 0.5870663511117885,
+     "ci_low": 0.5564479473882824,
+     "ci_high": 0.6186725372146662,
+     "diff_vs_ref": 0.5733991880012679,
+     "diff_ci_low": 0.5508333118767068,
+     "diff_ci_high": 0.5976606678700012,
+     "mde": 0.0334459534801785,
+     "p_gt_ref": 1.0
+    }
+   }
+  },
+  "statistics": {
+   "n": 31866,
+   "error_rate": 0.04619343500910061,
+   "auc_error_risk": 0.9158111936959812,
+   "auc_p_toxic_majority": 0.9745990455567273,
+   "auc_entropy_dL_positive": 0.7951692308726684,
+   "auc_V_selected_dL_positive": 0.8403400949635795,
+   "auc_V_CEIL_dL_positive": 0.21914024220554118,
+   "brier": 0.042189188069219674,
+   "mean_abs_p_minus_f": 0.09271431919216162,
+   "test_metrics": {
+    "accuracy": 0.9538065649908994,
+    "f1_toxic": 0.8009734991887506,
+    "precision_toxic": 0.7838052394813443,
+    "recall_toxic": 0.8189106994747027,
+    "pred_pos_rate": 0.11859034707839076,
+    "true_pos_rate": 0.11350655871461746,
+    "fpr": 0.02892137774788488
+   },
+   "dev_metrics": {
+    "accuracy": 0.9558640438247012,
+    "f1_toxic": 0.8107819589004537,
+    "precision_toxic": 0.7967479674796748,
+    "recall_toxic": 0.8253192067372996,
+    "pred_pos_rate": 0.11868152390438247,
+    "true_pos_rate": 0.11457295816733068,
+    "fpr": 0.02724364607867262
+   },
+   "dL_positive_share": 0.15241950668424026,
+   "dL_negative_share": 0.2539697483210946,
+   "dL_zero_share": 0.5936107449946652,
+   "dL_mean": -0.02239014323056285
+  },
+  "note": "single-member V-hat (U block). MDE is the paired-bootstrap dispersion of the V-hat vs entropy difference at the decisive 10% budget."
+ }
+}

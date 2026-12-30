@@ -1,0 +1,99 @@
+{
+ "stage": "revision-20261218-M4-seed-variance",
+ "corpus": "cc",
+ "budget": "0.1",
+ "per_seed": {
+  "42": {
+   "delta_at_10": 0.4305614939109124,
+   "ci_low": 0.3033715732185494,
+   "ci_high": 0.5602808355340544,
+   "mean_draw": 0.43233466699360834,
+   "median_draw": 0.43155892724740164,
+   "skew": 0.010063810128643434,
+   "p_delta_gt0": 1.0,
+   "degenerate_member": false,
+   "member_f1": {
+    "xlm-roberta-base": 0.6079545454545454,
+    "roberta-base": 0.6366197183098592,
+    "deberta-v3-base": 0.6448979591836735
+   }
+  },
+  "43": {
+   "delta_at_10": 0.2823490507503821,
+   "ci_low": 0.17030531614371683,
+   "ci_high": 0.423045893388704,
+   "mean_draw": 0.2960156506526259,
+   "median_draw": 0.2949123077657392,
+   "skew": 0.02950589715901406,
+   "p_delta_gt0": 1.0,
+   "degenerate_member": false,
+   "member_f1": {
+    "xlm-roberta-base": 0.6078147612156295,
+    "roberta-base": 0.6298984034833092,
+    "deberta-v3-base": 0.6428571428571429
+   }
+  },
+  "44": {
+   "delta_at_10": 1.2405238299086851,
+   "ci_low": 1.0556158761477281,
+   "ci_high": 1.449857761536986,
+   "mean_draw": 1.2506334315274508,
+   "median_draw": 1.2500780161001006,
+   "skew": 0.0320353335611533,
+   "p_delta_gt0": 1.0,
+   "degenerate_member": true,
+   "member_f1": {
+    "xlm-roberta-base": 0.3333333333333333,
+    "roberta-base": 0.6251851851851852,
+    "deberta-v3-base": 0.6436781609195402
+   }
+  }
+ },
+ "seed_level": {
+  "mean": 0.6511447915233265,
+  "sd": 0.5157688147251062,
+  "min": 0.2823490507503821,
+  "max": 1.2405238299086851,
+  "t_interval_2df": [
+   -0.6301993815597001,
+   1.9324889646063532
+  ],
+  "n_seeds": 3
+ },
+ "drop_degenerate_seed": {
+  "seeds": [
+   42,
+   43
+  ],
+  "deltas": [
+   0.4305614939109124,
+   0.2823490507503821
+  ],
+  "mean": 0.3564552723306472,
+  "sd": 0.10480202361503674
+ },
+ "member_f1_by_seed": {
+  "42": {
+   "xlm-roberta-base": 0.6079545454545454,
+   "roberta-base": 0.6366197183098592,
+   "deberta-v3-base": 0.6448979591836735
+  },
+  "43": {
+   "xlm-roberta-base": 0.6078147612156295,
+   "roberta-base": 0.6298984034833092,
+   "deberta-v3-base": 0.6428571428571429
+  },
+  "44": {
+   "xlm-roberta-base": 0.3333333333333333,
+   "roberta-base": 0.6251851851851852,
+   "deberta-v3-base": 0.6436781609195402
+  }
+ },
+ "two_way": {
+  "ci_low": 0.1980840237317171,
+  "ci_high": 1.3883035982614325,
+  "mean": 0.6485844183875122,
+  "p_delta_gt0": 1.0,
+  "note": "seed drawn uniformly then one item-bootstrap draw of that seed (4,000 draws)"
+ }
+}

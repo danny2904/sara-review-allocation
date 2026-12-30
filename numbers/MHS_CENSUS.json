@@ -1,0 +1,509 @@
+{
+ "corpus": "Measuring Hate Speech (Kennedy et al. 2020; HF ucberkeley-dlab/measuring-hate-speech)",
+ "licence": "CC-BY-4.0 (dataset card)",
+ "file": {
+  "bytes": 14123673,
+  "sha256": "6819525ce61bc24344df9fc3f7bf48270b31038273cc27c67fc225b51433b0e1"
+ },
+ "n_comments": 39565,
+ "n_annotations": 135556,
+ "n_annotators": 7912,
+ "platform_counts": {
+  "1": 43227,
+  "0": 37164,
+  "2": 35027,
+  "3": 20138
+ },
+ "annotators_per_comment": {
+  "mean": 3.4261594843927714,
+  "median": 2.0,
+  "histogram_le6": {
+   "1": 10077,
+   "2": 12136,
+   "3": 11362,
+   "4": 5709,
+   "5": 208,
+   "6": 3,
+   ">6": 70
+  },
+  "n_gt10": 70,
+  "annotations_in_gt10": 43227,
+  "range_gt10": [
+   243,
+   815
+  ]
+ },
+ "text": {
+  "words_median": 19.0,
+  "words_p90": 50.0,
+  "words_max": 128,
+  "n_dup_text_normalised": 49
+ },
+ "hatespeech_item": {
+  "values": {
+   "0": 80624,
+   "1": 8911,
+   "2": 46021
+  },
+  "monotone_check_mean_items_by_value": {
+   "0": {
+    "sentiment": 2.44,
+    "respect": 2.24,
+    "insult": 1.93,
+    "humiliate": 1.66,
+    "dehumanize": 1.25,
+    "violence": 0.57,
+    "genocide": 0.33,
+    "attack_defend": 2.16,
+    "hate_speech_score": -1.78
+   },
+   "1": {
+    "sentiment": 3.32,
+    "respect": 3.24,
+    "insult": 3.0,
+    "humiliate": 2.7,
+    "dehumanize": 2.24,
+    "violence": 1.26,
+    "genocide": 0.78,
+    "attack_defend": 2.83,
+    "hate_speech_score": -0.11
+   },
+   "2": {
+    "sentiment": 3.79,
+    "respect": 3.78,
+    "insult": 3.59,
+    "humiliate": 3.28,
+    "dehumanize": 2.81,
+    "violence": 1.86,
+    "genocide": 1.26,
+    "attack_defend": 3.41,
+    "hate_speech_score": 1.47
+   }
+  },
+  "coding_note": "3-valued ordinal benchmark item (Sachdeva et al. 2022); empirically 0 < 1 < 2 on every other item and on hate_speech_score, so 2 is the affirmative answer, 0 the negative and 1 the middle one; no official codebook wording found for the middle value in the card."
+ },
+ "binarisations": {
+  "A_yes2_mid_dropped": {
+   "all": {
+    "n_items": 38564,
+    "mean_annotators": 3.284021367078104,
+    "contested_share": 0.20010890986412197,
+    "base_rate_majority": 0.3206876879991702,
+    "ties_half_share": 0.08611658541645058,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 23652
+     },
+     {
+      "f": 1.0,
+      "n": 7195
+     },
+     {
+      "f": 0.5,
+      "n": 3321
+     },
+     {
+      "f": 0.3333,
+      "n": 1837
+     },
+     {
+      "f": 0.6667,
+      "n": 1379
+     },
+     {
+      "f": 0.25,
+      "n": 653
+     },
+     {
+      "f": 0.75,
+      "n": 412
+     },
+     {
+      "f": 0.2,
+      "n": 17
+     },
+     {
+      "f": 0.8,
+      "n": 12
+     },
+     {
+      "f": 0.4,
+      "n": 12
+     }
+    ],
+    "projected_test_n_70_15_15": 5785,
+    "mde_scaled_from_cc_5000": 0.163
+   },
+   "ge2": {
+    "n_items": 27326,
+    "mean_annotators": 4.2233404084022546,
+    "contested_share": 0.28240503549732854,
+    "base_rate_majority": 0.3355412427724511,
+    "ties_half_share": 0.12153260630900974,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 15612
+     },
+     {
+      "f": 1.0,
+      "n": 3997
+     },
+     {
+      "f": 0.5,
+      "n": 3321
+     },
+     {
+      "f": 0.3333,
+      "n": 1837
+     },
+     {
+      "f": 0.6667,
+      "n": 1379
+     },
+     {
+      "f": 0.25,
+      "n": 653
+     },
+     {
+      "f": 0.75,
+      "n": 412
+     },
+     {
+      "f": 0.2,
+      "n": 17
+     },
+     {
+      "f": 0.8,
+      "n": 12
+     },
+     {
+      "f": 0.4,
+      "n": 12
+     }
+    ],
+    "projected_test_n_70_15_15": 4099,
+    "mde_scaled_from_cc_5000": 0.193
+   },
+   "ge3": {
+    "n_items": 14928,
+    "mean_annotators": 6.069868703108253,
+    "contested_share": 0.32234726688102894,
+    "base_rate_majority": 0.2814844587352626,
+    "ties_half_share": 0.027867095391211148,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 8181
+     },
+     {
+      "f": 1.0,
+      "n": 1935
+     },
+     {
+      "f": 0.3333,
+      "n": 1837
+     },
+     {
+      "f": 0.6667,
+      "n": 1379
+     },
+     {
+      "f": 0.25,
+      "n": 653
+     },
+     {
+      "f": 0.5,
+      "n": 416
+     },
+     {
+      "f": 0.75,
+      "n": 412
+     },
+     {
+      "f": 0.2,
+      "n": 17
+     },
+     {
+      "f": 0.8,
+      "n": 12
+     },
+     {
+      "f": 0.4,
+      "n": 12
+     }
+    ],
+    "projected_test_n_70_15_15": 2239,
+    "mde_scaled_from_cc_5000": 0.262
+   },
+   "ge4": {
+    "n_items": 4646,
+    "mean_annotators": 12.863753766681016,
+    "contested_share": 0.3435213086526044,
+    "base_rate_majority": 0.31661644425312097,
+    "ties_half_share": 0.08953938872148084,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 2467
+     },
+     {
+      "f": 0.25,
+      "n": 653
+     },
+     {
+      "f": 1.0,
+      "n": 583
+     },
+     {
+      "f": 0.5,
+      "n": 416
+     },
+     {
+      "f": 0.75,
+      "n": 412
+     },
+     {
+      "f": 0.2,
+      "n": 17
+     },
+     {
+      "f": 0.8,
+      "n": 12
+     },
+     {
+      "f": 0.4,
+      "n": 12
+     },
+     {
+      "f": 0.6,
+      "n": 8
+     },
+     {
+      "f": 0.0262,
+      "n": 2
+     }
+    ],
+    "projected_test_n_70_15_15": 697,
+    "mde_scaled_from_cc_5000": 0.469
+   }
+  },
+  "B_yes2_mid_negative": {
+   "all": {
+    "n_items": 39565,
+    "mean_annotators": 3.4261594843927714,
+    "contested_share": 0.2272463035511184,
+    "base_rate_majority": 0.29308732465563,
+    "ties_half_share": 0.08863894856565147,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 24653
+     },
+     {
+      "f": 1.0,
+      "n": 5921
+     },
+     {
+      "f": 0.5,
+      "n": 3507
+     },
+     {
+      "f": 0.3333,
+      "n": 2248
+     },
+     {
+      "f": 0.6667,
+      "n": 1541
+     },
+     {
+      "f": 0.25,
+      "n": 981
+     },
+     {
+      "f": 0.75,
+      "n": 551
+     },
+     {
+      "f": 0.2,
+      "n": 32
+     },
+     {
+      "f": 0.4,
+      "n": 27
+     },
+     {
+      "f": 0.6,
+      "n": 21
+     }
+    ],
+    "projected_test_n_70_15_15": 5935,
+    "mde_scaled_from_cc_5000": 0.161
+   },
+   "ge2": {
+    "n_items": 29488,
+    "mean_annotators": 4.25525637547477,
+    "contested_share": 0.3049036896364623,
+    "base_rate_majority": 0.30809142702116116,
+    "ties_half_share": 0.11892973412913728,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 17087
+     },
+     {
+      "f": 0.5,
+      "n": 3507
+     },
+     {
+      "f": 1.0,
+      "n": 3410
+     },
+     {
+      "f": 0.3333,
+      "n": 2248
+     },
+     {
+      "f": 0.6667,
+      "n": 1541
+     },
+     {
+      "f": 0.25,
+      "n": 981
+     },
+     {
+      "f": 0.75,
+      "n": 551
+     },
+     {
+      "f": 0.2,
+      "n": 32
+     },
+     {
+      "f": 0.4,
+      "n": 27
+     },
+     {
+      "f": 0.6,
+      "n": 21
+     }
+    ],
+    "projected_test_n_70_15_15": 4423,
+    "mde_scaled_from_cc_5000": 0.186
+   },
+   "ge3": {
+    "n_items": 17352,
+    "mean_annotators": 5.832584140156754,
+    "contested_share": 0.35459889349930845,
+    "base_rate_majority": 0.2659635776855694,
+    "ties_half_share": 0.03855463347164592,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 9421
+     },
+     {
+      "f": 0.3333,
+      "n": 2248
+     },
+     {
+      "f": 1.0,
+      "n": 1778
+     },
+     {
+      "f": 0.6667,
+      "n": 1541
+     },
+     {
+      "f": 0.25,
+      "n": 981
+     },
+     {
+      "f": 0.5,
+      "n": 669
+     },
+     {
+      "f": 0.75,
+      "n": 551
+     },
+     {
+      "f": 0.2,
+      "n": 32
+     },
+     {
+      "f": 0.4,
+      "n": 27
+     },
+     {
+      "f": 0.6,
+      "n": 21
+     }
+    ],
+    "projected_test_n_70_15_15": 2603,
+    "mde_scaled_from_cc_5000": 0.243
+   },
+   "ge4": {
+    "n_items": 5990,
+    "mean_annotators": 11.20550918196995,
+    "contested_share": 0.3946577629382304,
+    "base_rate_majority": 0.31285475792988315,
+    "ties_half_share": 0.11168614357262104,
+    "f_top_values": [
+     {
+      "f": 0.0,
+      "n": 3048
+     },
+     {
+      "f": 0.25,
+      "n": 981
+     },
+     {
+      "f": 0.5,
+      "n": 669
+     },
+     {
+      "f": 1.0,
+      "n": 578
+     },
+     {
+      "f": 0.75,
+      "n": 551
+     },
+     {
+      "f": 0.2,
+      "n": 32
+     },
+     {
+      "f": 0.4,
+      "n": 27
+     },
+     {
+      "f": 0.6,
+      "n": 21
+     },
+     {
+      "f": 0.8,
+      "n": 18
+     },
+     {
+      "f": 0.0029,
+      "n": 2
+     }
+    ],
+    "projected_test_n_70_15_15": 898,
+    "mde_scaled_from_cc_5000": 0.413
+   }
+  }
+ },
+ "comment_level_score": {
+  "cut_points": {
+   ">=0.0": 0.362,
+   ">=0.5": 0.264,
+   ">=1.0": 0.174,
+   ">=1.5": 0.103,
+   ">=2.0": 0.053
+  },
+  "note": "the published reading: >0.5 approximately hate speech, < -1 counter/supportive; a continuous score is not a vote fraction and does not give f"
+ }
+}

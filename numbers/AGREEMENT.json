@@ -1,0 +1,23 @@
+{
+ "stage": "review2-REV24-agreement",
+ "note": "contested share = share of items with 0 < f < 1; cc, detox and ghc counted from the processed splits (ghc: ~/datasets/processed/ghc_c5, 2026-12-30; the earlier 0.3202 came from the C5 targets share_zero and was not this quantity); mhs from the release census; hx not available here",
+ "corpora": {
+  "cc": {
+   "n": 70000,
+   "contested_share": 0.2952
+  },
+  "detox": {
+   "n": 159686,
+   "contested_share": 0.40486955650464035,
+   "pairwise_agreement_test": 0.881
+  },
+  "mhs": {
+   "n": 39565,
+   "contested_share": 0.2272463035511184
+  },
+  "ghc": {
+   "n": 27439,
+   "contested_share": 0.2552206713072634
+  }
+ }
+}

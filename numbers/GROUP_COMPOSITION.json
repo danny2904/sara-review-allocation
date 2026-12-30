@@ -1,0 +1,142 @@
+{
+ "stage": "review2-REV31-group-composition",
+ "budget": "0.1",
+ "corpora": {
+  "cc": {
+   "available": false,
+   "n_checked": 10000,
+   "n_items_with_identity": 0,
+   "reason": "n_identity is 0 on every item of every split: the streamed google/civil_comments release exposes no identity columns, so no group attribute exists for the Civil Comments sample used here"
+  },
+  "hx": {
+   "available": true,
+   "k": 192,
+   "n_test": 1924,
+   "base": {
+    "share_any_target": 0.8040540540540541,
+    "mean_targets_per_item": 1.4303534303534304,
+    "group_share": {
+     "African": 0.22557172557172558,
+     "Other": 0.19022869022869024,
+     "Women": 0.18555093555093555,
+     "Islam": 0.1444906444906445,
+     "Homosexual": 0.1294178794178794,
+     "Jewish": 0.12006237006237007,
+     "Arab": 0.08316008316008316,
+     "Caucasian": 0.08108108108108109,
+     "Refugee": 0.07692307692307693,
+     "Men": 0.07692307692307693,
+     "Asian": 0.035343035343035345,
+     "Hispanic": 0.032224532224532226
+    }
+   },
+   "sets": {
+    "base": {
+     "n": 1924,
+     "share_any_target": 0.8040540540540541,
+     "mean_targets_per_item": 1.4303534303534304,
+     "group_share": {
+      "African": 0.22557172557172558,
+      "Other": 0.19022869022869024,
+      "Women": 0.18555093555093555,
+      "Islam": 0.1444906444906445,
+      "Homosexual": 0.1294178794178794,
+      "Jewish": 0.12006237006237007,
+      "Arab": 0.08316008316008316,
+      "Caucasian": 0.08108108108108109,
+      "Refugee": 0.07692307692307693,
+      "Men": 0.07692307692307693,
+      "Asian": 0.035343035343035345,
+      "Hispanic": 0.032224532224532226
+     },
+     "tv_distance_from_base": 0.0
+    },
+    "entropy": {
+     "n": 192,
+     "share_any_target": 0.8854166666666666,
+     "mean_targets_per_item": 1.640625,
+     "group_share": {
+      "African": 0.16145833333333334,
+      "Other": 0.15625,
+      "Women": 0.17708333333333334,
+      "Islam": 0.3020833333333333,
+      "Homosexual": 0.15104166666666666,
+      "Jewish": 0.13541666666666666,
+      "Arab": 0.140625,
+      "Caucasian": 0.078125,
+      "Refugee": 0.11458333333333333,
+      "Men": 0.07291666666666667,
+      "Asian": 0.06770833333333333,
+      "Hispanic": 0.041666666666666664
+     },
+     "tv_distance_from_base": 0.22251277720027715
+    },
+    "V_reg_ud": {
+     "n": 192,
+     "share_any_target": 0.8177083333333334,
+     "mean_targets_per_item": 1.4322916666666667,
+     "group_share": {
+      "African": 0.15104166666666666,
+      "Other": 0.14583333333333334,
+      "Women": 0.18229166666666666,
+      "Islam": 0.19791666666666666,
+      "Homosexual": 0.16145833333333334,
+      "Jewish": 0.078125,
+      "Arab": 0.09895833333333333,
+      "Caucasian": 0.11979166666666667,
+      "Refugee": 0.125,
+      "Men": 0.078125,
+      "Asian": 0.036458333333333336,
+      "Hispanic": 0.026041666666666668
+     },
+     "tv_distance_from_base": 0.18033718814968816
+    },
+    "oracle": {
+     "n": 192,
+     "share_any_target": 0.8802083333333334,
+     "mean_targets_per_item": 1.5989583333333333,
+     "group_share": {
+      "African": 0.24479166666666666,
+      "Other": 0.140625,
+      "Women": 0.25,
+      "Islam": 0.109375,
+      "Homosexual": 0.19791666666666666,
+      "Jewish": 0.13541666666666666,
+      "Arab": 0.08333333333333333,
+      "Caucasian": 0.140625,
+      "Refugee": 0.09895833333333333,
+      "Men": 0.057291666666666664,
+      "Asian": 0.052083333333333336,
+      "Hispanic": 0.041666666666666664
+     },
+     "tv_distance_from_base": 0.1899038461538461
+    }
+   },
+   "group_counts_base": {
+    "African": 434,
+    "Other": 366,
+    "Women": 357,
+    "Islam": 278,
+    "Homosexual": 249,
+    "Jewish": 231,
+    "Arab": 160,
+    "Caucasian": 156,
+    "Refugee": 148,
+    "Men": 148,
+    "Asian": 68,
+    "Hispanic": 62,
+    "Disability": 17,
+    "Minority": 16,
+    "Christian": 16,
+    "Indian": 10,
+    "Heterosexual": 9,
+    "Nonreligious": 8,
+    "Indigenous": 7,
+    "Economic": 6,
+    "Hindu": 3,
+    "Asexual": 2,
+    "Bisexual": 1
+   }
+  }
+ }
+}

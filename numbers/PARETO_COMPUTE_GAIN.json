@@ -1,0 +1,259 @@
+{
+ "stage": "pareto-compute-gain-2026-12-24",
+ "device": "NVIDIA GeForce RTX 4060 Ti",
+ "batch": 32,
+ "max_len": 128,
+ "latency_note": "measured on Civil Comments checkpoints, RTX 4060 Ti, batch 32, max_len 128",
+ "blocks_ms_per_item": {
+  "pred_only": 2.5505513561559687,
+  "U_only": 28.056064917715656,
+  "D_only": 7.651654068467906,
+  "D_pred": 7.651654068467906,
+  "U_D": 33.157167630027594
+ },
+ "passes": {
+  "pred_only": 1,
+  "U_only": 11,
+  "D_only": 3,
+  "D_pred": 3,
+  "U_D": 13
+ },
+ "corpora": {
+  "cc": {
+   "entropy": 0.40070513699352533,
+   "oracle": 1.6087075719710902,
+   "speedup_UD_vs_Dpred": 4.333333333333334,
+   "rows": [
+    {
+     "signal": "Entropy (reference)",
+     "key": "entropy",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.40070513699352533,
+     "delta_vs_entropy": 0.0
+    },
+    {
+     "signal": "Plug-in dL, calibrated",
+     "key": "plugin_calib",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.4877643241371555,
+     "delta_vs_entropy": 0.08705918714363015
+    },
+    {
+     "signal": "V linear, U+D",
+     "key": "V_lin_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.7941039760212584,
+     "delta_vs_entropy": 0.39339883902773304
+    },
+    {
+     "signal": "V regressor, U+D",
+     "key": "V_reg_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.8312666309044378,
+     "delta_vs_entropy": 0.4305614939109124
+    },
+    {
+     "signal": "D + pred (cheap block)",
+     "key": "D_plus_pred",
+     "ms": 7.651654068467906,
+     "passes": 3,
+     "gain": 0.8024996937504022,
+     "delta_vs_entropy": 0.40179455675687686
+    }
+   ]
+  },
+  "detox": {
+   "entropy": 0.22029942859533017,
+   "oracle": 1.1325393619530972,
+   "speedup_UD_vs_Dpred": 4.333333333333334,
+   "rows": [
+    {
+     "signal": "Entropy (reference)",
+     "key": "entropy",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.22029942859533017,
+     "delta_vs_entropy": 0.0
+    },
+    {
+     "signal": "Plug-in dL, calibrated",
+     "key": "plugin_calib",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.3541519591083213,
+     "delta_vs_entropy": 0.13385253051299115
+    },
+    {
+     "signal": "V linear, U+D",
+     "key": "V_lin_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.6993421257482643,
+     "delta_vs_entropy": 0.4790426971529341
+    },
+    {
+     "signal": "V regressor, U+D",
+     "key": "V_reg_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.7516238471623219,
+     "delta_vs_entropy": 0.5313244185669918
+    },
+    {
+     "signal": "D + pred (cheap block)",
+     "key": "D_plus_pred",
+     "ms": 7.651654068467906,
+     "passes": 3,
+     "gain": 0.763790050706353,
+     "delta_vs_entropy": 0.5434906221110228
+    }
+   ]
+  },
+  "hx": {
+   "entropy": 1.0431134259259258,
+   "oracle": 3.280092592592593,
+   "speedup_UD_vs_Dpred": 4.333333333333334,
+   "rows": [
+    {
+     "signal": "Entropy (reference)",
+     "key": "entropy",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 1.0431134259259258,
+     "delta_vs_entropy": 0.0
+    },
+    {
+     "signal": "Plug-in dL, calibrated",
+     "key": "plugin_calib",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 1.3582175925925926,
+     "delta_vs_entropy": 0.31510416666666674
+    },
+    {
+     "signal": "V linear, U+D",
+     "key": "V_lin_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 1.4875578703703702,
+     "delta_vs_entropy": 0.4444444444444444
+    },
+    {
+     "signal": "V regressor, U+D",
+     "key": "V_reg_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 1.4548611111111114,
+     "delta_vs_entropy": 0.41174768518518556
+    },
+    {
+     "signal": "D + pred (cheap block)",
+     "key": "D_plus_pred",
+     "ms": 7.651654068467906,
+     "passes": 3,
+     "gain": 1.4890046296296298,
+     "delta_vs_entropy": 0.44589120370370394
+    }
+   ]
+  },
+  "mhs": {
+   "entropy": 0.8328580634534366,
+   "oracle": 3.090033500837521,
+   "speedup_UD_vs_Dpred": 4.333333333333334,
+   "rows": [
+    {
+     "signal": "Entropy (reference)",
+     "key": "entropy",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.8328580634534366,
+     "delta_vs_entropy": 0.0
+    },
+    {
+     "signal": "Plug-in dL, calibrated",
+     "key": "plugin_calib",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 1.3457342266890002,
+     "delta_vs_entropy": 0.5128761632355636
+    },
+    {
+     "signal": "V linear, U+D",
+     "key": "V_lin_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 1.2770630932439975,
+     "delta_vs_entropy": 0.44420502979056087
+    },
+    {
+     "signal": "V regressor, U+D",
+     "key": "V_reg_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 1.0970240089335563,
+     "delta_vs_entropy": 0.26416594548011973
+    },
+    {
+     "signal": "D + pred (cheap block)",
+     "key": "D_plus_pred",
+     "ms": 7.651654068467906,
+     "passes": 3,
+     "gain": 1.2845170295924062,
+     "delta_vs_entropy": 0.4516589661389696
+    }
+   ]
+  },
+  "ghc": {
+   "entropy": 0.0865871559633028,
+   "oracle": 2.409119266055046,
+   "speedup_UD_vs_Dpred": 4.333333333333334,
+   "latency_note": "no separate GHC latency probe; same three-encoder architecture",
+   "rows": [
+    {
+     "signal": "Entropy (reference)",
+     "key": "entropy",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": 0.0865871559633028,
+     "delta_vs_entropy": 0.0
+    },
+    {
+     "signal": "Plug-in dL, calibrated",
+     "key": "plugin_calib",
+     "ms": 2.5505513561559687,
+     "passes": 1,
+     "gain": null,
+     "delta_vs_entropy": null
+    },
+    {
+     "signal": "V linear, U+D",
+     "key": "V_lin_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.725953816388941,
+     "delta_vs_entropy": 0.6393666604256382
+    },
+    {
+     "signal": "V regressor, U+D",
+     "key": "V_reg_ud",
+     "ms": 33.157167630027594,
+     "passes": 13,
+     "gain": 0.5337152842788492,
+     "delta_vs_entropy": 0.4471281283155464
+    },
+    {
+     "signal": "D + pred (cheap block)",
+     "key": "D_plus_pred",
+     "ms": 7.651654068467906,
+     "passes": 3,
+     "gain": 0.4308929663608562,
+     "delta_vs_entropy": 0.3443058103975534
+    }
+   ]
+  }
+ }
+}

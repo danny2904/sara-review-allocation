@@ -1,0 +1,347 @@
+{
+ "stage": "arm-contract-20261222",
+ "reference": "V_reg_UD",
+ "base_config": {
+  "model_name": "xlm-roberta-base",
+  "max_len": 128,
+  "epochs": 3,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "budgets": [
+   0.05,
+   0.1,
+   0.2
+  ],
+  "mc_dropout_K": 10,
+  "bootstrap_iters": 4000,
+  "sample": {
+   "train": 60000,
+   "dev": 5000,
+   "test": 5000
+  },
+  "mc_seed": 42,
+  "cost_matrix_cc": {
+   "_comment": "cost[pred][gold]; missed toxicity (pred normal, gold toxic) = 10 vs false flag (pred toxic, gold normal) = 2 — the same 5:1 asymmetry used in the Step 0D robustness variant",
+   "normal": {
+    "normal": 0.0,
+    "toxic": 10.0
+   },
+   "toxic": {
+    "normal": 2.0,
+    "toxic": 0.0
+   }
+  }
+ },
+ "base_keys": [
+  "batch_size",
+  "bootstrap_iters",
+  "budgets",
+  "cost_matrix_cc",
+  "epochs",
+  "lr",
+  "max_len",
+  "mc_dropout_K",
+  "mc_seed",
+  "model_name",
+  "sample",
+  "seed"
+ ],
+ "scopeable": [
+  "features",
+  "estimator",
+  "target",
+  "ranking",
+  "calibration",
+  "reviewer",
+  "budget",
+  "seed"
+ ],
+ "arms": {
+  "V_reg_UD": {
+   "validated": true,
+   "label": "V̂ regressor, U+D (reference)",
+   "scope": [],
+   "note": "the pre-registered deployable estimator: gradient-boosted regressor on U+D, target ΔL"
+  },
+  "V_reg_U": {
+   "validated": true,
+   "label": "V̂ regressor, U only",
+   "scope": [
+    "features"
+   ],
+   "note": ""
+  },
+  "V_reg_D": {
+   "validated": true,
+   "label": "V̂ regressor, D only",
+   "scope": [
+    "features"
+   ],
+   "note": ""
+  },
+  "V_reg_UD_linear": {
+   "validated": true,
+   "label": "V̂ linear, U+D",
+   "scope": [
+    "estimator"
+   ],
+   "note": ""
+  },
+  "V_clf_UD": {
+   "validated": true,
+   "label": "V̂ classifier, U+D",
+   "scope": [
+    "estimator",
+    "target"
+   ],
+   "note": ""
+  },
+  "L2D_UD": {
+   "validated": true,
+   "label": "L2D, U+D",
+   "scope": [
+    "estimator"
+   ],
+   "note": ""
+  },
+  "plugin_calibrated": {
+   "validated": true,
+   "label": "Plug-in ΔL̂, calibrated p̂",
+   "scope": [
+    "ranking",
+    "calibration"
+   ],
+   "note": ""
+  },
+  "plugin_ensemble": {
+   "validated": true,
+   "label": "Plug-in ΔL̂, ensemble p̄",
+   "scope": [
+    "ranking"
+   ],
+   "note": ""
+  },
+  "plugin_platt": {
+   "validated": true,
+   "label": "Plug-in ΔL̂, Platt p̂",
+   "scope": [
+    "ranking",
+    "calibration"
+   ],
+   "note": ""
+  },
+  "L_model_calibrated": {
+   "validated": true,
+   "label": "L_model(pred), calibrated",
+   "scope": [
+    "ranking",
+    "calibration"
+   ],
+   "note": ""
+  },
+  "abs_p_minus_fstar": {
+   "validated": true,
+   "label": "|p̂ − f*|",
+   "scope": [
+    "ranking"
+   ],
+   "note": ""
+  },
+  "ens_entropy": {
+   "validated": true,
+   "label": "Ensemble entropy",
+   "scope": [
+    "ranking"
+   ],
+   "note": ""
+  },
+  "ens_margin": {
+   "validated": true,
+   "label": "Ensemble margin",
+   "scope": [
+    "ranking"
+   ],
+   "note": ""
+  },
+  "ceiling_udf": {
+   "validated": true,
+   "label": "Ceiling (U+D, f)",
+   "scope": [
+    "features"
+   ],
+   "note": ""
+  },
+  "consensus_reviewer": {
+   "validated": true,
+   "label": "Consensus reviewer",
+   "scope": [
+    "reviewer",
+    "target"
+   ],
+   "note": ""
+  },
+  "alpha_interpolated": {
+   "validated": true,
+   "label": "α-interpolated reviewer",
+   "scope": [
+    "reviewer",
+    "target"
+   ],
+   "note": ""
+  },
+  "seed_43": {
+   "validated": true,
+   "label": "Seed replication, seed 43",
+   "scope": [
+    "seed"
+   ],
+   "note": ""
+  },
+  "seed_44": {
+   "validated": true,
+   "label": "Seed replication, seed 44",
+   "scope": [
+    "seed"
+   ],
+   "note": ""
+  }
+ },
+ "design_delta_vs_reference": {
+  "V_reg_U": {
+   "features": [
+    null,
+    "U (primary state only)"
+   ]
+  },
+  "V_reg_D": {
+   "features": [
+    null,
+    "D (ensemble disagreement only)"
+   ]
+  },
+  "V_reg_UD_linear": {
+   "estimator": [
+    null,
+    "ridge alpha=1.0 on standardised U+D"
+   ]
+  },
+  "V_clf_UD": {
+   "estimator": [
+    null,
+    "gradient-boosted classifier on U+D"
+   ],
+   "target": [
+    null,
+    "sign(ΔL)"
+   ]
+  },
+  "L2D_UD": {
+   "estimator": [
+    null,
+    "two-expert loss-regression baseline"
+   ]
+  },
+  "plugin_calibrated": {
+   "calibration": [
+    null,
+    "temperature on validation"
+   ],
+   "ranking": [
+    null,
+    "plug-in ΔL̂ of Proposition 1"
+   ]
+  },
+  "plugin_ensemble": {
+   "ranking": [
+    null,
+    "plug-in ΔL̂ from the mean member probability"
+   ]
+  },
+  "plugin_platt": {
+   "calibration": [
+    null,
+    "Platt on validation"
+   ],
+   "ranking": [
+    null,
+    "plug-in ΔL̂ of Proposition 1"
+   ]
+  },
+  "L_model_calibrated": {
+   "calibration": [
+    null,
+    "temperature on validation"
+   ],
+   "ranking": [
+    null,
+    "expected loss of the deployed decision"
+   ]
+  },
+  "abs_p_minus_fstar": {
+   "ranking": [
+    null,
+    "|p̂ − f*| on the calibrated probability"
+   ]
+  },
+  "ens_entropy": {
+   "ranking": [
+    null,
+    "ensemble entropy"
+   ]
+  },
+  "ens_margin": {
+   "ranking": [
+    null,
+    "ensemble margin"
+   ]
+  },
+  "ceiling_udf": {
+   "features": [
+    null,
+    "U+D+f (the annotation fraction enters; a bound, not an operating point)"
+   ]
+  },
+  "consensus_reviewer": {
+   "reviewer": [
+    null,
+    "consensus label"
+   ],
+   "target": [
+    null,
+    "ΔL under the consensus label"
+   ]
+  },
+  "alpha_interpolated": {
+   "reviewer": [
+    null,
+    "f_α = (1 − α) f + α 1[f ≥ 0.5], α ∈ {0, .25, .5, .75, 1}"
+   ],
+   "target": [
+    null,
+    "ΔL_α"
+   ]
+  },
+  "seed_43": {
+   "seed": [
+    42,
+    43
+   ]
+  },
+  "seed_44": {
+   "seed": [
+    42,
+    44
+   ]
+  }
+ },
+ "reference_defaults": {
+  "features": "U+D (the deployable blocks)",
+  "estimator": "gradient-boosted regressor (400 iterations, learning rate 0.05, 31 leaves, L2 1.0)",
+  "target": "ΔL under the single-draw reviewer",
+  "ranking": "rank by the estimator's predicted slot value",
+  "calibration": "none (raw model probabilities)",
+  "reviewer": "single draw from the item's annotation distribution",
+  "budget": "10% of the queue",
+  "seed": "42"
+ }
+}

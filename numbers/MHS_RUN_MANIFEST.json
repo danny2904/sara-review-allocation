@@ -1,0 +1,71 @@
+{
+ "node": "ubuntu-2",
+ "dir": "/mnt/ssd1tb/project/vera/results/mhs",
+ "generated": "2026-12-17T18:42:50",
+ "files": {
+  "member_deberta-v3-base.json": {
+   "sha256": "563c95aae5b9806dd963b1b3ce922b55b989b87ae96ebee5d4e022fa6fb1d4cc",
+   "bytes": 705694
+  },
+  "member_roberta-base.json": {
+   "sha256": "62150dd6659063a82a732eec1d43d72c625458fc6ca80110674ec85fad9e5011",
+   "bytes": 704338
+  },
+  "member_xlm-roberta-base.json": {
+   "sha256": "5b52df0157bc428f88118da0a8cbbfe79aa32cfaf14be97e2ca5fe5c475b2798",
+   "bytes": 970079
+  },
+  "features_mhs_dev.json": {
+   "sha256": "597811c8598e4e925709b73d341bfe9c40665ec8a4ef4050a2738ddebb1f0d55",
+   "bytes": 3422008
+  },
+  "features_mhs_test.json": {
+   "sha256": "224194d15373bce7197a157becf16d29b3d045e556676dec45544c0205da7d59",
+   "bytes": 3455849
+  },
+  "ckpt_deberta-v3-base/config.json": {
+   "sha256": "3da82efd77efede403dba9a0dd45be877561099f060626d79d6edf1ca1d12578",
+   "bytes": 880
+  },
+  "ckpt_roberta-base/config.json": {
+   "sha256": "3fcebf15153ffeebda933f553676773dde823543b3d1b66a0809f7f09b3b1e07",
+   "bytes": 686
+  },
+  "ckpt_xlm-roberta-base/config.json": {
+   "sha256": "6822cc234273c88647b4b3a2b74d9bd3537037577a6c797cf47265122111865d",
+   "bytes": 721
+  },
+  "ckpt_deberta-v3-base/model.safetensors": {
+   "sha256": "c8cd5725482125217b8d78584646b58eca81447aa25627e17525d781f7fcb7ea",
+   "bytes": 737719272
+  },
+  "ckpt_roberta-base/model.safetensors": {
+   "sha256": "6c495dda78e4d5e95a099d168254a869e774879a4e3652e838773863a00a2336",
+   "bytes": 498612824
+  },
+  "ckpt_xlm-roberta-base/model.safetensors": {
+   "sha256": "5d242f688335bd2421b753c4ca25817986609992073a746de05cd1dbf9b387c9",
+   "bytes": 1112205008
+  }
+ },
+ "members": {
+  "member_deberta-v3-base.json": {
+   "seed": 42,
+   "train_seconds": 748.8475518226624,
+   "train_loss": 0.37158659022865875,
+   "mtime": "2026-12-17T16:04:05"
+  },
+  "member_roberta-base.json": {
+   "seed": 42,
+   "train_seconds": 486.77838134765625,
+   "train_loss": 0.37951597097583795,
+   "mtime": "2026-12-17T15:50:59"
+  },
+  "member_xlm-roberta-base.json": {
+   "seed": 42,
+   "train_seconds": 677.984405040741,
+   "train_loss": 0.4221926596433376,
+   "mtime": "2026-12-17T15:42:29"
+  }
+ }
+}

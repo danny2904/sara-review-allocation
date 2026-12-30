@@ -1,0 +1,373 @@
+{
+ "quantile_lcb": {
+  "cc": {
+   "n_test": 5000,
+   "budget_0.10": {
+    "V_reg_ud": {
+     "k_selected": 500,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.6743562950188122,
+     "share_negative": 0.048,
+     "share_zero": 0.324,
+     "share_positive": 0.628,
+     "positive_captured_share": 0.47575399501969173
+    },
+    "plugin_calib": {
+     "k_selected": 500,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.4155457934267931,
+     "share_negative": 0.02,
+     "share_zero": 0.62,
+     "share_positive": 0.36,
+     "positive_captured_share": 0.27669354409043895
+    },
+    "entropy": {
+     "k_selected": 500,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.41718615999147085,
+     "share_negative": 0.176,
+     "share_zero": 0.256,
+     "share_positive": 0.568,
+     "positive_captured_share": 0.4284652412248524
+    },
+    "Q_lcb": {
+     "k_selected": 500,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.12382973866023002,
+     "share_negative": 0.01,
+     "share_zero": 0.766,
+     "share_positive": 0.224,
+     "positive_captured_share": 0.08261569153835739
+    }
+   },
+   "paired_10": {
+    "Q_lcb_vs_V_reg": {
+     "diff": -0.5253779446259715,
+     "ci_low": -0.6533139318511464,
+     "ci_high": -0.4021297606050657,
+     "p_gt_zero": 0.0
+    },
+    "Q_lcb_vs_plugin": {
+     "diff": -0.267091883693584,
+     "ci_low": -0.37773239441231615,
+     "ci_high": -0.16862334379765037,
+     "p_gt_zero": 0.0
+    },
+    "entropy_vs_V_reg": {
+     "diff": -0.26043535694799214,
+     "ci_low": -0.38115481904993975,
+     "ci_high": -0.14408129630237274,
+     "p_gt_zero": 0.0
+    }
+   }
+  },
+  "hx": {
+   "n_test": 1924,
+   "budget_0.10": {
+    "V_reg_ud": {
+     "k_selected": 192,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.3773148148148149,
+     "share_negative": 0.17708333333333334,
+     "share_zero": 0.2604166666666667,
+     "share_positive": 0.5625,
+     "positive_captured_share": 0.3139667639223646
+    },
+    "plugin_calib": {
+     "k_selected": 192,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.3582175925925926,
+     "share_negative": 0.16666666666666666,
+     "share_zero": 0.2916666666666667,
+     "share_positive": 0.5416666666666666,
+     "positive_captured_share": 0.30013954078396554
+    },
+    "entropy": {
+     "k_selected": 192,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.0431134259259258,
+     "share_negative": 0.23958333333333334,
+     "share_zero": 0.11458333333333333,
+     "share_positive": 0.6458333333333334,
+     "positive_captured_share": 0.2594824305467462
+    },
+    "Q_lcb": {
+     "k_selected": 192,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.6889467592592592,
+     "share_negative": 0.1875,
+     "share_zero": 0.296875,
+     "share_positive": 0.515625,
+     "positive_captured_share": 0.15996448052771792
+    }
+   },
+   "paired_10": {
+    "Q_lcb_vs_V_reg": {
+     "diff": -0.7450593171296296,
+     "ci_low": -1.1033203125,
+     "ci_high": -0.3983868634259261,
+     "p_gt_zero": 0.0
+    },
+    "Q_lcb_vs_plugin": {
+     "diff": -0.7562353877314812,
+     "ci_low": -1.1241753472222225,
+     "ci_high": -0.4088252314814815,
+     "p_gt_zero": 0.0
+    },
+    "entropy_vs_V_reg": {
+     "diff": -0.31315798611111106,
+     "ci_low": -0.6617476851851855,
+     "ci_high": 0.026627604166666503,
+     "p_gt_zero": 0.0365
+    }
+   }
+  },
+  "detox": {
+   "n_test": 31866,
+   "budget_0.10": {
+    "V_reg_ud": {
+     "k_selected": 3187,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.7516238471623219,
+     "share_negative": 0.19516786946972073,
+     "share_zero": 0.16128020081581423,
+     "share_positive": 0.6435519297144651,
+     "positive_captured_share": 0.6562683716399579
+    },
+    "plugin_calib": {
+     "k_selected": 3187,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.3541519591083213,
+     "share_negative": 0.13398180106683402,
+     "share_zero": 0.6087229369312833,
+     "share_positive": 0.25729526200188263,
+     "positive_captured_share": 0.3107977260635298
+    },
+    "entropy": {
+     "k_selected": 3187,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.22029942859533017,
+     "share_negative": 0.3944148101663006,
+     "share_zero": 0.10699717602761218,
+     "share_positive": 0.49858801380608725,
+     "positive_captured_share": 0.5351692178045246
+    },
+    "Q_lcb": {
+     "k_selected": 3187,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.10277496844182196,
+     "share_negative": 0.19391277063068715,
+     "share_zero": 0.6397866331973643,
+     "share_positive": 0.16630059617194853,
+     "positive_captured_share": 0.10073918520933642
+    }
+   },
+   "paired_10": {
+    "Q_lcb_vs_V_reg": {
+     "diff": -0.6365462902024759,
+     "ci_low": -0.6860293434810847,
+     "ci_high": -0.5875866732011633,
+     "p_gt_zero": 0.0
+    },
+    "Q_lcb_vs_plugin": {
+     "diff": -0.2396139046375415,
+     "ci_low": -0.2798006843330516,
+     "ci_high": -0.20057522144989198,
+     "p_gt_zero": 0.0
+    },
+    "entropy_vs_V_reg": {
+     "diff": -0.5320239124050147,
+     "ci_low": -0.5704384474546572,
+     "ci_high": -0.49133480875417707,
+     "p_gt_zero": 0.0
+    }
+   }
+  },
+  "mhs": {
+   "n_test": 5972,
+   "budget_0.10": {
+    "V_reg_ud": {
+     "k_selected": 597,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.0970240089335563,
+     "share_negative": 0.06030150753768844,
+     "share_zero": 0.46063651591289784,
+     "share_positive": 0.47906197654941374,
+     "positive_captured_share": 0.28084027355304286
+    },
+    "plugin_calib": {
+     "k_selected": 597,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.3457342266890002,
+     "share_negative": 0.0,
+     "share_zero": 0.5058626465661642,
+     "share_positive": 0.49413735343383586,
+     "positive_captured_share": 0.31600856951058337
+    },
+    "entropy": {
+     "k_selected": 597,
+     "budget_used": 1.0,
+     "mean_slot_value": 0.8328580634534366,
+     "share_negative": 0.23283082077051925,
+     "share_zero": 0.2897822445561139,
+     "share_positive": 0.47738693467336685,
+     "positive_captured_share": 0.2849532715181774
+    },
+    "Q_lcb": {
+     "k_selected": 597,
+     "budget_used": 1.0,
+     "mean_slot_value": 1.233785594639866,
+     "share_negative": 0.0,
+     "share_zero": 0.5376884422110553,
+     "share_positive": 0.4623115577889447,
+     "positive_captured_share": 0.28972052067381315
+    }
+   },
+   "paired_10": {
+    "Q_lcb_vs_V_reg": {
+     "diff": 0.1613056839754327,
+     "ci_low": -0.02087437185929628,
+     "ci_high": 0.3442804299274145,
+     "p_gt_zero": 0.959
+    },
+    "Q_lcb_vs_plugin": {
+     "diff": -0.08644939140145169,
+     "ci_low": -0.2272663316582917,
+     "ci_high": 0.055178252372975946,
+     "p_gt_zero": 0.12
+    },
+    "entropy_vs_V_reg": {
+     "diff": -0.2744850725562171,
+     "ci_low": -0.48250480884127867,
+     "ci_high": -0.07926026397665753,
+     "p_gt_zero": 0.0055
+    }
+   }
+  }
+ },
+ "transfer": {
+  "cc->cc": {
+   "spearman": 0.42901638636186495,
+   "auc_dl_pos": 0.7194642619846517,
+   "mean_slot_value_10": 0.6743562950188122,
+   "self_fit": true
+  },
+  "cc->detox": {
+   "spearman": 0.3442469592196939,
+   "auc_dl_pos": 0.6858291457960622,
+   "mean_slot_value_10": 0.6297262266541527,
+   "self_fit": false,
+   "ratio_vs_self": 0.8377090700578476,
+   "vs_self": {
+    "diff": -0.12186673337380614,
+    "ci_low": -0.14898387332933197,
+    "ci_high": -0.09523641158377076,
+    "p_gt_zero": 0.0
+   }
+  },
+  "cc->mhs": {
+   "spearman": 0.3714255163317635,
+   "auc_dl_pos": 0.6118267718165259,
+   "mean_slot_value_10": 0.7630876605248462,
+   "self_fit": false,
+   "ratio_vs_self": 0.695597958030711,
+   "vs_self": {
+    "diff": -0.33723245672808483,
+    "ci_low": -0.5336041317699608,
+    "ci_high": -0.14557733109994433,
+    "p_gt_zero": 0.0
+   }
+  },
+  "detox->cc": {
+   "spearman": 0.5296658008979123,
+   "auc_dl_pos": 0.7858643262128611,
+   "mean_slot_value_10": 0.7681476441677717,
+   "self_fit": false,
+   "ratio_vs_self": 1.1390827813750044,
+   "vs_self": {
+    "diff": 0.09346632847043773,
+    "ci_low": 0.006996655597977447,
+    "ci_high": 0.173616518117254,
+    "p_gt_zero": 0.983
+   }
+  },
+  "detox->detox": {
+   "spearman": 0.3941559249157243,
+   "auc_dl_pos": 0.8388926748298002,
+   "mean_slot_value_10": 0.7517242550694446,
+   "self_fit": true
+  },
+  "detox->mhs": {
+   "spearman": 0.4146803506257329,
+   "auc_dl_pos": 0.6359834685654358,
+   "mean_slot_value_10": 0.8984366275823561,
+   "self_fit": false,
+   "ratio_vs_self": 0.8189762669421867,
+   "vs_self": {
+    "diff": -0.1967265577889447,
+    "ci_low": -0.3931775544388607,
+    "ci_high": -0.004131211613624086,
+    "p_gt_zero": 0.024
+   }
+  },
+  "mhs->cc": {
+   "spearman": 0.3350138594762043,
+   "auc_dl_pos": 0.6483611655574382,
+   "mean_slot_value_10": 0.6909570824745617,
+   "self_fit": false,
+   "ratio_vs_self": 1.0246172351001577,
+   "vs_self": {
+    "diff": 0.02404393559953044,
+    "ci_low": -0.07148076975824821,
+    "ci_high": 0.10728521095810035,
+    "p_gt_zero": 0.707
+   }
+  },
+  "mhs->detox": {
+   "spearman": 0.2913638067906786,
+   "auc_dl_pos": 0.5645093458312606,
+   "mean_slot_value_10": 0.5935253897236525,
+   "self_fit": false,
+   "ratio_vs_self": 0.7895520009113214,
+   "vs_self": {
+    "diff": -0.15692082186984996,
+    "ci_low": -0.18230590300149668,
+    "ci_high": -0.13206826914728503,
+    "p_gt_zero": 0.0
+   }
+  },
+  "mhs->mhs": {
+   "spearman": 0.39908228650044975,
+   "auc_dl_pos": 0.6591716343765524,
+   "mean_slot_value_10": 1.0970240089335563,
+   "self_fit": true
+  },
+  "_ratio_definition": "ratio_vs_self = mean_slot_value_10(transfer a->b) / mean_slot_value_10(self-fit b->b), both fitted with the paper's V_reg recipe (HistGB 400/0.05/31/L2 1.0, seed 42, sklearn default early_stopping); vs_self is the paired bootstrap difference on b's test items, n=2000, seed 42",
+  "_early_stopping_reconciliation": {
+   "cc": {
+    "self_es_false": 0.6743562950188122,
+    "self_default_auto": 0.6743562950188122,
+    "n_dev": 5000
+   },
+   "detox": {
+    "self_es_false": 0.7517242550694446,
+    "self_default_auto": 0.7517242550694446,
+    "n_dev": 32128
+   },
+   "mhs": {
+    "self_es_false": 1.0970240089335563,
+    "self_default_auto": 1.0970240089335563,
+    "n_dev": 5926
+   }
+  }
+ },
+ "config": {
+  "SEED": 42,
+  "quantile": 0.1,
+  "boot": {
+   "n": 2000,
+   "seed": 42
+  }
+ },
+ "wall_seconds": 108.4
+}

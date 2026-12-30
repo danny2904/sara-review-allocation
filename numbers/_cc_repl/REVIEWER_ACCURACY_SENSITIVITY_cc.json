@@ -1,0 +1,122 @@
+{
+ "stage": "review2-REV24-accuracy-sensitivity",
+ "budget": "0.1",
+ "bootstrap_iters": 4000,
+ "channel": "reviewer returns the true label with probability q and a wrong label otherwise (with probability 1-q; binary: the other label; HateXplain: one of the other two, uniform); the truth y is distributed as the item's annotation distribution p_ann; estimator (U+D regressor) refitted on dev against dL(q) for every q",
+ "qs": {
+  "chance": 0.5,
+  "mild": 0.65,
+  "high": 0.8,
+  "anchor": 1.0
+ },
+ "corpora": {
+  "cc": {
+   "cells": {
+    "chance": {
+     "q": 0.5,
+     "mean_dL": -0.6882637475409079,
+     "share_negative": 0.7646,
+     "share_zero": 0.0,
+     "share_positive": 0.2354,
+     "oracle": 1.5251479173749685,
+     "res": {
+      "entropy": {
+       "gain": 0.011986070156097412,
+       "ci_low": -0.13664861203469333,
+       "ci_high": 0.1593826574273408
+      },
+      "V_reg_ud": {
+       "gain": 0.48005410623550415,
+       "ci_low": 0.3514663698770106,
+       "ci_high": 0.6069028888374567,
+       "diff_vs_ref": 0.4680680360794067,
+       "diff_ci_low": 0.3324328571468591,
+       "diff_ci_high": 0.6022227651957422,
+       "mde": 0.19034638003464502,
+       "p_gt_ref": 1.0,
+       "headroom_closed_vs_entropy": 0.3093311114998679
+      }
+     }
+    },
+    "mild": {
+     "q": 0.65,
+     "mean_dL": -0.2671431917563639,
+     "share_negative": 0.752,
+     "share_zero": 0.0,
+     "share_positive": 0.248,
+     "oracle": 2.3048466900706295,
+     "res": {
+      "entropy": {
+       "gain": 0.671881805342436,
+       "ci_low": 0.5162498362481596,
+       "ci_high": 0.8235506047490241
+      },
+      "V_reg_ud": {
+       "gain": 1.101058069944382,
+       "ci_low": 0.9294150000095368,
+       "ci_high": 1.2408066464561227,
+       "diff_vs_ref": 0.4291762646019459,
+       "diff_ci_low": 0.28326944227471956,
+       "diff_ci_high": 0.5522009124469759,
+       "mde": 0.19305744758689924,
+       "p_gt_ref": 1.0,
+       "headroom_closed_vs_entropy": 0.26282026552786664
+      }
+     }
+    },
+    "high": {
+     "q": 0.8,
+     "mean_dL": 0.1539773640281801,
+     "share_negative": 0.7404,
+     "share_zero": 0.0,
+     "share_positive": 0.2596,
+     "oracle": 3.084805462786556,
+     "res": {
+      "entropy": {
+       "gain": 1.3317775405287744,
+       "ci_low": 1.167107467985675,
+       "ci_high": 1.4950666256520155
+      },
+      "V_reg_ud": {
+       "gain": 1.6887927126526836,
+       "ci_low": 1.5115722026965024,
+       "ci_high": 1.856687551221401,
+       "diff_vs_ref": 0.3570151721239092,
+       "diff_ci_low": 0.21221106084451122,
+       "diff_ci_high": 0.49589457396805303,
+       "mde": 0.20108007092824196,
+       "p_gt_ref": 1.0,
+       "headroom_closed_vs_entropy": 0.20365629525404122
+      }
+     }
+    },
+    "anchor": {
+     "q": 1.0,
+     "mean_dL": 0.715471438407572,
+     "share_negative": 0.0,
+     "share_zero": 0.6966,
+     "share_positive": 0.3034,
+     "oracle": 4.125368152558804,
+     "res": {
+      "entropy": {
+       "gain": 2.2116385207772256,
+       "ci_low": 2.033188839568943,
+       "ci_high": 2.387452574285865
+      },
+      "V_reg_ud": {
+       "gain": 2.454483434200287,
+       "ci_low": 2.2622382642395795,
+       "ci_high": 2.6656468797661366,
+       "diff_vs_ref": 0.24284491342306147,
+       "diff_ci_low": 0.10124487146586159,
+       "diff_ci_high": 0.4114555516004566,
+       "mde": 0.22025008272974936,
+       "p_gt_ref": 1.0,
+       "headroom_closed_vs_entropy": 0.12689614530187635
+      }
+     }
+    }
+   }
+  }
+ }
+}

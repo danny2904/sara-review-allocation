@@ -1,0 +1,339 @@
+{
+ "stage": "review3-REV34-ratio-composition",
+ "budget": "0.1",
+ "corpora": {
+  "cc": {
+   "n_test": 5000,
+   "n_dev": 5000,
+   "ratios": {
+    "2:1": {
+     "cost": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.3333333333333333,
+     "k": 500,
+     "queue": {
+      "share_negative": 0.2316,
+      "share_zero": 0.6966,
+      "share_positive": 0.0718,
+      "mean_slot_value": 0.0004608615261831207,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.452,
+      "share_zero": 0.21,
+      "share_positive": 0.338,
+      "mean_slot_value": 0.08221972792074031,
+      "k": 500
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.412,
+      "share_zero": 0.236,
+      "share_positive": 0.352,
+      "mean_slot_value": 0.10480621961181813,
+      "k": 500
+     }
+    },
+    "5:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.16666666666666666,
+     "k": 500,
+     "queue": {
+      "share_negative": 0.068,
+      "share_zero": 0.6966,
+      "share_positive": 0.2354,
+      "mean_slot_value": 0.07331103907897245,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.22,
+      "share_zero": 0.21,
+      "share_positive": 0.57,
+      "mean_slot_value": 0.40070513699352533,
+      "k": 500
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.048,
+      "share_zero": 0.286,
+      "share_positive": 0.666,
+      "mean_slot_value": 0.8312666309044378,
+      "k": 500
+     }
+    },
+    "10:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.09090909090909091,
+     "k": 500,
+     "queue": {
+      "share_negative": 0.0594,
+      "share_zero": 0.6966,
+      "share_positive": 0.244,
+      "mean_slot_value": 0.09697994956165806,
+      "k": 5000
+     },
+     "entropy_top_k": {
+      "share_negative": 0.214,
+      "share_zero": 0.21,
+      "share_positive": 0.576,
+      "mean_slot_value": 0.3972406361234665,
+      "k": 500
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.014,
+      "share_zero": 0.308,
+      "share_positive": 0.678,
+      "mean_slot_value": 0.9579911388578768,
+      "k": 500
+     }
+    }
+   }
+  },
+  "detox": {
+   "n_test": 31866,
+   "n_dev": 32128,
+   "ratios": {
+    "2:1": {
+     "cost": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.3333333333333333,
+     "k": 3187,
+     "queue": {
+      "share_negative": 0.350279294545911,
+      "share_zero": 0.5935793635850123,
+      "share_positive": 0.05614134186907676,
+      "mean_slot_value": -0.01847101205591505,
+      "k": 31866
+     },
+     "entropy_top_k": {
+      "share_negative": 0.5644807028553499,
+      "share_zero": 0.10762472544712896,
+      "share_positive": 0.3278945716975212,
+      "mean_slot_value": 0.0534140423683127,
+      "k": 3187
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.5331032318795105,
+      "share_zero": 0.13304047693755883,
+      "share_positive": 0.33385629118293064,
+      "mean_slot_value": 0.08805972054986158,
+      "k": 3187
+     }
+    },
+    "5:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.16666666666666666,
+     "k": 3187,
+     "queue": {
+      "share_negative": 0.2539697483210946,
+      "share_zero": 0.5936107449946652,
+      "share_positive": 0.15241950668424026,
+      "mean_slot_value": -0.02239014323056285,
+      "k": 31866
+     },
+     "entropy_top_k": {
+      "share_negative": 0.3944148101663006,
+      "share_zero": 0.10699717602761218,
+      "share_positive": 0.49858801380608725,
+      "mean_slot_value": 0.22029942859533017,
+      "k": 3187
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.19516786946972073,
+      "share_zero": 0.16128020081581423,
+      "share_positive": 0.6435519297144651,
+      "mean_slot_value": 0.7516238471623219,
+      "k": 3187
+     }
+    },
+    "10:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.09090909090909091,
+     "k": 3187,
+     "queue": {
+      "share_negative": 0.08975083160735581,
+      "share_zero": 0.5934852193560535,
+      "share_positive": 0.3167639490365907,
+      "mean_slot_value": 0.0009314957857746076,
+      "k": 31866
+     },
+     "entropy_top_k": {
+      "share_negative": 0.2983997489802322,
+      "share_zero": 0.10668340131785378,
+      "share_positive": 0.594916849701914,
+      "mean_slot_value": 0.2047091675132523,
+      "k": 3187
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.005334170065892689,
+      "share_zero": 0.16159397552557264,
+      "share_positive": 0.8330718544085347,
+      "mean_slot_value": 0.8892250697059898,
+      "k": 3187
+     }
+    }
+   }
+  },
+  "mhs": {
+   "n_test": 5972,
+   "n_dev": 5926,
+   "ratios": {
+    "2:1": {
+     "cost": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.3333333333333333,
+     "k": 597,
+     "queue": {
+      "share_negative": 0.2007702612190221,
+      "share_zero": 0.6456798392498325,
+      "share_positive": 0.15354989953114534,
+      "mean_slot_value": 0.06947489366126922,
+      "k": 5972
+     },
+     "entropy_top_k": {
+      "share_negative": 0.21943048576214405,
+      "share_zero": 0.35678391959798994,
+      "share_positive": 0.423785594639866,
+      "mean_slot_value": 0.29659178408909853,
+      "k": 597
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.3082077051926298,
+      "share_zero": 0.31155778894472363,
+      "share_positive": 0.38023450586264657,
+      "mean_slot_value": 0.24633305415968731,
+      "k": 597
+     }
+    },
+    "5:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       2.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.16666666666666666,
+     "k": 597,
+     "queue": {
+      "share_negative": 0.18151373074346952,
+      "share_zero": 0.6141995981245814,
+      "share_positive": 0.2042866711319491,
+      "mean_slot_value": 0.1051271208557948,
+      "k": 5972
+     },
+     "entropy_top_k": {
+      "share_negative": 0.23283082077051925,
+      "share_zero": 0.2897822445561139,
+      "share_positive": 0.47738693467336685,
+      "mean_slot_value": 0.8328580634534366,
+      "k": 597
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.06030150753768844,
+      "share_zero": 0.46063651591289784,
+      "share_positive": 0.47906197654941374,
+      "mean_slot_value": 1.0970240089335563,
+      "k": 597
+     }
+    },
+    "10:1": {
+     "cost": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "f_star": 0.09090909090909091,
+     "k": 597,
+     "queue": {
+      "share_negative": 0.18151373074346952,
+      "share_zero": 0.6141995981245814,
+      "share_positive": 0.2042866711319491,
+      "mean_slot_value": 0.024378005038944377,
+      "k": 5972
+     },
+     "entropy_top_k": {
+      "share_negative": 0.23283082077051925,
+      "share_zero": 0.2897822445561139,
+      "share_positive": 0.47738693467336685,
+      "mean_slot_value": 0.6161577777894178,
+      "k": 597
+     },
+     "fitted_regressor_top_k": {
+      "share_negative": 0.0033500837520938024,
+      "share_zero": 0.5108877721943048,
+      "share_positive": 0.48576214405360135,
+      "mean_slot_value": 1.3483472920156339,
+      "k": 597
+     }
+    }
+   }
+  }
+ }
+}

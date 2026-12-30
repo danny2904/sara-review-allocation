@@ -1,0 +1,47 @@
+{
+ "source": "processed splits: ~/project/vera/data/cc/{train,dev,test}.jsonl and ~/datasets/processed/ghc_c5/{train,dev,test}.jsonl on ubuntu-2 (computed 2026-12-30)",
+ "cc": {
+  "train": {
+   "n": 60000,
+   "prevalence": 0.079,
+   "contested_share": 0.2955833333333333
+  },
+  "dev": {
+   "n": 5000,
+   "prevalence": 0.0776,
+   "contested_share": 0.2894
+  },
+  "test": {
+   "n": 5000,
+   "prevalence": 0.0756,
+   "contested_share": 0.2966
+  },
+  "overall": {
+   "n": 70000,
+   "prevalence": 0.07865714285714286,
+   "contested_share": 0.2952142857142857
+  }
+ },
+ "ghc": {
+  "train": {
+   "n": 19199,
+   "prevalence": 0.08484816917547788,
+   "contested_share": 0.256159174957029
+  },
+  "dev": {
+   "n": 2788,
+   "prevalence": 0.08536585365853659,
+   "contested_share": 0.2550215208034433
+  },
+  "test": {
+   "n": 5452,
+   "prevalence": 0.08620689655172414,
+   "contested_share": 0.252017608217168
+  },
+  "overall": {
+   "n": 27439,
+   "prevalence": 0.08517074237399322,
+   "contested_share": 0.2552206713072634
+  }
+ }
+}
