@@ -13,9 +13,9 @@ and the leave-one-annotator-out check.
 | Path | What it is |
 |---|---|
 | `src/vera/` | core package: metrics, review value, data loaders, calibration helpers |
-| `scripts/` | every analysis script used to produce the result artefacts (m1–m8 and earlier runs) |
+| `scripts/` | every analysis script used to produce the result artefacts (m1–m9 and earlier runs) |
 | `configs/` | cost matrices and protocol configuration |
-| `numbers/` | result artefacts as JSON/CSV, including `M5_POSITIVE_ONLY.json`, `M6_BASELINE_SEEDS.json`, `M7_LEAVE_ONE_OUT.json`, `M8_RETHRESHOLD.json` |
+| `numbers/` | result artefacts as JSON/CSV, including `M5_POSITIVE_ONLY.json`, `M6_BASELINE_SEEDS.json`, `M7_LEAVE_ONE_OUT.json`, `M8_RETHRESHOLD.json`, `M9_TEXT_BASELINE.json` |
 | `docs/` | argument record, experiment ledger, figure table, method card, venue floor |
 | `requirements.txt` | Python dependencies |
 
@@ -29,6 +29,7 @@ The headline artefacts are produced by:
 - `scripts/m6_baseline_seeds.py` — L2D and plug-in ensemble baselines per seed 42–46 (`numbers/M6_BASELINE_SEEDS.json`)
 - `scripts/m7_leave_one_out.py` — leave-one-annotator-out check on HateXplain and AfriHate-Amharic (`numbers/M7_LEAVE_ONE_OUT.json`)
 - `scripts/m8_rethreshold_baselines.py` — five-seed V_reg / L2D / plug-in comparison on the cost-aware re-thresholded decision (`numbers/M8_RETHRESHOLD.json`)
+- `scripts/m9_text_baseline.py` — text-only review-value estimator (TF-IDF + ridge) on the same five seeds (`numbers/M9_TEXT_BASELINE.json`)
 
 The public benchmark datasets are not redistributed here; obtain them from their original authors.
 Exact configurations of each fit, seeds and cost matrices are in `configs/` and in the corresponding
